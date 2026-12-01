@@ -1055,9 +1055,9 @@
   "category": "legumes",
   "image": "images/legumes/salsifis.png",
   "webp": "images/legumes/salsifis.webp",
-  "sourceWidth": 64,
-  "sourceHeight": 51,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "endive",
@@ -1065,9 +1065,9 @@
   "category": "legumes",
   "image": "images/legumes/endive.png",
   "webp": "images/legumes/endive.webp",
-  "sourceWidth": 52,
-  "sourceHeight": 51,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "fenouillette",
@@ -1075,9 +1075,9 @@
   "category": "legumes",
   "image": "images/legumes/fenouillette.png",
   "webp": "images/legumes/fenouillette.webp",
-  "sourceWidth": 56,
-  "sourceHeight": 51,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "oseille",
@@ -1085,9 +1085,9 @@
   "category": "legumes",
   "image": "images/legumes/oseille.png",
   "webp": "images/legumes/oseille.webp",
-  "sourceWidth": 62,
-  "sourceHeight": 50,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "cresson",
@@ -1095,9 +1095,9 @@
   "category": "legumes",
   "image": "images/legumes/cresson.png",
   "webp": "images/legumes/cresson.webp",
-  "sourceWidth": 49,
-  "sourceHeight": 51,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "cote-de-blette",
@@ -1105,9 +1105,9 @@
   "category": "legumes",
   "image": "images/legumes/cote-de-blette.png",
   "webp": "images/legumes/cote-de-blette.webp",
-  "sourceWidth": 66,
-  "sourceHeight": 51,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "raifort",
@@ -1115,9 +1115,9 @@
   "category": "legumes",
   "image": "images/legumes/raifort.png",
   "webp": "images/legumes/raifort.webp",
-  "sourceWidth": 56,
-  "sourceHeight": 51,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "gingembre",
@@ -1135,9 +1135,9 @@
   "category": "fruits",
   "image": "images/fruits/nectarine.png",
   "webp": "images/fruits/nectarine.webp",
-  "sourceWidth": 51,
-  "sourceHeight": 47,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "figue",
@@ -1145,9 +1145,9 @@
   "category": "fruits",
   "image": "images/fruits/figue.png",
   "webp": "images/fruits/figue.webp",
-  "sourceWidth": 54,
-  "sourceHeight": 51,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "grenade",
@@ -1155,9 +1155,9 @@
   "category": "fruits",
   "image": "images/fruits/grenade.png",
   "webp": "images/fruits/grenade.webp",
-  "sourceWidth": 50,
-  "sourceHeight": 49,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "melon",
@@ -1165,9 +1165,9 @@
   "category": "fruits",
   "image": "images/fruits/melon.png",
   "webp": "images/fruits/melon.webp",
-  "sourceWidth": 56,
-  "sourceHeight": 48,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "pasteque",
@@ -1175,9 +1175,9 @@
   "category": "fruits",
   "image": "images/fruits/pasteque.png",
   "webp": "images/fruits/pasteque.webp",
-  "sourceWidth": 60,
-  "sourceHeight": 44,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "mangue",
@@ -1185,9 +1185,9 @@
   "category": "fruits",
   "image": "images/fruits/mangue.png",
   "webp": "images/fruits/mangue.webp",
-  "sourceWidth": 62,
-  "sourceHeight": 49,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "ananas",
@@ -1195,9 +1195,9 @@
   "category": "fruits",
   "image": "images/fruits/ananas.png",
   "webp": "images/fruits/ananas.webp",
-  "sourceWidth": 46,
-  "sourceHeight": 53,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "litchi",
@@ -1535,9 +1535,9 @@
   "category": "champignons",
   "image": "images/champignons/trompette-de-la-mort.png",
   "webp": "images/champignons/trompette-de-la-mort.webp",
-  "sourceWidth": 55,
-  "sourceHeight": 40,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "pied-de-mouton",
@@ -1545,9 +1545,9 @@
   "category": "champignons",
   "image": "images/champignons/pied-de-mouton.png",
   "webp": "images/champignons/pied-de-mouton.webp",
-  "sourceWidth": 55,
-  "sourceHeight": 42,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "lactaire",
@@ -1555,9 +1555,9 @@
   "category": "champignons",
   "image": "images/champignons/lactaire.png",
   "webp": "images/champignons/lactaire.webp",
-  "sourceWidth": 53,
-  "sourceHeight": 40,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "coprin",
@@ -1565,9 +1565,9 @@
   "category": "champignons",
   "image": "images/champignons/coprin.png",
   "webp": "images/champignons/coprin.webp",
-  "sourceWidth": 38,
-  "sourceHeight": 45,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "enoki",
@@ -1575,9 +1575,9 @@
   "category": "champignons",
   "image": "images/champignons/enoki.png",
   "webp": "images/champignons/enoki.webp",
-  "sourceWidth": 54,
-  "sourceHeight": 35,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "nameko",
@@ -1585,9 +1585,9 @@
   "category": "champignons",
   "image": "images/champignons/nameko.png",
   "webp": "images/champignons/nameko.webp",
-  "sourceWidth": 55,
-  "sourceHeight": 37,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "maitake",
