@@ -20,7 +20,7 @@ import { formatQuantity, UNITS } from '../../domain/units';
 import { useFoodIndex, useFoods } from '../../hooks/useFoods';
 import { useItemName } from '../../hooks/useItemName';
 
-const ORIGIN_LABELS: Record<string, string> = { manuel: 'ajout manuel', saison: 'saison', 'stock-faible': 'stock faible', scan: 'scan' };
+const ORIGIN_LABELS: Record<string, string> = { manuel: 'ajout manuel', saison: 'saison', 'stock-faible': 'stock faible', scan: 'scan', recette: 'recette' };
 
 export function ShoppingPage() {
   const db = useDb();
@@ -31,7 +31,12 @@ export function ShoppingPage() {
   // Lecture seule : `null` = pas de liste active (la création se fait hors requête réactive).
   const list = useLiveQuery(async () => (await db.shoppingLists.where('status').equals('active').first()) ?? null, [db]);
   useEffect(() => {
-    if (list === null) void getOrCreateActiveList(db);
+    if (list === null) {
+      getOrCreateActiveList(db).catch((e: unknown) => {
+        // Base fermée pendant la création (changement d'écran, tests) : sans importance.
+        if (!(e instanceof Error && e.name === 'DatabaseClosedError')) console.error(e);
+      });
+    }
   }, [db, list]);
   const items = useLiveQuery(
     async () => (list ? db.shoppingItems.where('listId').equals(list.id).toArray() : []),

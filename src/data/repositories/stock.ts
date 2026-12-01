@@ -8,11 +8,11 @@ import type { CoinDeTableDb } from '../db';
 
 export type NewLot = Omit<StockLot, 'id' | 'present'> & { present?: boolean };
 
-function newOperation(db: CoinDeTableDb, type: string, operationId: string, createdAt: string) {
+export function newOperation(db: CoinDeTableDb, type: string, operationId: string, createdAt: string) {
   return db.operations.add({ id: operationId, type, createdAt });
 }
 
-async function writeMovement(
+export async function writeMovement(
   db: CoinDeTableDb,
   lot: StockLot,
   next: LotState,
@@ -116,6 +116,18 @@ export async function discardLot(db: CoinDeTableDb, lotId: string, reason?: stri
     const next: LotState = lot.quantity === null ? { quantity: null, present: false } : { quantity: 0, present: false };
     await writeMovement(db, lot, next, reason ? `jeté : ${reason}` : 'jeté', operationId, now);
     return mustGet(db, lotId);
+  });
+}
+
+/**
+ * Supprime définitivement un lot et son historique (action explicite de l'utilisateur,
+ * contrairement à « Consommé » / « Jeter » qui gardent le lot visible à zéro).
+ */
+export async function deleteLot(db: CoinDeTableDb, lotId: string): Promise<void> {
+  await db.transaction('rw', db.stockLots, db.stockMovements, async () => {
+    await mustGet(db, lotId);
+    await db.stockMovements.where('lotId').equals(lotId).delete();
+    await db.stockLots.delete(lotId);
   });
 }
 

@@ -1,5 +1,5 @@
 import { useLiveQuery } from 'dexie-react-hooks';
-import { Minus, Plus } from 'lucide-react';
+import { Minus, Plus, Trash2 } from 'lucide-react';
 import { useMemo, useState, type FormEvent } from 'react';
 import { ItemPicker, resolveRef } from '../../components/ItemPicker';
 import { PageHeader } from '../../components/PageHeader';
@@ -9,6 +9,7 @@ import {
   addLot,
   adjustLot,
   consumeLot,
+  deleteLot,
   discardLot,
   lotHistory,
   setLotPresence,
@@ -292,6 +293,7 @@ function LotRow({ lot, today }: { lot: StockLot; today: string }) {
   const db = useDb();
   const [error, setError] = useState<string | null>(null);
   const [editing, setEditing] = useState(false);
+  const [confirmDelete, setConfirmDelete] = useState(false);
   const [value, setValue] = useState('');
   const [history, setHistory] = useState<Awaited<ReturnType<typeof lotHistory>> | null>(null);
   const unknown = lot.quantity === null;
@@ -366,6 +368,9 @@ function LotRow({ lot, today }: { lot: StockLot; today: string }) {
             Corriger
           </button>
         ) : null}
+        <button type="button" className="btn" onClick={() => setConfirmDelete((v) => !v)} aria-expanded={confirmDelete}>
+          <Trash2 size={16} aria-hidden="true" /> Supprimer
+        </button>
         <button
           type="button"
           className="btn"
@@ -375,6 +380,19 @@ function LotRow({ lot, today }: { lot: StockLot; today: string }) {
           Historique
         </button>
       </div>
+      {confirmDelete ? (
+        <div className="notice notice--confirm" role="group" aria-label="Confirmer la suppression">
+          <p>Supprimer ce lot et son historique ? Cette action est définitive.</p>
+          <div className="btn-row">
+            <button type="button" className="btn btn--danger" onClick={() => void run(() => deleteLot(db, lot.id))}>
+              Oui, supprimer
+            </button>
+            <button type="button" className="btn" onClick={() => setConfirmDelete(false)}>
+              Annuler
+            </button>
+          </div>
+        </div>
+      ) : null}
       {editing ? (
         <form
           className="qty-row"

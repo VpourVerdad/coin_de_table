@@ -191,6 +191,9 @@ export const recipe = z.object({
   steps: z.array(z.string()),
   tags: z.array(z.string()),
   notes: z.string().optional(),
+  difficulty: z.enum(['facile', 'moyen', 'difficile']).optional(),
+  /** Déclaration de l'utilisateur, distincte du statut calculé à partir des ingrédients. */
+  declaredDiet: z.object({ vegetarian: ternary, vegan: ternary }).optional(),
   favorite: z.boolean(),
   source: z.string(),
   updatedAt: isoDateTime,
@@ -271,6 +274,8 @@ export const settings = z.object({
   favoriteGtins: z.array(z.string()).optional(),
   /** Version du catalogue d'aliments déjà chargée en base. */
   catalogueVersion: z.string().optional(),
+  /** Version des recettes d'exemple déjà chargées (une recette supprimée ne revient pas). */
+  seedRecipesVersion: z.string().optional(),
 });
 export type Settings = z.infer<typeof settings>;
 

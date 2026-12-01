@@ -5,8 +5,11 @@ import { VitePWA } from 'vite-plugin-pwa';
 // Sous-chemin de déploiement (ex. « /coin_de_table/ » sur GitHub Pages). « / » par défaut.
 const base = process.env.BASE_PATH ?? '/';
 
+const build = `${new Date().toISOString().slice(0, 16).replace('T', ' ')} UTC`;
+
 export default defineConfig({
   base,
+  define: { __APP_BUILD__: JSON.stringify(build) },
   plugins: [
     react(),
     VitePWA({
