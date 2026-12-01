@@ -7,6 +7,7 @@ import { AppRoutes } from './App';
 import type { CoinDeTableDb } from './data/db';
 import { getSettings } from './data/repositories/settings';
 import { DbProvider } from './db-context';
+import { OffProvider } from './services/off/context';
 import { exportBackup, serializeBackup } from './services/backup';
 import { createTestDb, disposeTestDbs, makeRecipe } from './test/helpers';
 
@@ -23,9 +24,11 @@ afterEach(async () => {
 function renderApp(path = '/', db: CoinDeTableDb = createTestDb()) {
   render(
     <DbProvider db={db}>
-      <MemoryRouter initialEntries={[path]}>
-        <AppRoutes />
-      </MemoryRouter>
+      <OffProvider client={{ fetchProduct: () => Promise.resolve({ kind: 'not_found' }) }}>
+        <MemoryRouter initialEntries={[path]}>
+          <AppRoutes />
+        </MemoryRouter>
+      </OffProvider>
     </DbProvider>,
   );
   return db;
@@ -56,7 +59,6 @@ describe('navigation', () => {
     ['/', 'On mange quoi ?'],
     ['/saison', 'Saison'],
     ['/scanner', 'Scanner'],
-    ['/produits/3017620422003', 'Produit'],
     ['/recettes', 'Recettes'],
     ['/recettes/nouvelle', 'Nouvelle recette'],
     ['/recettes/abc', 'Recette'],

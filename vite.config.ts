@@ -31,6 +31,19 @@ export default defineConfig({
       workbox: {
         globPatterns: ['**/*.{js,css,html,webp,png,woff2,json}'],
         navigateFallback: 'index.html',
+        // Images de produits Open Food Facts : cache borné (50 entrées, 30 jours). Les réponses de
+        // l'API ne passent pas par le service worker : elles sont conservées dans IndexedDB.
+        runtimeCaching: [
+          {
+            urlPattern: /^https:\/\/images\.openfoodfacts\.org\//,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'off-images',
+              expiration: { maxEntries: 50, maxAgeSeconds: 30 * 24 * 60 * 60, purgeOnQuotaError: true },
+              cacheableResponse: { statuses: [0, 200] },
+            },
+          },
+        ],
         cleanupOutdatedCaches: true,
         inlineWorkboxRuntime: true,
       },

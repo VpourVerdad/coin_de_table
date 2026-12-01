@@ -94,8 +94,17 @@ En local, le sous-chemin est facultatif : `npm run dev` sert à la racine.
 
 - Pas de cache d'images distant ; les images sont embarquées (1,6 Mo).
 - La quantité à racheter n'est pas calculée : un produit à racheter est ajouté sans quantité.
-- Les recettes, le scanner, le planning et la nutrition arrivent aux lots 3 à 5.
+- Les recettes, le planning et la nutrition arrivent aux lots 3 à 5.
+
+## Lot 3 : scanner, Open Food Facts, statut végétarien / vegan
+
+- **Scanner** : caméra (`BarcodeDetector` si disponible, sinon ZXing chargé à la demande) ou saisie manuelle. Le code est validé (8, 12, 13 ou 14 chiffres, clé de contrôle) avant tout appel réseau. La caméra n'est demandée qu'au clic et libérée en quittant l'écran. Le refus de permission, l'absence de caméra ou un contexte non sécurisé donnent un message clair ; la saisie manuelle reste possible.
+- **Open Food Facts** (API v2, lecture seule) : délai de 8 s, 2 nouvelles tentatives (réseau, délai, 5xx uniquement), limite locale de 15 requêtes/minute (limite publique d'Open Food Facts pour la lecture). Un code inconnu (404 ou `status: 0`) propose de créer une fiche locale. Les fiches consultées sont gardées 7 jours dans IndexedDB et restent lisibles hors ligne ; les images OFF sont mises en cache 30 jours.
+- **Licences** : base ODbL, contenus DbCL, images CC BY-SA. L'attribution et le lien vers la fiche d'origine sont affichés sur chaque fiche.
+- **Moteur de statut** (`src/domain/diet`, règles `diet-rules-1`) : deux axes indépendants, végétarien et vegan, chacun OUI / NON / INCONNU. OUI exige une liste d'ingrédients structurée et complète côté OFF ; un NON certain vient de règles locales ou des ingrédients OFF. Les indices OFF (`maybe-vegan`, etc.) ne sont que des indications. En cas de conflit, le résultat est INCONNU sauf NON certain. Traces et allergènes sont séparés du statut. Les arômes simples restent une note sans effet.
+- **Classification personnelle** : visible, avec motif, réversible, stockée à part (`dietOverrides`) ; un avertissement apparaît si elle contredit l'analyse. La préférence (végétarien / vegan) ne sert que de filtre de compatibilité.
+- **Limites** : les règles ne sont pas exhaustives, un statut n'est jamais une certification. Le User-Agent demandé par OFF ne peut pas être fixé depuis un navigateur. La caméra et l'API réelle n'ont été testées que par simulation (tests unitaires, UI et e2e) ; à vérifier sur Android.
 
 ## Prochaine étape
 
-Lot 2 (voir `SPEC.md`) : catalogue de saison avec images, garde-manger et courses (seuils, unités, lots, transfert idempotent, test hors ligne).
+Lot 4 (voir `SPEC.md`).

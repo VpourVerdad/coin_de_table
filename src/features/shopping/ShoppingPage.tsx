@@ -20,7 +20,7 @@ import { formatQuantity, UNITS } from '../../domain/units';
 import { useFoodIndex, useFoods } from '../../hooks/useFoods';
 import { useItemName } from '../../hooks/useItemName';
 
-const ORIGIN_LABELS: Record<string, string> = { manuel: 'ajout manuel', saison: 'saison', 'stock-faible': 'stock faible' };
+const ORIGIN_LABELS: Record<string, string> = { manuel: 'ajout manuel', saison: 'saison', 'stock-faible': 'stock faible', scan: 'scan' };
 
 export function ShoppingPage() {
   const db = useDb();
