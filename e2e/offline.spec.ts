@@ -106,3 +106,36 @@ test('pas de défilement horizontal à 360 px', async ({ page, server }) => {
     expect(overflow, `débordement sur ${path}`).toBeLessThanOrEqual(0);
   }
 });
+
+test('lot 2 : saison, courses et garde-manger fonctionnent serveur arrêté', async ({ page, server }) => {
+  await page.goto('/saison');
+  await waitForServiceWorkerControl(page);
+  await expect(page.getByRole('heading', { level: 1, name: 'Saison' })).toBeVisible();
+  await page.getByRole('searchbox').fill('epinard');
+  await expect(page.getByRole('link', { name: /Épinard/ })).toBeVisible();
+  // L'image du catalogue est dans le cache du service worker.
+  await page.getByRole('link', { name: /Épinard/ }).click();
+  await expect(page.getByRole('heading', { level: 1, name: 'Épinard' })).toBeVisible();
+  await page.getByRole('button', { name: /Aux courses/ }).click();
+  await expect(page.getByText('Épinard ajouté aux courses.')).toBeVisible();
+  await page.waitForTimeout(300);
+
+  await server.stop();
+  await page.reload();
+  await expect(page.getByRole('heading', { level: 1, name: 'Épinard' })).toBeVisible();
+  const imageOk = await page
+    .locator('img.food-image')
+    .first()
+    .evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth > 0);
+  expect(imageOk).toBe(true);
+
+  // Courses : l'article ajouté avant la coupure est là ; on coche, on termine, on retrouve le stock.
+  await page.getByRole('link', { name: 'Courses' }).click();
+  await page.getByRole('checkbox', { name: /Épinard/ }).click();
+  await expect(page.getByRole('checkbox', { name: /Épinard/ })).toBeChecked();
+  await page.getByRole('button', { name: 'Terminer les courses' }).click();
+  await page.getByRole('button', { name: 'Ranger dans le garde-manger' }).click();
+  await expect(page.getByText(/ajouté.* au garde-manger/)).toBeVisible();
+  await page.goto('/stock');
+  await expect(page.getByRole('heading', { name: 'Épinard' })).toBeVisible();
+});

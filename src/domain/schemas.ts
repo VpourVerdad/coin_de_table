@@ -63,10 +63,11 @@ export const nutrientsPer100 = z.object({
 });
 
 /**
- * Statut d'un mois : on distingue récolte, conservation et disponibilité toute l'année,
- * et « unknown » plutôt que d'inventer un mois.
+ * Statut d'un mois : « in_season » (de saison selon la source, sans distinction récolte / conservation),
+ * « harvest » et « storage » quand une source les distingue, « all_year » (toute l'année), « out »
+ * (hors saison selon la source) et « unknown » plutôt que d'inventer un mois.
  */
-export const seasonStatus = z.enum(['harvest', 'storage', 'all_year', 'out', 'unknown']);
+export const seasonStatus = z.enum(['in_season', 'harvest', 'storage', 'all_year', 'out', 'unknown']);
 
 export const food = z.object({
   id: z.string().min(1),
@@ -77,6 +78,8 @@ export const food = z.object({
   imageKey: z.string().optional(),
   seasonByMonth: z.array(seasonStatus).length(12),
   seasonSource: z.string().optional(),
+  /** Phrase d'explication affichée avec le calendrier (provenance, limites). */
+  seasonNote: z.string().optional(),
   nutrients: nutrientsPer100.optional(),
   diet: dietAssessment.optional(),
   source: z.string().optional(),
@@ -198,6 +201,8 @@ export const shoppingItem = z
     unit: z.string(),
     aisleId: z.string().min(1),
     checked: z.boolean(),
+    /** Ordre d'affichage dans le rayon (réordonnement manuel). */
+    position: z.number().int().nonnegative().optional(),
     origins: z.array(z.string()),
     note: z.string().optional(),
   })
@@ -245,6 +250,10 @@ export const settings = z.object({
   targets: nutrientValues.optional(),
   motion: motionPreference,
   locale: z.literal('fr'),
+  /** Aliments favoris du catalogue de saison. */
+  favoriteFoodIds: z.array(z.string()).optional(),
+  /** Version du catalogue d'aliments déjà chargée en base. */
+  catalogueVersion: z.string().optional(),
 });
 export type Settings = z.infer<typeof settings>;
 

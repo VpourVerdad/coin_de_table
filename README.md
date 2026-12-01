@@ -75,6 +75,27 @@ L'application est publiée à https://vpourverdad.github.io/coin_de_table/ par l
 
 En local, le sous-chemin est facultatif : `npm run dev` sert à la racine.
 
+## Lot 2 : saison, garde-manger, courses
+
+- **Saison** (`/saison`, `/saison/:id`) : 233 aliments, mois courant à Paris, navigation sur 12 mois, recherche insensible aux accents, filtres par catégorie, favoris, fiche avec calendrier annuel, provenance et ajout aux courses ou au garde-manger.
+- **Garde-manger** (`/stock`) : zones placard / frigo / congélateur / autres, lots multiples, quantité exacte ou mode « présent / absent », unités g, kg, ml, L, pièce, seuil de réapprovisionnement (agrégé par aliment et dimension), DLC / DDM, boutons + / −, consommé, jeter (raison facultative), correction, historique des mouvements, vue « À racheter » avec envoi aux courses sans doublon. Jamais de stock négatif.
+- **Courses** (`/courses`) : liste active groupée par rayon, fusion des mêmes aliments d'unités compatibles (provenance et notes conservées), cocher, réordonner, supprimer, progression. « Terminer » propose les quantités réellement achetées et les range dans le garde-manger ; l'opération est **idempotente** (identifiant d'opération unique par validation, liste verrouillée une fois terminée).
+- **Accueil** : panier de saison du mois et nombre de produits à racheter.
+
+### Données de saison : provenance et limites
+
+- Source : calendrier de saison de l'ADEME dans le dépôt Impact CO2 (licence MIT, élaboré avec la Fondation GoodPlanet), copie datée du 2026-12-01 dans `data-sources/ademe-saison.json`. 65 aliments du catalogue y sont rapprochés (voir `scripts/build-catalogue.py`).
+- La source ne distingue pas récolte et conservation : les mois sont « de saison » sans plus. Les produits présents sur 12 mois (banane, ananas, mangue) sont marqués « toute l'année » (essentiellement importés).
+- Les produits secs ou transformés (légumineuses, céréales, graines, épices, condiments, etc.) sont classés « toute l'année » par catégorie : c'est un classement, pas une donnée de récolte. Les aliments sans source (aromates frais, champignons, pomme de terre, courge butternut…) restent « saison non renseignée » : aucun mois n'est inventé.
+- Les variations régionales ne sont pas détaillées. Aucun conseil de cueillette de champignons sauvages.
+- Régénération : `python3 scripts/build-catalogue.py` (Pillow) produit `src/data/seed/catalogue.json` et `public/foods/*.webp` (256 px, 115 images). Les 118 aliments dont l'illustration est trop floue affichent le pictogramme de leur catégorie.
+
+### Limites connues du lot 2
+
+- Pas de cache d'images distant ; les images sont embarquées (1,6 Mo).
+- La quantité à racheter n'est pas calculée : un produit à racheter est ajouté sans quantité.
+- Les recettes, le scanner, le planning et la nutrition arrivent aux lots 3 à 5.
+
 ## Prochaine étape
 
 Lot 2 (voir `SPEC.md`) : catalogue de saison avec images, garde-manger et courses (seuils, unités, lots, transfert idempotent, test hors ligne).

@@ -1,0 +1,557 @@
+{
+ "source": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts",
+ "license": "MIT (code et données du dépôt, Datagir / ADEME) ; calendrier élaboré avec la Fondation GoodPlanet",
+ "retrievedAt": "2026-12-01",
+ "url": "https://github.com/incubateur-ademe/impactco2/blob/main/src/data/categories/fruitsetlegumes.ts",
+ "monthsConvention": "mois numérotés de 1 (janvier) à 12 (décembre) ici ; 0 à 11 dans la source",
+ "items": {
+  "fraise": [
+   5,
+   6,
+   7
+  ],
+  "pomme": [
+   1,
+   2,
+   3,
+   4,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "orange": [
+   1,
+   2,
+   3
+  ],
+  "citron": [
+   1,
+   2
+  ],
+  "ail": [
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "artichaut": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "asperge": [
+   4,
+   5,
+   6
+  ],
+  "betterave": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
+  "blette": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "carotte": [
+   1,
+   2,
+   3,
+   9,
+   10,
+   11,
+   12
+  ],
+  "celeri": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
+  "champignonmorille": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "chou": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
+  "choudebruxelles": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
+  "choufleur": [
+   1,
+   2,
+   3,
+   9,
+   10,
+   11,
+   12
+  ],
+  "concombre": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "courge": [
+   1,
+   9,
+   10,
+   11,
+   12
+  ],
+  "courgette": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "cresson": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "echalote": [
+   10,
+   11,
+   12
+  ],
+  "endive": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   10
+  ],
+  "epinard": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   9,
+   10,
+   11,
+   12
+  ],
+  "mangue": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "manguebateau": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "fenouil": [
+   4,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "haricotvert": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "laitue": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "mache": [
+   1,
+   2,
+   10,
+   11,
+   12
+  ],
+  "navet": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   10,
+   11,
+   12
+  ],
+  "mais": [
+   7,
+   8,
+   9
+  ],
+  "oignon": [
+   1,
+   2,
+   3,
+   4,
+   9,
+   10,
+   11,
+   12
+  ],
+  "panais": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
+  "petitpois": [
+   5,
+   6,
+   7
+  ],
+  "poireau": [
+   1,
+   2,
+   3,
+   4,
+   9,
+   10,
+   11,
+   12
+  ],
+  "poivron": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "potiron": [
+   1,
+   9,
+   10,
+   11,
+   12
+  ],
+  "radis": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "salsifis": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "topinambour": [
+   1,
+   2,
+   11,
+   12
+  ],
+  "cassis": [
+   6,
+   7,
+   8
+  ],
+  "chataigne": [
+   10,
+   11
+  ],
+  "clementine": [
+   1,
+   2,
+   11,
+   12
+  ],
+  "pamplemousse": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "coing": [
+   10
+  ],
+  "figue": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "groseille": [
+   6,
+   7,
+   8
+  ],
+  "kiwi": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "mandarine": [
+   1,
+   2,
+   11,
+   12
+  ],
+  "melon": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "mure": [
+   8,
+   9
+  ],
+  "nectarine": [
+   8,
+   9
+  ],
+  "myrtille": [
+   7,
+   8,
+   9
+  ],
+  "noisette": [
+   9,
+   10,
+   11
+  ],
+  "noix": [
+   9,
+   10
+  ],
+  "prune": [
+   7,
+   8,
+   9
+  ],
+  "reineclaude": [
+   9
+  ],
+  "rhubarbe": [
+   4,
+   5,
+   6
+  ],
+  "peche": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "cerise": [
+   6,
+   7
+  ],
+  "abricot": [
+   6,
+   7,
+   8
+  ],
+  "framboise": [
+   6,
+   7,
+   8
+  ],
+  "poire": [
+   1,
+   2,
+   3,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "raisin": [
+   9,
+   10
+  ],
+  "aubergine": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "brocoli": [
+   9,
+   10,
+   11
+  ],
+  "tomate": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "ananas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "banane": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "avocat": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "carambole": [
+   1,
+   11,
+   12
+  ],
+  "datte": [
+   1,
+   10,
+   11,
+   12
+  ],
+  "fruitdelapassion": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "grenade": [
+   1,
+   2,
+   11,
+   12
+  ],
+  "kaki": [
+   1,
+   10,
+   11,
+   12
+  ],
+  "noixdecoco": [
+   1,
+   2,
+   11,
+   12
+  ],
+  "pasteque": [
+   6,
+   7,
+   8,
+   9
+  ]
+ }
+}

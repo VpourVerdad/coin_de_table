@@ -77,8 +77,8 @@ describe('navigation', () => {
   });
 
   it("annonce honnêtement qu'un écran n'est pas encore livré", () => {
-    renderApp('/saison');
-    expect(screen.getByRole('status')).toHaveTextContent('Bientôt, au lot 2');
+    renderApp('/recettes');
+    expect(screen.getByRole('status')).toHaveTextContent('Bientôt, au lot 4');
   });
 
   it('propose un lien d\'évitement vers le contenu', () => {
