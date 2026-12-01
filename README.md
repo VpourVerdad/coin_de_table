@@ -94,7 +94,7 @@ En local, le sous-chemin est facultatif : `npm run dev` sert à la racine.
 
 - Pas de cache d'images distant ; les images sont embarquées (1,6 Mo).
 - La quantité à racheter n'est pas calculée : un produit à racheter est ajouté sans quantité.
-- Les recettes, le planning et la nutrition arrivent aux lots 3 à 5.
+- Le planning et la nutrition arrivent aux lots 3 à 5.
 
 ## Lot 3 : scanner, Open Food Facts, statut végétarien / vegan
 
@@ -105,6 +105,20 @@ En local, le sous-chemin est facultatif : `npm run dev` sert à la racine.
 - **Classification personnelle** : visible, avec motif, réversible, stockée à part (`dietOverrides`) ; un avertissement apparaît si elle contredit l'analyse. La préférence (végétarien / vegan) ne sert que de filtre de compatibilité.
 - **Limites** : les règles ne sont pas exhaustives, un statut n'est jamais une certification. Le User-Agent demandé par OFF ne peut pas être fixé depuis un navigateur. La caméra et l'API réelle n'ont été testées que par simulation (tests unitaires, UI et e2e) ; à vérifier sur Android.
 
+## Lot 4 : recettes, portions, anti-gaspi
+
+- **Recettes personnelles** : création, modification, duplication, suppression, favoris, photo locale (redimensionnée, jamais envoyée), ingrédients structurés (catalogue, produit ou nom libre, quantité et unité, facultatif), étapes ordonnées, étiquettes, notes, difficulté. Une recette planifiée (lot 5) demande une confirmation avant suppression ; le repas garde son titre.
+- **Recettes d'exemple** : 8 recettes originales écrites pour l'application (quantités indicatives), chargées une seule fois ; elles sont modifiables et supprimables, et une recette supprimée ne revient pas. Aucune recette n'est copiée depuis un site, et il n'y a pas de scraping.
+- **Portions** : les quantités sont recalculées proportionnellement ; un ingrédient sans quantité reste sans quantité.
+- **Disponibilité** : comparaison avec le garde-manger sans compter deux fois le même stock. Les unités sont converties dans la même dimension (g/kg, ml/L) mais jamais entre masse et pièces. Un stock de quantité inconnue ne permet pas de conclure : l'ingrédient est signalé « quantité inconnue », jamais « manquant ».
+- **Courses** : « Ajouter les manquants » ouvre un aperçu avec cases à cocher (les lignes incertaines sont décochées), puis fusionne avec la liste sans doublon.
+- **« J'ai cuisiné »** : quantités réellement utilisées modifiables, déduction en une seule transaction (date la plus proche d'abord), jamais sous zéro. Si le stock est insuffisant, rien n'est modifié tant que tu n'acceptes pas de ne déduire que ce qui existe. Les stocks de quantité inconnue ne sont jamais décrémentés. Journal de repas facultatif. Annulation par mouvements inverses, une seule fois.
+- **Statut végétarien / vegan** : calculé à partir des ingrédients (un ingrédient NON suffit pour NON ; OUI exige tous les ingrédients OUI ; sinon « à vérifier »). Les aliments bruts du catalogue sont classés par catégorie ; les produits transformés (sauces, sucre, confiture, pesto…) restent « à vérifier ». Les ingrédients facultatifs comptent aussi. Ta déclaration est affichée à part du statut calculé et sert aux filtres.
+- **Anti-gaspi** : les recettes qui utilisent un stock dont la DLC/DDM approche (3 jours ou moins, ou dépassée) sont proposées en tête. Une date n'est pas une garantie de consommabilité.
+- **Import / export JSON** (`coin-de-table-recettes`, version 1) : validation Zod, aperçu avant import, identifiants régénérés ; les photos ne sont pas incluses (elles sont dans la sauvegarde complète des réglages).
+- **Corrections** : suppression d'un lot du garde-manger (avec confirmation, historique supprimé), marge intérieure des formulaires (carte Courses, Scanner, fiche produit), réglages affichés sans attendre la base, bouton favori qui propose « Retirer des favoris ». Les réglages affichent la date de construction pour repérer une version en cache.
+- **Limites** : la difficulté et l'anti-gaspi se basent uniquement sur ce que tu saisis ; pas de calcul nutritionnel avant le lot 5 ; testé en simulation (tests unitaires, interface, Playwright), pas sur Android réel.
+
 ## Prochaine étape
 
-Lot 4 (voir `SPEC.md`).
+Lot 5 (voir `SPEC.md`) : planning et nutrition.

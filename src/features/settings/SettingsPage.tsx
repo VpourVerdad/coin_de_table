@@ -1,9 +1,8 @@
 import { useState, type ChangeEvent } from 'react';
 import { PageHeader } from '../../components/PageHeader';
-import { StateView } from '../../components/StateView';
 import { updateSettings } from '../../data/repositories/settings';
 import { useDb } from '../../db-context';
-import type { Settings } from '../../domain/schemas';
+import { DEFAULT_SETTINGS, type Settings } from '../../domain/schemas';
 import { useSettings } from '../../hooks/useSettings';
 import {
   backupFileName,
@@ -36,14 +35,14 @@ const MOTION_CHOICES: { value: Settings['motion']; label: string }[] = [
 
 export function SettingsPage() {
   const db = useDb();
-  const settings = useSettings();
+  // Les réglages s'affichent tout de suite avec les valeurs par défaut ; la base les remplace dès qu'elle répond.
+  const settings = useSettings() ?? DEFAULT_SETTINGS;
   const [message, setMessage] = useState<Message | null>(null);
   const [pending, setPending] = useState<Pending | null>(null);
   const [busy, setBusy] = useState(false);
   // Valeur affichée tout de suite pendant l'écriture : pas de décalage visible sur les boutons radio.
   const [draft, setDraft] = useState<Partial<Settings>>({});
 
-  if (!settings) return <StateView kind="loading" title="Chargement des réglages…" pose={null} />;
   const current: Settings = { ...settings, ...draft };
 
   async function change(patch: Partial<Omit<Settings, 'id' | 'locale'>>) {
@@ -209,6 +208,9 @@ export function SettingsPage() {
           </div>
         ) : null}
       </section>
+      <p className="muted small">
+        Version construite le {typeof __APP_BUILD__ === 'string' ? __APP_BUILD__ : 'développement'}. Si une correction n'apparaît pas, ferme complètement l'application puis rouvre-la.
+      </p>
     </>
   );
 }

@@ -23,7 +23,7 @@ afterEach(async () => {
 
 function renderApp(path = '/', db: CoinDeTableDb = createTestDb()) {
   render(
-    <DbProvider db={db}>
+    <DbProvider db={db} seedRecipes={false}>
       <OffProvider client={{ fetchProduct: () => Promise.resolve({ kind: 'not_found' }) }}>
         <MemoryRouter initialEntries={[path]}>
           <AppRoutes />
@@ -79,8 +79,8 @@ describe('navigation', () => {
   });
 
   it("annonce honnêtement qu'un écran n'est pas encore livré", () => {
-    renderApp('/recettes');
-    expect(screen.getByRole('status')).toHaveTextContent('Bientôt, au lot 4');
+    renderApp('/planning');
+    expect(screen.getByRole('status')).toHaveTextContent('Bientôt, au lot 5');
   });
 
   it('propose un lien d\'évitement vers le contenu', () => {

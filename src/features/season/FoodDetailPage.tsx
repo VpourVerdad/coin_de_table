@@ -77,7 +77,7 @@ export function FoodDetailPage() {
           onClick={() => void toggleFavorite(db, food.id)}
         >
           <Heart size={18} fill={fav ? 'currentColor' : 'none'} aria-hidden="true" />
-          {fav ? 'Dans mes favoris' : 'Ajouter aux favoris'}
+          {fav ? 'Retirer des favoris' : 'Ajouter aux favoris'}
         </button>
       </div>
 

@@ -257,7 +257,7 @@ function ProductView({ product, notice, refreshing, onRefresh }: { product: Prod
 
       <div className="btn-row">
         <button type="button" className="btn" aria-pressed={favorite} onClick={() => void toggleFavoriteProduct(db, product.gtin)}>
-          <Heart size={18} fill={favorite ? 'currentColor' : 'none'} aria-hidden="true" /> {favorite ? 'Dans mes favoris' : 'Ajouter aux favoris'}
+          <Heart size={18} fill={favorite ? 'currentColor' : 'none'} aria-hidden="true" /> {favorite ? 'Retirer des favoris' : 'Ajouter aux favoris'}
         </button>
         {product.local ? null : (
           <button type="button" className="btn" onClick={() => void onRefresh()} disabled={refreshing}>
