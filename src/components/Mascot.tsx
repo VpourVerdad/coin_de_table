@@ -16,7 +16,7 @@ export function Mascot({ pose, height }: { pose: MascotPose; height: number }) {
   return (
     <img
       className="mascot"
-      src={`/assets/gustave/${pose}.webp`}
+      src={`${import.meta.env.BASE_URL}assets/gustave/${pose}.webp`}
       alt=""
       width={Math.round((height * w) / h)}
       height={height}

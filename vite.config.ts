@@ -2,7 +2,11 @@ import { defineConfig } from 'vitest/config';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 
+// Sous-chemin de déploiement (ex. « /coin_de_table/ » sur GitHub Pages). « / » par défaut.
+const base = process.env.BASE_PATH ?? '/';
+
 export default defineConfig({
+  base,
   plugins: [
     react(),
     VitePWA({
@@ -12,8 +16,8 @@ export default defineConfig({
         short_name: 'Coin de Table',
         description: 'Le végétal, sans prise de bec. Compagnon végétarien et vegan.',
         lang: 'fr',
-        start_url: '/',
-        scope: '/',
+        start_url: base,
+        scope: base,
         display: 'standalone',
         orientation: 'portrait',
         theme_color: '#244B3C',

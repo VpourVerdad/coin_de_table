@@ -69,6 +69,12 @@ Reste à faire :
 - Le champ `alt` du manifeste `{slug, path, source, license, author, alt}` n'existe pas encore.
 - Les images ne sont pas une source nutritionnelle.
 
+## Déploiement (GitHub Pages)
+
+L'application est publiée à https://vpourverdad.github.io/coin_de_table/ par le workflow `.github/workflows/deploy.yml` à chaque envoi sur `main` (lint, tests, build avec `BASE_PATH=/coin_de_table/`). Pour installer sur Android : ouvrir l'adresse dans Chrome, menu ⋮, « Installer l'application ». Les données restent sur l'appareil (IndexedDB) ; l'adresse de déploiement est propre à chaque navigateur, donc les données ne se partagent pas entre deux appareils (utiliser la sauvegarde JSON des Réglages).
+
+En local, le sous-chemin est facultatif : `npm run dev` sert à la racine.
+
 ## Prochaine étape
 
 Lot 2 (voir `SPEC.md`) : catalogue de saison avec images, garde-manger et courses (seuils, unités, lots, transfert idempotent, test hors ligne).
