@@ -520,24 +520,6 @@
   "sourceHeight": 43
  },
  {
-  "id": "ciboule",
-  "reasons": [
-   "source_inferieure_60px",
-   "residu_texte_ou_decoupe_signale"
-  ],
-  "sourceWidth": 62,
-  "sourceHeight": 46
- },
- {
-  "id": "marjolaine",
-  "reasons": [
-   "source_inferieure_60px",
-   "residu_texte_ou_decoupe_signale"
-  ],
-  "sourceWidth": 63,
-  "sourceHeight": 43
- },
- {
   "id": "melisse",
   "reasons": [
    "source_inferieure_60px"
@@ -952,15 +934,6 @@
   ],
   "sourceWidth": 40,
   "sourceHeight": 34
- },
- {
-  "id": "confiture",
-  "reasons": [
-   "source_inferieure_60px",
-   "residu_texte_ou_decoupe_signale"
-  ],
-  "sourceWidth": 72,
-  "sourceHeight": 33
  },
  {
   "id": "puree-d-oleagineux",

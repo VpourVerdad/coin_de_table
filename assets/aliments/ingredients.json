@@ -1625,9 +1625,9 @@
   "category": "aromates",
   "image": "images/aromates/ciboule.png",
   "webp": "images/aromates/ciboule.webp",
-  "sourceWidth": 62,
-  "sourceHeight": 46,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 1254,
+  "sourceHeight": 1254,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "marjolaine",
@@ -1635,9 +1635,9 @@
   "category": "aromates",
   "image": "images/aromates/marjolaine.png",
   "webp": "images/aromates/marjolaine.webp",
-  "sourceWidth": 63,
-  "sourceHeight": 43,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 1254,
+  "sourceHeight": 1254,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "melisse",
@@ -2185,9 +2185,9 @@
   "category": "autres",
   "image": "images/autres/confiture.png",
   "webp": "images/autres/confiture.webp",
-  "sourceWidth": 72,
-  "sourceHeight": 33,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 1254,
+  "sourceHeight": 1254,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "puree-d-oleagineux",

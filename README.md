@@ -24,14 +24,13 @@ Maquettes (logo, charte, 5 écrans, animations) : https://claude.ai/artifact/MUt
 Catalogue cohérent (233 ids uniques, tous les fichiers présents, 512 × 512). Corrigé :
 
 - Identifiants : `uf` → `oeuf`, `huile-dolive` → `huile-d-olive`, `puree-doleagineux` → `puree-d-oleagineux`, `pois-dangole` → `pois-d-angole`. Table de correspondance dans `assets/aliments/id-migration.json` (à utiliser si des données existantes référencent les anciens ids).
-- Six illustrations refaites en haute résolution (sources d'environ 1250 px, fond transparent) : `spiruline`, `haricot-soja`, `gingembre-poudre`, `edamame`, `coriandre-graine`, `cerfeuil`.
-- Provenance : `assets/aliments/manifest.json`. L'auteur est renseigné d'après l'historique du projet (génération assistée par IA) ; **aucune licence n'est établie**, ce qui est indiqué tel quel. À clarifier avant toute publication.
+- Neuf illustrations refaites en haute résolution (sources d'environ 1250 px, fond transparent) : `spiruline`, `haricot-soja`, `gingembre-poudre`, `edamame`, `coriandre-graine`, `cerfeuil`, `marjolaine`, `ciboule`, `confiture`.
+- Provenance : `assets/aliments/manifest.json`. L'auteur est renseigné d'après l'historique du projet (génération assistée par IA) ; **aucune licence n'est établie**, ce qui est indiqué tel quel. L'application est à usage strictement personnel (un seul utilisateur) ; ce point ne devra être clarifié que si elle est un jour diffusée à d'autres personnes.
 
 Reste à faire :
 
-- 121 images viennent de sources de moins de 60 px (`quality-report.json`, statut `a_remplacer`) : floues une fois agrandies. En production, afficher le pictogramme de la catégorie pour ces entrées et ne jamais montrer l'image d'un autre aliment.
-- Restes de texte ou de découpe signalés mais pas encore refaits : `ciboule`, `marjolaine`, `confiture`.
-- Les 106 autres images sont marquées `non_valide_visuellement` : aucune validation graphique n'a été faite.
+- 118 images viennent de sources de moins de 60 px (`quality-report.json`, statut `a_remplacer`) : floues une fois agrandies. En production, afficher le pictogramme de la catégorie pour ces entrées et ne jamais montrer l'image d'un autre aliment.
+- Les 115 autres images sont marquées `non_valide_visuellement` : aucune validation graphique n'a été faite.
 - Le champ `alt` du manifeste `{slug, path, source, license, author, alt}` n'existe pas encore.
 - Les images ne sont pas une source nutritionnelle.
 

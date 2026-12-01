@@ -1462,18 +1462,18 @@
   "image": "images/aromates/ciboule.png",
   "webp": "images/aromates/ciboule.webp",
   "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
-  "source": "Bibliothèque Coin de Table V2",
+  "source": "Bibliothèque Coin de Table V3, illustration refaite (haute résolution)",
   "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
-  "qualityStatus": "a_remplacer"
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "marjolaine",
   "image": "images/aromates/marjolaine.png",
   "webp": "images/aromates/marjolaine.webp",
   "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
-  "source": "Bibliothèque Coin de Table V2",
+  "source": "Bibliothèque Coin de Table V3, illustration refaite (haute résolution)",
   "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
-  "qualityStatus": "a_remplacer"
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "melisse",
@@ -1966,9 +1966,9 @@
   "image": "images/autres/confiture.png",
   "webp": "images/autres/confiture.webp",
   "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
-  "source": "Bibliothèque Coin de Table V2",
+  "source": "Bibliothèque Coin de Table V3, illustration refaite (haute résolution)",
   "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
-  "qualityStatus": "a_remplacer"
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "puree-d-oleagineux",
