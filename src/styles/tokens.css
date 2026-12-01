@@ -1,0 +1,29 @@
+/* Tokens de la charte (DESIGN.md). Texte marine sur crème/jaune/sauge, blanc sur vert/rouge/ambre foncés. */
+:root {
+  --primary: #244b3c;
+  --background: #fff8e9;
+  --surface: #ffffff;
+  --ink: #0b1b33;
+  --duck: #f6cc50;
+  --orange: #ee963e;
+  --sage: #c5d8ac;
+  --danger: #a83c35;
+  --warning: #80520e;
+  --muted: #4b5a6e;
+  --line: #e4d9be;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  --radius-card: 16px;
+  --radius-button: 12px;
+  --touch: 48px;
+  --nav-height: 76px;
+
+  --font-title: 'Nunito Sans', system-ui, sans-serif;
+  --font-text: 'DM Sans', system-ui, sans-serif;
+}
