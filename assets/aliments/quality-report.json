@@ -1,0 +1,973 @@
+[
+ {
+  "id": "chou-de-bruxelles",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 59,
+  "sourceHeight": 49
+ },
+ {
+  "id": "chou-kale",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 61,
+  "sourceHeight": 54
+ },
+ {
+  "id": "mache",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 58,
+  "sourceHeight": 49
+ },
+ {
+  "id": "roquette",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 57,
+  "sourceHeight": 51
+ },
+ {
+  "id": "celeri-rave",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 62,
+  "sourceHeight": 54
+ },
+ {
+  "id": "topinambour",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 63,
+  "sourceHeight": 45
+ },
+ {
+  "id": "potimarron",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 63,
+  "sourceHeight": 56
+ },
+ {
+  "id": "patidou",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 60,
+  "sourceHeight": 56
+ },
+ {
+  "id": "rutabaga",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 53,
+  "sourceHeight": 50
+ },
+ {
+  "id": "salsifis",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 64,
+  "sourceHeight": 51
+ },
+ {
+  "id": "endive",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 52,
+  "sourceHeight": 51
+ },
+ {
+  "id": "fenouillette",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 56,
+  "sourceHeight": 51
+ },
+ {
+  "id": "oseille",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 62,
+  "sourceHeight": 50
+ },
+ {
+  "id": "cresson",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 49,
+  "sourceHeight": 51
+ },
+ {
+  "id": "cote-de-blette",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 66,
+  "sourceHeight": 51
+ },
+ {
+  "id": "raifort",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 56,
+  "sourceHeight": 51
+ },
+ {
+  "id": "gingembre",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 62,
+  "sourceHeight": 47
+ },
+ {
+  "id": "nectarine",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 51,
+  "sourceHeight": 47
+ },
+ {
+  "id": "figue",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 54,
+  "sourceHeight": 51
+ },
+ {
+  "id": "grenade",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 50,
+  "sourceHeight": 49
+ },
+ {
+  "id": "melon",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 56,
+  "sourceHeight": 48
+ },
+ {
+  "id": "pasteque",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 60,
+  "sourceHeight": 44
+ },
+ {
+  "id": "mangue",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 62,
+  "sourceHeight": 49
+ },
+ {
+  "id": "ananas",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 46,
+  "sourceHeight": 53
+ },
+ {
+  "id": "litchi",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 54,
+  "sourceHeight": 45
+ },
+ {
+  "id": "kaki",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 53,
+  "sourceHeight": 41
+ },
+ {
+  "id": "coing",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 49,
+  "sourceHeight": 42
+ },
+ {
+  "id": "groseille",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 48,
+  "sourceHeight": 43
+ },
+ {
+  "id": "mure",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 45,
+  "sourceHeight": 43
+ },
+ {
+  "id": "cassis",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 52,
+  "sourceHeight": 34
+ },
+ {
+  "id": "rhubarbe",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 61,
+  "sourceHeight": 50
+ },
+ {
+  "id": "haricot-mungo",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 52,
+  "sourceHeight": 36
+ },
+ {
+  "id": "soja",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 56,
+  "sourceHeight": 35
+ },
+ {
+  "id": "pois-sec",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 57,
+  "sourceHeight": 35
+ },
+ {
+  "id": "lupin",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 56,
+  "sourceHeight": 35
+ },
+ {
+  "id": "pois-d-angole",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 52,
+  "sourceHeight": 36
+ },
+ {
+  "id": "azuki",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 53,
+  "sourceHeight": 36
+ },
+ {
+  "id": "haricot-pinto",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 57,
+  "sourceHeight": 37
+ },
+ {
+  "id": "haricot-coco",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 59,
+  "sourceHeight": 36
+ },
+ {
+  "id": "boulgour",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 69,
+  "sourceHeight": 46
+ },
+ {
+  "id": "orge",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 66,
+  "sourceHeight": 41
+ },
+ {
+  "id": "epeautre",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 68,
+  "sourceHeight": 43
+ },
+ {
+  "id": "ble",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 67,
+  "sourceHeight": 42
+ },
+ {
+  "id": "petit-epeautre",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 67,
+  "sourceHeight": 41
+ },
+ {
+  "id": "amarante",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 68,
+  "sourceHeight": 40
+ },
+ {
+  "id": "mais-grain",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 67,
+  "sourceHeight": 43
+ },
+ {
+  "id": "polenta",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 66,
+  "sourceHeight": 43
+ },
+ {
+  "id": "teff",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 66,
+  "sourceHeight": 43
+ },
+ {
+  "id": "graine-de-chanvre",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 54,
+  "sourceHeight": 30
+ },
+ {
+  "id": "graine-de-nigelle",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 49,
+  "sourceHeight": 30
+ },
+ {
+  "id": "graine-de-colza",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 48,
+  "sourceHeight": 31
+ },
+ {
+  "id": "pistache",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 45,
+  "sourceHeight": 38
+ },
+ {
+  "id": "noix-de-pecan",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 52,
+  "sourceHeight": 31
+ },
+ {
+  "id": "noix-du-bresil",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 49,
+  "sourceHeight": 28
+ },
+ {
+  "id": "macadamia",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 47,
+  "sourceHeight": 28
+ },
+ {
+  "id": "pignon-de-pin",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 43,
+  "sourceHeight": 27
+ },
+ {
+  "id": "cacahuete",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 48,
+  "sourceHeight": 32
+ },
+ {
+  "id": "trompette-de-la-mort",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 55,
+  "sourceHeight": 40
+ },
+ {
+  "id": "pied-de-mouton",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 55,
+  "sourceHeight": 42
+ },
+ {
+  "id": "lactaire",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 53,
+  "sourceHeight": 40
+ },
+ {
+  "id": "coprin",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 38,
+  "sourceHeight": 45
+ },
+ {
+  "id": "enoki",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 54,
+  "sourceHeight": 35
+ },
+ {
+  "id": "nameko",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 55,
+  "sourceHeight": 37
+ },
+ {
+  "id": "maitake",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 69,
+  "sourceHeight": 37
+ },
+ {
+  "id": "aneth",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 42,
+  "sourceHeight": 43
+ },
+ {
+  "id": "ciboule",
+  "reasons": [
+   "source_inferieure_60px",
+   "residu_texte_ou_decoupe_signale"
+  ],
+  "sourceWidth": 62,
+  "sourceHeight": 46
+ },
+ {
+  "id": "marjolaine",
+  "reasons": [
+   "source_inferieure_60px",
+   "residu_texte_ou_decoupe_signale"
+  ],
+  "sourceWidth": 63,
+  "sourceHeight": 43
+ },
+ {
+  "id": "melisse",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 43,
+  "sourceHeight": 45
+ },
+ {
+  "id": "verveine",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 44,
+  "sourceHeight": 46
+ },
+ {
+  "id": "curcuma",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 53,
+  "sourceHeight": 26
+ },
+ {
+  "id": "curry",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 53,
+  "sourceHeight": 26
+ },
+ {
+  "id": "paprika",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 53,
+  "sourceHeight": 26
+ },
+ {
+  "id": "piment",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 52,
+  "sourceHeight": 25
+ },
+ {
+  "id": "cumin",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 51,
+  "sourceHeight": 25
+ },
+ {
+  "id": "fenugrec",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 51,
+  "sourceHeight": 26
+ },
+ {
+  "id": "cannelle",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 56,
+  "sourceHeight": 25
+ },
+ {
+  "id": "cardamome",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 48,
+  "sourceHeight": 29
+ },
+ {
+  "id": "clou-de-girofle",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 50,
+  "sourceHeight": 28
+ },
+ {
+  "id": "muscade",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 43,
+  "sourceHeight": 27
+ },
+ {
+  "id": "poivre",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 51,
+  "sourceHeight": 28
+ },
+ {
+  "id": "baie-rose",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 51,
+  "sourceHeight": 29
+ },
+ {
+  "id": "anis-etoile",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 49,
+  "sourceHeight": 33
+ },
+ {
+  "id": "fenouil-graine",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 48,
+  "sourceHeight": 26
+ },
+ {
+  "id": "sesame-grille",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 52,
+  "sourceHeight": 26
+ },
+ {
+  "id": "ras-el-hanout",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 56,
+  "sourceHeight": 29
+ },
+ {
+  "id": "lait",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 31,
+  "sourceHeight": 40
+ },
+ {
+  "id": "yaourt",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 50,
+  "sourceHeight": 38
+ },
+ {
+  "id": "fromage-frais",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 61,
+  "sourceHeight": 37
+ },
+ {
+  "id": "fromage-a-pate-molle",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 61,
+  "sourceHeight": 32
+ },
+ {
+  "id": "fromage-a-pate-pressee",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 65,
+  "sourceHeight": 36
+ },
+ {
+  "id": "fromage-a-pate-persillee",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 49,
+  "sourceHeight": 29
+ },
+ {
+  "id": "fromage-vegetal",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 54,
+  "sourceHeight": 28
+ },
+ {
+  "id": "creme-fraiche",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 51,
+  "sourceHeight": 29
+ },
+ {
+  "id": "oeuf",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 33,
+  "sourceHeight": 32
+ },
+ {
+  "id": "huile-d-olive",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 27,
+  "sourceHeight": 39
+ },
+ {
+  "id": "huile-de-tournesol",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 29,
+  "sourceHeight": 39
+ },
+ {
+  "id": "huile-de-colza",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 28,
+  "sourceHeight": 39
+ },
+ {
+  "id": "huile-de-sesame",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 28,
+  "sourceHeight": 40
+ },
+ {
+  "id": "huile-de-noix",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 28,
+  "sourceHeight": 39
+ },
+ {
+  "id": "vinaigre-balsamique",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 27,
+  "sourceHeight": 40
+ },
+ {
+  "id": "vinaigre-de-cidre",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 28,
+  "sourceHeight": 40
+ },
+ {
+  "id": "vinaigre-de-vin",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 28,
+  "sourceHeight": 40
+ },
+ {
+  "id": "sauce-soja",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 28,
+  "sourceHeight": 33
+ },
+ {
+  "id": "sauce-tamari",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 32,
+  "sourceHeight": 32
+ },
+ {
+  "id": "sauce-teriyaki",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 33,
+  "sourceHeight": 33
+ },
+ {
+  "id": "moutarde",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 42,
+  "sourceHeight": 29
+ },
+ {
+  "id": "ketchup",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 33,
+  "sourceHeight": 35
+ },
+ {
+  "id": "mayonnaise-vegetale",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 47,
+  "sourceHeight": 30
+ },
+ {
+  "id": "sauce-tomate",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 38,
+  "sourceHeight": 29
+ },
+ {
+  "id": "pesto",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 43,
+  "sourceHeight": 31
+ },
+ {
+  "id": "bouillon-vegetal",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 49,
+  "sourceHeight": 30
+ },
+ {
+  "id": "levure-chimique",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 50,
+  "sourceHeight": 31
+ },
+ {
+  "id": "bicarbonate",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 54,
+  "sourceHeight": 33
+ },
+ {
+  "id": "fecule-de-mais",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 52,
+  "sourceHeight": 35
+ },
+ {
+  "id": "agar-agar",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 59,
+  "sourceHeight": 32
+ },
+ {
+  "id": "gelifiant-vegetal",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 55,
+  "sourceHeight": 33
+ },
+ {
+  "id": "sucre",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 46,
+  "sourceHeight": 31
+ },
+ {
+  "id": "sucre-complet",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 52,
+  "sourceHeight": 31
+ },
+ {
+  "id": "miel",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 40,
+  "sourceHeight": 34
+ },
+ {
+  "id": "confiture",
+  "reasons": [
+   "source_inferieure_60px",
+   "residu_texte_ou_decoupe_signale"
+  ],
+  "sourceWidth": 72,
+  "sourceHeight": 33
+ },
+ {
+  "id": "puree-d-oleagineux",
+  "reasons": [
+   "source_inferieure_60px"
+  ],
+  "sourceWidth": 41,
+  "sourceHeight": 28
+ }
+]

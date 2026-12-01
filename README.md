@@ -15,18 +15,25 @@ Le repo contient les spécifications, la charte et les assets. Aucun code d'appl
 - `DESIGN.md` : charte graphique, tokens CSS, microcopy, animations.
 - `START.md` : prompt de démarrage à donner à Claude Code.
 - `assets/` : logo, icône et poses de Gustave (prototypes issus d'une planche, pas des masters vectoriels).
-- `assets/aliments/` : bibliothèque de 233 illustrations d'ingrédients (PNG et WebP 512 × 512) et son catalogue `ingredients.json`.
+- `assets/aliments/` : bibliothèque de 233 illustrations d'ingrédients (PNG et WebP 512 × 512) et son catalogue `ingredients.json`, avec `manifest.json` (provenance) et `quality-report.json`.
 
 Maquettes (logo, charte, 5 écrans, animations) : https://claude.ai/artifact/MUtK2854N5bUHmQDrNDcEN
 
-## Bibliothèque d'aliments : points à corriger
+## Bibliothèque d'aliments : état après les corrections V3
 
-Contrôle visuel fait sur l'ensemble des 233 images. Le catalogue est cohérent (ids uniques, tous les fichiers présents, 512 × 512), mais :
+Catalogue cohérent (233 ids uniques, tous les fichiers présents, 512 × 512). Corrigé :
 
-- Identifiants à corriger : `uf` devrait être `oeuf` (le « œ » a été perdu), et `huile-dolive`, `puree-doleagineux` ont perdu leur apostrophe.
-- Images avec des restes de texte ou de découpe à refaire : `coriandre-graine`, `gingembre-poudre`, `edamame`, `haricot-soja`, `spiruline`, `cerfeuil`, `ciboule`, `marjolaine`, `confiture`.
-- 127 images viennent de sources de moins de 60 px (champ `sourceWidth` / `sourceHeight`) et sont agrandies : elles sont floues ou pixelisées, surtout les huiles, vinaigres, sauces, fromages, épices et le lait.
-- Les images ne sont pas une source nutritionnelle. Aucune licence ni auteur n'est renseigné : à compléter dans le manifeste `{slug, path, source, license, author, alt}` demandé par `DESIGN.md`.
+- Identifiants : `uf` → `oeuf`, `huile-dolive` → `huile-d-olive`, `puree-doleagineux` → `puree-d-oleagineux`, `pois-dangole` → `pois-d-angole`. Table de correspondance dans `assets/aliments/id-migration.json` (à utiliser si des données existantes référencent les anciens ids).
+- Six illustrations refaites en haute résolution (sources d'environ 1250 px, fond transparent) : `spiruline`, `haricot-soja`, `gingembre-poudre`, `edamame`, `coriandre-graine`, `cerfeuil`.
+- Provenance : `assets/aliments/manifest.json`. L'auteur est renseigné d'après l'historique du projet (génération assistée par IA) ; **aucune licence n'est établie**, ce qui est indiqué tel quel. À clarifier avant toute publication.
+
+Reste à faire :
+
+- 121 images viennent de sources de moins de 60 px (`quality-report.json`, statut `a_remplacer`) : floues une fois agrandies. En production, afficher le pictogramme de la catégorie pour ces entrées et ne jamais montrer l'image d'un autre aliment.
+- Restes de texte ou de découpe signalés mais pas encore refaits : `ciboule`, `marjolaine`, `confiture`.
+- Les 106 autres images sont marquées `non_valide_visuellement` : aucune validation graphique n'a été faite.
+- Le champ `alt` du manifeste `{slug, path, source, license, author, alt}` n'existe pas encore.
+- Les images ne sont pas une source nutritionnelle.
 
 ## Prochaine étape
 
