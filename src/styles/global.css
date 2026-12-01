@@ -428,7 +428,7 @@ html[data-motion='reduce'] *::after {
   gap: var(--space-2);
 }
 .chip--button {
-  min-height: 40px;
+  min-height: 44px;
   padding: 4px 14px;
   border: 2px solid var(--ink);
   background: var(--surface);
@@ -636,8 +636,8 @@ html[data-motion='reduce'] *::after {
   gap: var(--space-1);
 }
 .shop-item__actions .btn--icon {
-  width: 40px;
-  min-height: 40px;
+  width: 44px;
+  min-height: 44px;
 }
 .shop-item__done {
   text-decoration: line-through;
