@@ -19,7 +19,11 @@ export function AppShell() {
   const { pathname } = useLocation();
 
   // Après un changement d'écran, le focus revient au contenu (lecteurs d'écran, retour Android).
+  // Pas au tout premier affichage : le lien d'évitement doit rester le premier arrêt de la touche Tab.
+  const previous = useRef(pathname);
   useEffect(() => {
+    if (previous.current === pathname) return;
+    previous.current = pathname;
     main.current?.focus({ preventScroll: true });
   }, [pathname]);
 

@@ -1,4 +1,4 @@
-import { useState, type ChangeEvent } from 'react';
+import { useEffect, useState, type ChangeEvent } from 'react';
 import { PageHeader } from '../../components/PageHeader';
 import { updateSettings } from '../../data/repositories/settings';
 import { useDb } from '../../db-context';
@@ -15,6 +15,7 @@ import {
   type BackupPreview,
 } from '../../services/backup';
 import { downloadTextFile } from '../../services/backup/download';
+import { persistState, requestPersist, type PersistState } from '../../services/storage';
 
 type Message = { kind: 'ok' | 'error'; text: string; details?: string[] };
 interface Pending {
@@ -40,6 +41,10 @@ export function SettingsPage() {
   const [message, setMessage] = useState<Message | null>(null);
   const [pending, setPending] = useState<Pending | null>(null);
   const [busy, setBusy] = useState(false);
+  const [persist, setPersist] = useState<PersistState | null>(null);
+  useEffect(() => {
+    void persistState().then(setPersist);
+  }, []);
   // Valeur affichée tout de suite pendant l'écriture : pas de décalage visible sur les boutons radio.
   const [draft, setDraft] = useState<Partial<Settings>>({});
 
@@ -149,6 +154,20 @@ export function SettingsPage() {
           Tes données sont stockées dans ce navigateur. Si tu effaces les données du site, elles disparaissent :
           exporte une sauvegarde de temps en temps.
         </p>
+        <p className="muted">
+          {persist === 'persisted'
+            ? 'Stockage protégé : le navigateur ne devrait pas effacer tes données de lui-même.'
+            : persist === 'not-persisted'
+              ? "Stockage non protégé : le navigateur peut l'effacer s'il manque de place. Tu peux demander une protection, mais il peut refuser."
+              : persist === 'unsupported'
+                ? 'Ce navigateur ne permet pas de savoir si le stockage est protégé : fais des sauvegardes régulières.'
+                : 'Vérification du stockage…'}
+        </p>
+        {persist === 'not-persisted' ? (
+          <button type="button" className="btn" onClick={() => void requestPersist().then(setPersist)}>
+            Protéger le stockage
+          </button>
+        ) : null}
         <div className="btn-row">
           <button type="button" className="btn btn--primary" onClick={() => void onExport()} disabled={busy}>
             Exporter mes données

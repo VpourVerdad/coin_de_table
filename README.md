@@ -6,7 +6,7 @@ Compagnon végétarien et vegan, en français, pensé pour Android (PWA installa
 
 ## État
 
-**Lot 1 livré (socle)** : PWA installable, navigation (barre basse à 5 entrées, routes de `SPEC.md`), thème de la charte, polices auto-hébergées, base locale Dexie avec migrations, réglages, export et import de sauvegarde JSON validé, états vide / chargement / erreur / hors ligne. Les écrans des lots 2 à 5 sont des états vides explicites (« Bientôt, au lot N ») : aucune fausse donnée.
+**Lots 1 à 6 livrés** : PWA installable, bibliothèque d'aliments, saison, garde-manger, courses, scanner et Open Food Facts, statut végétarien / vegan, recettes, planning, journal de nutrition, sauvegarde complète, accessibilité vérifiée automatiquement. **Non vérifié sur Android réel** (voir « Lot 6 »). Les sections « lot N » ci-dessous décrivent chaque étape et ses limites ; certaines phrases du lot 1 (écrans « Bientôt ») sont historiques.
 
 ## Lancer le projet
 
@@ -131,6 +131,41 @@ En local, le sous-chemin est facultatif : `npm run dev` sert à la racine.
 - **Corrections** : alignement vertical des champs quantité/unité quand un libellé passe sur deux lignes ; « Courses terminées » affiche maintenant la date complète et, en dépliant, les articles achetés.
 - **Limites** : un repas libre ne peut pas être noté au journal (aucune donnée) ; les valeurs de recettes viennent uniquement des ingrédients dont tu as renseigné les valeurs ; testé en simulation, pas sur Android réel.
 
-## Prochaine étape
+## Lot 6 : polissage, accessibilité, sauvegarde, documentation
 
-Lot 6 (voir `SPEC.md`) : polissage, accessibilité, tailles 360–430 px, documentation, test sur Android réel.
+### Ce qui a été fait
+- **Accessibilité automatisée** : `e2e/a11y.spec.ts` lance axe-core (WCAG 2.x A et AA, dont les contrastes) sur 11 écrans à 360 et 430 px de large, avec des données présentes, et vérifie qu'aucun écran ne déborde horizontalement. Zéro violation au moment de la livraison. axe détecte une partie seulement des problèmes : cela ne remplace pas un essai avec un lecteur d'écran réel (TalkBack), **non fait**.
+- **Clavier** : `e2e/lot6.spec.ts` vérifie que le lien « Aller au contenu » est le premier arrêt de Tab, qu'il amène au contenu, et que chaque élément focalisé sur les réglages a un indicateur de focus visible. Ce test a révélé un défaut corrigé : le focus était forcé sur le contenu dès le premier affichage, ce qui faisait sauter le lien d'évitement. Le focus ne revient maintenant au contenu qu'après un **changement** d'écran.
+- **Cibles tactiles** : boutons, filtres (chips) et flèches Monter/Descendre portés à 44 px de haut au minimum.
+- **Animations** : `prefers-reduced-motion` est respecté ; le réglage de l'appli (suivre l'appareil / réduire / garder) a priorité. Les deux cas sont testés en navigateur.
+- **Sauvegarde** : l'export JSON couvre les 15 tables (un test échoue si une table est ajoutée sans être sauvegardée) ; un test d'aller-retour recharge une base vide et vérifie l'égalité complète (stock, mouvements, courses, recettes, planning, journal, nutriments saisis, objectifs, corrections de statut, photos). L'import affiche un aperçu, télécharge d'abord l'état actuel et s'exécute en une transaction (tout ou rien).
+- **Risque d'effacement** : les données vivent dans le navigateur. Effacer les données du site, désinstaller l'appli ou un nettoyage de l'appareil les supprime. Les réglages l'expliquent, indiquent si le stockage est « protégé » (`navigator.storage.persisted`) et permettent de demander la protection ; le navigateur peut refuser, et même protégé, **seule une sauvegarde exportée met réellement à l'abri**. Exporte régulièrement et garde le fichier hors du téléphone (Drive, mail à toi-même…).
+
+### Hors ligne
+Après une première visite en ligne, l'application (écrans, saison, recettes, garde-manger, planning, journal) fonctionne sans réseau grâce au service worker. Seuls la recherche et le scan de produits sur Open Food Facts exigent une connexion. Le test Playwright coupe réellement le serveur pour le vérifier.
+
+### Sources et licences
+- Calendrier de saison : voir la section du lot 2 (provenance et limites).
+- Open Food Facts : base ODbL, interrogée depuis le navigateur sans clé ; les produits gardés localement conservent leur attribution.
+- Nutriments : aucune table embarquée (voir lot 5). Ciqual (ANSES, licence Etalab) pourra être importé depuis le fichier officiel.
+- Aucun suivi publicitaire, aucun compte, aucun serveur à toi.
+- Dépendances : versions verrouillées dans `package-lock.json`. `npm audit` signale un avis de gravité modérée sur `glob` via `vite-plugin-pwa` → `workbox-build` (outil de construction, non embarqué dans l'appli) ; la correction exige une mise à jour majeure non appliquée.
+
+### Tests
+`npm run lint`, `npx tsc -b --noEmit`, `npm test` (Vitest : domaine, base, interface), `npm run test:e2e` (construit puis lance Playwright avec un profil Pixel 7 : hors ligne, scanner simulé, recettes, planning, accessibilité).
+
+### Vérification sur Android réel : NON FAITE
+Aucun appareil Android n'était disponible. Tout ce qui précède a été vérifié en simulation (jsdom, Chrome de bureau avec profil mobile). **Non vérifié** : installation de la PWA, caméra et scan réel (le scanner n'a été testé qu'avec un flux simulé), performances, TalkBack, clavier virtuel, comportement du stockage, appels réels à Open Food Facts. Liste de contrôle à passer sur le téléphone :
+1. Ouvrir https://vpourverdad.github.io/coin_de_table/ dans Chrome, installer l'appli (« Ajouter à l'écran d'accueil »).
+2. Passer en mode avion, rouvrir l'appli : les écrans doivent s'afficher.
+3. Scanner un vrai code-barres (autoriser la caméra), puis saisir un code à la main.
+4. Ajouter un produit au garde-manger, cuisiner une recette, planifier un repas, le marquer mangé.
+5. Réglages : exporter, effacer les données du site, réimporter, comparer.
+6. Activer TalkBack et parcourir Saison, Garde-manger, Courses.
+7. Agrandir la taille de police Android : rien ne doit être coupé.
+
+### Limites connues
+- Pas de synchronisation entre appareils : un export/import manuel est nécessaire.
+- Pas de table nutritionnelle embarquée ; les totaux sont partiels tant que les valeurs ne sont pas renseignées.
+- Pas de conversion entre masse, volume et pièces (aucune densité inventée).
+- L'avis « glob » ci-dessus, et la page GitHub Pages à activer par toi (Réglages du dépôt → Pages → Source : GitHub Actions).
