@@ -165,15 +165,16 @@ describe('« J’ai cuisiné » : consommation atomique', () => {
   it('journal repas facultatif', async () => {
     const db = createTestDb();
     await addLot(db, { foodId: 'riz', location: 'placard', quantity: 500, unit: 'g' });
-    await cookRecipe(db, recipe, [use(100)], { servings: 2, log: true });
-    expect(await db.foodLogs.toArray()).toMatchObject([{ ref: { customName: 'Riz sauté' }, amount: 2, unit: 'portion', nutrientSnapshot: {} }]);
+    const entry = { localDate: '2026-12-01', ref: { foodId: 'riz' }, amount: 100, unit: 'g', nutrientSnapshot: { proteinG: null, ironMg: null, b12Ug: null } };
+    await cookRecipe(db, recipe, [use(100)], { servings: 2, logEntries: [entry] });
+    expect(await db.foodLogs.toArray()).toMatchObject([{ ref: { foodId: 'riz' }, amount: 100, unit: 'g', nutrientSnapshot: { proteinG: null } }]);
     await cookRecipe(db, recipe, [use(100)], { servings: 2 });
     expect(await db.foodLogs.count()).toBe(1);
   });
   it('annulation par mouvement inverse, une seule fois', async () => {
     const db = createTestDb();
     const l = await addLot(db, { foodId: 'riz', location: 'placard', quantity: 500, unit: 'g' });
-    const res = await cookRecipe(db, recipe, [use(300)], { servings: 2, log: true });
+    const res = await cookRecipe(db, recipe, [use(300)], { servings: 2, logEntries: [{ localDate: '2026-12-01', ref: { foodId: 'riz' }, amount: 300, unit: 'g', nutrientSnapshot: {} }] });
     if (res.status !== 'done') throw new Error('attendu');
     expect((await recentCookings(db, recipe.id))[0]).toMatchObject({ operationId: res.operationId, undone: false });
     expect((await undoCook(db, res.operationId)).restored).toBe(1);

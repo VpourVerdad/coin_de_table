@@ -36,6 +36,9 @@ import { formatQuantity, unitDef } from '../../domain/units';
 import { useFoodIndex } from '../../hooks/useFoods';
 import { useItemName } from '../../hooks/useItemName';
 import { downloadTextFile } from '../../services/backup/download';
+import { toLocalDate } from '../../domain/dates';
+import { logDraftsFor } from '../../domain/nutrition';
+import { useNutrientsOf } from '../../hooks/useNutrientsOf';
 import { useIngredientDiet } from './useIngredientDiet';
 
 type Ingredient = Recipe['ingredients'][number];
@@ -456,6 +459,8 @@ function CookPanel({
       .map((i) => ({ ingredient: i, used: !i.optional, quantity: String(i.quantity) })),
   );
   const [log, setLog] = useState(false);
+  const [eaten, setEaten] = useState(String(servings));
+  const nutrientsOf = useNutrientsOf();
   const [shortages, setShortages] = useState<Shortage[] | null>(null);
   const [error, setError] = useState<string | null>(null);
 
@@ -479,7 +484,16 @@ function CookPanel({
     const uses = buildUses();
     if (!uses) return;
     try {
-      const res = await cookRecipe(db, recipe, uses, { servings, allowPartial, log });
+      let logEntries: ReturnType<typeof logDraftsFor> = [];
+      if (log) {
+        const n = Number(eaten.replace(',', '.'));
+        if (!Number.isFinite(n) || n <= 0) {
+          setError('Indique un nombre de portions mangées supérieur à zéro.');
+          return;
+        }
+        logEntries = logDraftsFor(scaleIngredients(recipe, n), nutrientsOf, toLocalDate(new Date()));
+      }
+      const res = await cookRecipe(db, recipe, uses, { servings, allowPartial, logEntries });
       if (res.status === 'insufficient') {
         setShortages(res.shortages);
         return;
@@ -523,8 +537,14 @@ function CookPanel({
       </ul>
       <label className="choice">
         <input type="checkbox" checked={log} onChange={(e) => setLog(e.target.checked)} />
-        <span>Noter dans mon journal de repas</span>
+        <span>Noter dans mon journal de nutrition</span>
       </label>
+      {log ? (
+        <label className="field">
+          <span>Portions réellement mangées</span>
+          <input inputMode="decimal" value={eaten} onChange={(e) => setEaten(e.target.value)} />
+        </label>
+      ) : null}
       {shortages ? (
         <div className="notice notice--error" role="alert">
           <p>Stock insuffisant, rien n’a été modifié :</p>

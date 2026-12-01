@@ -14,13 +14,13 @@ import {
   type Purchase,
 } from '../../data/repositories/shopping';
 import { useDb } from '../../db-context';
-import type { ShoppingItem, StockLot } from '../../domain/schemas';
+import type { ShoppingItem, ShoppingList, StockLot } from '../../domain/schemas';
 import { progress } from '../../domain/shopping';
 import { formatQuantity, UNITS } from '../../domain/units';
 import { useFoodIndex, useFoods } from '../../hooks/useFoods';
 import { useItemName } from '../../hooks/useItemName';
 
-const ORIGIN_LABELS: Record<string, string> = { manuel: 'ajout manuel', saison: 'saison', 'stock-faible': 'stock faible', scan: 'scan', recette: 'recette' };
+const ORIGIN_LABELS: Record<string, string> = { manuel: 'ajout manuel', saison: 'saison', 'stock-faible': 'stock faible', scan: 'scan', recette: 'recette', planning: 'planning' };
 
 export function ShoppingPage() {
   const db = useDb();
@@ -176,14 +176,42 @@ export function ShoppingPage() {
           <h2 id="archives">Courses terminées</h2>
           <ul className="stack">
             {archives.map((l) => (
-              <li key={l.id} className="muted">
-                {l.completedAt ? new Date(l.completedAt).toLocaleDateString('fr-FR', { timeZone: 'Europe/Paris', dateStyle: 'long' }) : 'Terminée'}
-              </li>
+              <ArchiveRow key={l.id} list={l} nameOf={nameOf} />
             ))}
           </ul>
         </section>
       ) : null}
     </>
+  );
+}
+
+function ArchiveRow({ list, nameOf }: { list: ShoppingList; nameOf: (ref: ShoppingItem) => string }) {
+  const db = useDb();
+  const items = useLiveQuery(() => db.shoppingItems.where('listId').equals(list.id).toArray(), [db, list.id]);
+  const bought = (items ?? []).filter((i) => i.checked);
+  const date = list.completedAt
+    ? new Date(list.completedAt).toLocaleDateString('fr-FR', { timeZone: 'Europe/Paris', dateStyle: 'full' })
+    : 'Date inconnue';
+  return (
+    <li>
+      <details className="card">
+        <summary>
+          {date} · {bought.length} article{bought.length > 1 ? 's' : ''} acheté{bought.length > 1 ? 's' : ''}
+        </summary>
+        {bought.length === 0 ? (
+          <p className="muted">Aucun article coché.</p>
+        ) : (
+          <ul>
+            {bought.map((i) => (
+              <li key={i.id}>
+                {nameOf(i)}
+                {i.quantity !== undefined ? ` · ${formatQuantity(i.quantity, i.unit)}` : ''}
+              </li>
+            ))}
+          </ul>
+        )}
+      </details>
+    </li>
   );
 }
 

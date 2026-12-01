@@ -1,3 +1,4 @@
+import { offNutrients } from '../../domain/nutrition';
 import { analyzeDiet, RULES_VERSION, type OffIngredient } from '../../domain/diet/analyze';
 import {
   dietOverride,
@@ -28,6 +29,7 @@ export function analyzeProduct(p: Pick<Product, 'ingredientsText' | 'offTags' | 
 }
 
 export function buildProductFromOff(off: OffProduct, now: Date): Product {
+  const nutrients = offNutrients(off.nutriments, off.quantity, off.lastModified !== undefined ? new Date(off.lastModified * 1000).toISOString().slice(0, 10) : undefined);
   const base = {
     ingredientsText: off.ingredientsText,
     offTags: off.analysisTags,
@@ -50,6 +52,7 @@ export function buildProductFromOff(off: OffProduct, now: Date): Product {
     rulesVersion: RULES_VERSION,
     source: OFF_SOURCE,
     ...(off.quantity ? { quantity: off.quantity } : {}),
+    ...(nutrients ? { nutrients } : {}),
     traces: off.traces,
     allergens: off.allergens,
     labels: off.labels,
