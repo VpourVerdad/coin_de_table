@@ -2483,7 +2483,8 @@
     "in_season"
    ],
    "seasonNote": "Calendrier ADEME (Impact CO2) : mois de saison en France métropolitaine, sans distinction récolte / conservation.",
-   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts"
+   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts",
+   "imageKey": "salsifis"
   },
   {
    "id": "endive",
@@ -2506,7 +2507,8 @@
     "out"
    ],
    "seasonNote": "Calendrier ADEME (Impact CO2) : mois de saison en France métropolitaine, sans distinction récolte / conservation.",
-   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts"
+   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts",
+   "imageKey": "endive"
   },
   {
    "id": "fenouillette",
@@ -2528,7 +2530,8 @@
     "unknown",
     "unknown"
    ],
-   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment."
+   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment.",
+   "imageKey": "fenouillette"
   },
   {
    "id": "oseille",
@@ -2550,7 +2553,8 @@
     "unknown",
     "unknown"
    ],
-   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment."
+   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment.",
+   "imageKey": "oseille"
   },
   {
    "id": "cresson",
@@ -2573,7 +2577,8 @@
     "all_year"
    ],
    "seasonNote": "Calendrier ADEME (Impact CO2) : mois de saison en France métropolitaine, sans distinction récolte / conservation. Présent toute l'année : produit surtout importé.",
-   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts"
+   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts",
+   "imageKey": "cresson"
   },
   {
    "id": "cote-de-blette",
@@ -2595,7 +2600,8 @@
     "unknown",
     "unknown"
    ],
-   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment."
+   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment.",
+   "imageKey": "cote-de-blette"
   },
   {
    "id": "raifort",
@@ -2617,7 +2623,8 @@
     "unknown",
     "unknown"
    ],
-   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment."
+   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment.",
+   "imageKey": "raifort"
   },
   {
    "id": "gingembre",
@@ -2662,7 +2669,8 @@
     "out"
    ],
    "seasonNote": "Calendrier ADEME (Impact CO2) : mois de saison en France métropolitaine, sans distinction récolte / conservation.",
-   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts"
+   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts",
+   "imageKey": "nectarine"
   },
   {
    "id": "figue",
@@ -2685,7 +2693,8 @@
     "out"
    ],
    "seasonNote": "Calendrier ADEME (Impact CO2) : mois de saison en France métropolitaine, sans distinction récolte / conservation.",
-   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts"
+   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts",
+   "imageKey": "figue"
   },
   {
    "id": "grenade",
@@ -2708,7 +2717,8 @@
     "in_season"
    ],
    "seasonNote": "Calendrier ADEME (Impact CO2) : mois de saison en France métropolitaine, sans distinction récolte / conservation.",
-   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts"
+   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts",
+   "imageKey": "grenade"
   },
   {
    "id": "melon",
@@ -2731,7 +2741,8 @@
     "out"
    ],
    "seasonNote": "Calendrier ADEME (Impact CO2) : mois de saison en France métropolitaine, sans distinction récolte / conservation.",
-   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts"
+   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts",
+   "imageKey": "melon"
   },
   {
    "id": "pasteque",
@@ -2754,7 +2765,8 @@
     "out"
    ],
    "seasonNote": "Calendrier ADEME (Impact CO2) : mois de saison en France métropolitaine, sans distinction récolte / conservation.",
-   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts"
+   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts",
+   "imageKey": "pasteque"
   },
   {
    "id": "mangue",
@@ -2777,7 +2789,8 @@
     "all_year"
    ],
    "seasonNote": "Calendrier ADEME (Impact CO2) : mois de saison en France métropolitaine, sans distinction récolte / conservation. Présent toute l'année : produit surtout importé.",
-   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts"
+   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts",
+   "imageKey": "mangue"
   },
   {
    "id": "ananas",
@@ -2800,7 +2813,8 @@
     "all_year"
    ],
    "seasonNote": "Calendrier ADEME (Impact CO2) : mois de saison en France métropolitaine, sans distinction récolte / conservation. Présent toute l'année : produit surtout importé.",
-   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts"
+   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts",
+   "imageKey": "ananas"
   },
   {
    "id": "litchi",
@@ -3554,7 +3568,8 @@
     "unknown",
     "unknown"
    ],
-   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment."
+   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment.",
+   "imageKey": "trompette-de-la-mort"
   },
   {
    "id": "pied-de-mouton",
@@ -3576,7 +3591,8 @@
     "unknown",
     "unknown"
    ],
-   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment."
+   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment.",
+   "imageKey": "pied-de-mouton"
   },
   {
    "id": "lactaire",
@@ -3598,7 +3614,8 @@
     "unknown",
     "unknown"
    ],
-   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment."
+   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment.",
+   "imageKey": "lactaire"
   },
   {
    "id": "coprin",
@@ -3620,7 +3637,8 @@
     "unknown",
     "unknown"
    ],
-   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment."
+   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment.",
+   "imageKey": "coprin"
   },
   {
    "id": "enoki",
@@ -3642,7 +3660,8 @@
     "unknown",
     "unknown"
    ],
-   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment."
+   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment.",
+   "imageKey": "enoki"
   },
   {
    "id": "nameko",
@@ -3664,7 +3683,8 @@
     "unknown",
     "unknown"
    ],
-   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment."
+   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment.",
+   "imageKey": "nameko"
   },
   {
    "id": "maitake",
