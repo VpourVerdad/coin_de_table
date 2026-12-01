@@ -1205,9 +1205,9 @@
   "category": "fruits",
   "image": "images/fruits/litchi.png",
   "webp": "images/fruits/litchi.webp",
-  "sourceWidth": 54,
-  "sourceHeight": 45,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "kaki",
@@ -1215,9 +1215,9 @@
   "category": "fruits",
   "image": "images/fruits/kaki.png",
   "webp": "images/fruits/kaki.webp",
-  "sourceWidth": 53,
-  "sourceHeight": 41,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "coing",
@@ -1225,9 +1225,9 @@
   "category": "fruits",
   "image": "images/fruits/coing.png",
   "webp": "images/fruits/coing.webp",
-  "sourceWidth": 49,
-  "sourceHeight": 42,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "groseille",
@@ -1235,9 +1235,9 @@
   "category": "fruits",
   "image": "images/fruits/groseille.png",
   "webp": "images/fruits/groseille.webp",
-  "sourceWidth": 48,
-  "sourceHeight": 43,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "mure",
@@ -1245,9 +1245,9 @@
   "category": "fruits",
   "image": "images/fruits/mure.png",
   "webp": "images/fruits/mure.webp",
-  "sourceWidth": 45,
-  "sourceHeight": 43,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "cassis",
@@ -1255,9 +1255,9 @@
   "category": "fruits",
   "image": "images/fruits/cassis.png",
   "webp": "images/fruits/cassis.webp",
-  "sourceWidth": 52,
-  "sourceHeight": 34,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "rhubarbe",
@@ -1265,9 +1265,9 @@
   "category": "fruits",
   "image": "images/fruits/rhubarbe.png",
   "webp": "images/fruits/rhubarbe.webp",
-  "sourceWidth": 61,
-  "sourceHeight": 50,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "haricot-mungo",
@@ -1275,9 +1275,9 @@
   "category": "legumineuses",
   "image": "images/legumineuses/haricot-mungo.png",
   "webp": "images/legumineuses/haricot-mungo.webp",
-  "sourceWidth": 52,
-  "sourceHeight": 36,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "soja",
@@ -1285,9 +1285,9 @@
   "category": "legumineuses",
   "image": "images/legumineuses/soja.png",
   "webp": "images/legumineuses/soja.webp",
-  "sourceWidth": 56,
-  "sourceHeight": 35,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "pois-sec",
@@ -1295,9 +1295,9 @@
   "category": "legumineuses",
   "image": "images/legumineuses/pois-sec.png",
   "webp": "images/legumineuses/pois-sec.webp",
-  "sourceWidth": 57,
-  "sourceHeight": 35,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "lupin",
@@ -1305,9 +1305,9 @@
   "category": "legumineuses",
   "image": "images/legumineuses/lupin.png",
   "webp": "images/legumineuses/lupin.webp",
-  "sourceWidth": 56,
-  "sourceHeight": 35,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "pois-d-angole",
@@ -1315,9 +1315,9 @@
   "category": "legumineuses",
   "image": "images/legumineuses/pois-d-angole.png",
   "webp": "images/legumineuses/pois-d-angole.webp",
-  "sourceWidth": 52,
-  "sourceHeight": 36,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "azuki",
@@ -1325,9 +1325,9 @@
   "category": "legumineuses",
   "image": "images/legumineuses/azuki.png",
   "webp": "images/legumineuses/azuki.webp",
-  "sourceWidth": 53,
-  "sourceHeight": 36,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "haricot-pinto",
@@ -1335,9 +1335,9 @@
   "category": "legumineuses",
   "image": "images/legumineuses/haricot-pinto.png",
   "webp": "images/legumineuses/haricot-pinto.webp",
-  "sourceWidth": 57,
-  "sourceHeight": 37,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "haricot-coco",
@@ -1345,9 +1345,9 @@
   "category": "legumineuses",
   "image": "images/legumineuses/haricot-coco.png",
   "webp": "images/legumineuses/haricot-coco.webp",
-  "sourceWidth": 59,
-  "sourceHeight": 36,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "boulgour",
@@ -1445,9 +1445,9 @@
   "category": "graines",
   "image": "images/graines/graine-de-chanvre.png",
   "webp": "images/graines/graine-de-chanvre.webp",
-  "sourceWidth": 54,
-  "sourceHeight": 30,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "graine-de-nigelle",
@@ -1455,9 +1455,9 @@
   "category": "graines",
   "image": "images/graines/graine-de-nigelle.png",
   "webp": "images/graines/graine-de-nigelle.webp",
-  "sourceWidth": 49,
-  "sourceHeight": 30,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "graine-de-colza",
@@ -1465,9 +1465,9 @@
   "category": "graines",
   "image": "images/graines/graine-de-colza.png",
   "webp": "images/graines/graine-de-colza.webp",
-  "sourceWidth": 48,
-  "sourceHeight": 31,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "pistache",
@@ -1475,9 +1475,9 @@
   "category": "graines",
   "image": "images/graines/pistache.png",
   "webp": "images/graines/pistache.webp",
-  "sourceWidth": 45,
-  "sourceHeight": 38,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "noix-de-pecan",
@@ -1485,9 +1485,9 @@
   "category": "graines",
   "image": "images/graines/noix-de-pecan.png",
   "webp": "images/graines/noix-de-pecan.webp",
-  "sourceWidth": 52,
-  "sourceHeight": 31,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "noix-du-bresil",
@@ -1495,9 +1495,9 @@
   "category": "graines",
   "image": "images/graines/noix-du-bresil.png",
   "webp": "images/graines/noix-du-bresil.webp",
-  "sourceWidth": 49,
-  "sourceHeight": 28,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "macadamia",
@@ -1505,9 +1505,9 @@
   "category": "graines",
   "image": "images/graines/macadamia.png",
   "webp": "images/graines/macadamia.webp",
-  "sourceWidth": 47,
-  "sourceHeight": 28,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "pignon-de-pin",
@@ -1515,9 +1515,9 @@
   "category": "graines",
   "image": "images/graines/pignon-de-pin.png",
   "webp": "images/graines/pignon-de-pin.webp",
-  "sourceWidth": 43,
-  "sourceHeight": 27,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "cacahuete",
@@ -1525,9 +1525,9 @@
   "category": "graines",
   "image": "images/graines/cacahuete.png",
   "webp": "images/graines/cacahuete.webp",
-  "sourceWidth": 48,
-  "sourceHeight": 32,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "trompette-de-la-mort",

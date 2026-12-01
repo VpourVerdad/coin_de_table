@@ -2836,7 +2836,8 @@
     "unknown",
     "unknown"
    ],
-   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment."
+   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment.",
+   "imageKey": "litchi"
   },
   {
    "id": "kaki",
@@ -2859,7 +2860,8 @@
     "in_season"
    ],
    "seasonNote": "Calendrier ADEME (Impact CO2) : mois de saison en France métropolitaine, sans distinction récolte / conservation.",
-   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts"
+   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts",
+   "imageKey": "kaki"
   },
   {
    "id": "coing",
@@ -2882,7 +2884,8 @@
     "out"
    ],
    "seasonNote": "Calendrier ADEME (Impact CO2) : mois de saison en France métropolitaine, sans distinction récolte / conservation.",
-   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts"
+   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts",
+   "imageKey": "coing"
   },
   {
    "id": "groseille",
@@ -2905,7 +2908,8 @@
     "out"
    ],
    "seasonNote": "Calendrier ADEME (Impact CO2) : mois de saison en France métropolitaine, sans distinction récolte / conservation.",
-   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts"
+   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts",
+   "imageKey": "groseille"
   },
   {
    "id": "mure",
@@ -2928,7 +2932,8 @@
     "out"
    ],
    "seasonNote": "Calendrier ADEME (Impact CO2) : mois de saison en France métropolitaine, sans distinction récolte / conservation.",
-   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts"
+   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts",
+   "imageKey": "mure"
   },
   {
    "id": "cassis",
@@ -2951,7 +2956,8 @@
     "out"
    ],
    "seasonNote": "Calendrier ADEME (Impact CO2) : mois de saison en France métropolitaine, sans distinction récolte / conservation.",
-   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts"
+   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts",
+   "imageKey": "cassis"
   },
   {
    "id": "rhubarbe",
@@ -2974,7 +2980,8 @@
     "out"
    ],
    "seasonNote": "Calendrier ADEME (Impact CO2) : mois de saison en France métropolitaine, sans distinction récolte / conservation.",
-   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts"
+   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts",
+   "imageKey": "rhubarbe"
   },
   {
    "id": "haricot-mungo",
@@ -2996,7 +3003,8 @@
     "all_year",
     "all_year"
    ],
-   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte)."
+   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte).",
+   "imageKey": "haricot-mungo"
   },
   {
    "id": "soja",
@@ -3018,7 +3026,8 @@
     "all_year",
     "all_year"
    ],
-   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte)."
+   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte).",
+   "imageKey": "soja"
   },
   {
    "id": "pois-sec",
@@ -3040,7 +3049,8 @@
     "all_year",
     "all_year"
    ],
-   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte)."
+   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte).",
+   "imageKey": "pois-sec"
   },
   {
    "id": "lupin",
@@ -3062,7 +3072,8 @@
     "all_year",
     "all_year"
    ],
-   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte)."
+   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte).",
+   "imageKey": "lupin"
   },
   {
    "id": "pois-d-angole",
@@ -3084,7 +3095,8 @@
     "all_year",
     "all_year"
    ],
-   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte)."
+   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte).",
+   "imageKey": "pois-d-angole"
   },
   {
    "id": "azuki",
@@ -3106,7 +3118,8 @@
     "all_year",
     "all_year"
    ],
-   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte)."
+   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte).",
+   "imageKey": "azuki"
   },
   {
    "id": "haricot-pinto",
@@ -3128,7 +3141,8 @@
     "all_year",
     "all_year"
    ],
-   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte)."
+   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte).",
+   "imageKey": "haricot-pinto"
   },
   {
    "id": "haricot-coco",
@@ -3150,7 +3164,8 @@
     "all_year",
     "all_year"
    ],
-   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte)."
+   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte).",
+   "imageKey": "haricot-coco"
   },
   {
    "id": "boulgour",
@@ -3370,7 +3385,8 @@
     "all_year",
     "all_year"
    ],
-   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte)."
+   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte).",
+   "imageKey": "graine-de-chanvre"
   },
   {
    "id": "graine-de-nigelle",
@@ -3392,7 +3408,8 @@
     "all_year",
     "all_year"
    ],
-   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte)."
+   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte).",
+   "imageKey": "graine-de-nigelle"
   },
   {
    "id": "graine-de-colza",
@@ -3414,7 +3431,8 @@
     "all_year",
     "all_year"
    ],
-   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte)."
+   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte).",
+   "imageKey": "graine-de-colza"
   },
   {
    "id": "pistache",
@@ -3436,7 +3454,8 @@
     "all_year",
     "all_year"
    ],
-   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte)."
+   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte).",
+   "imageKey": "pistache"
   },
   {
    "id": "noix-de-pecan",
@@ -3458,7 +3477,8 @@
     "all_year",
     "all_year"
    ],
-   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte)."
+   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte).",
+   "imageKey": "noix-de-pecan"
   },
   {
    "id": "noix-du-bresil",
@@ -3480,7 +3500,8 @@
     "all_year",
     "all_year"
    ],
-   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte)."
+   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte).",
+   "imageKey": "noix-du-bresil"
   },
   {
    "id": "macadamia",
@@ -3502,7 +3523,8 @@
     "all_year",
     "all_year"
    ],
-   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte)."
+   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte).",
+   "imageKey": "macadamia"
   },
   {
    "id": "pignon-de-pin",
@@ -3524,7 +3546,8 @@
     "all_year",
     "all_year"
    ],
-   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte)."
+   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte).",
+   "imageKey": "pignon-de-pin"
   },
   {
    "id": "cacahuete",
@@ -3546,7 +3569,8 @@
     "all_year",
     "all_year"
    ],
-   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte)."
+   "seasonNote": "Produit sec ou transformé, disponible toute l'année (classement par catégorie, pas une donnée de récolte).",
+   "imageKey": "cacahuete"
   },
   {
    "id": "trompette-de-la-mort",
