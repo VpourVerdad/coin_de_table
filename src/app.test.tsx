@@ -78,11 +78,6 @@ describe('navigation', () => {
     expect(screen.getByRole('link', { name: "Retour à l'accueil" })).toHaveAttribute('href', '/');
   });
 
-  it("annonce honnêtement qu'un écran n'est pas encore livré", () => {
-    renderApp('/planning');
-    expect(screen.getByRole('status')).toHaveTextContent('Bientôt, au lot 5');
-  });
-
   it('propose un lien d\'évitement vers le contenu', () => {
     renderApp();
     expect(screen.getByRole('link', { name: 'Aller au contenu' })).toHaveAttribute('href', '#contenu');

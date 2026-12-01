@@ -5,7 +5,8 @@ import { NotFoundPage } from './features/NotFoundPage';
 import { RecipeFormPage } from './features/recipes/RecipeFormPage';
 import { RecipePage } from './features/recipes/RecipePage';
 import { RecipesPage } from './features/recipes/RecipesPage';
-import { PlaceholderPage } from './features/placeholder/PlaceholderPage';
+import { NutritionPage } from './features/nutrition/NutritionPage';
+import { PlanningPage } from './features/planning/PlanningPage';
 import { ProductPage } from './features/product/ProductPage';
 import { ScannerPage } from './features/scanner/ScannerPage';
 import { SettingsPage } from './features/settings/SettingsPage';
@@ -30,14 +31,8 @@ export function AppRoutes() {
         <Route path="recettes/:id" element={<RecipePage />} />
         <Route path="courses" element={<ShoppingPage />} />
         <Route path="stock" element={<StockPage />} />
-        <Route
-          path="planning"
-          element={<PlaceholderPage title="Planning" pose="cuisine" lot={5} description="Le planning de la semaine arrive au lot 5." />}
-        />
-        <Route
-          path="nutrition"
-          element={<PlaceholderPage title="Nutrition" pose="succes" lot={5} description="Le journal nutrition arrive au lot 5." />}
-        />
+        <Route path="planning" element={<PlanningPage />} />
+        <Route path="nutrition" element={<NutritionPage />} />
         <Route path="parametres" element={<SettingsPage />} />
         <Route path="*" element={<NotFoundPage />} />
       </Route>

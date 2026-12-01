@@ -1,11 +1,11 @@
 import { z } from 'zod';
-import { toLocalDate } from '../../domain/dates';
 import { recipe as recipeSchema, type Recipe, type StockLot } from '../../domain/schemas';
 import { applyDelta, refKey, StockError } from '../../domain/stock';
 import { baseUnit, convert, dimensionOf, round, toBase } from '../../domain/units';
 import { buildSeedRecipes, SEED_RECIPES_VERSION } from '../seed/recipes';
 import type { CoinDeTableDb } from '../db';
 import { getSettings, updateSettings } from './settings';
+import type { LogDraft } from './nutrition';
 import { newOperation, writeMovement } from './stock';
 
 export type RecipeInput = Omit<Recipe, 'id' | 'updatedAt'> & { id?: string };
@@ -162,7 +162,7 @@ export async function cookRecipe(
   db: CoinDeTableDb,
   recipe: Pick<Recipe, 'id' | 'title'>,
   uses: readonly CookUse[],
-  opts: { servings: number; allowPartial?: boolean; log?: boolean; operationId?: string; now?: Date } = { servings: 1 },
+  opts: { servings: number; allowPartial?: boolean; logEntries?: readonly LogDraft[]; operationId?: string; now?: Date } = { servings: 1 },
 ): Promise<CookResult> {
   const now = opts.now ?? new Date();
   const operationId = opts.operationId ?? crypto.randomUUID();
@@ -210,17 +210,8 @@ export async function cookRecipe(
       await writeMovement(db, latest, next, `cuisiné : ${recipe.title}`, operationId, now);
       current.set(lot.id, { ...latest, ...next });
     }
-    if (opts.log) {
-      await db.foodLogs.add({
-        id: crypto.randomUUID(),
-        localDate: toLocalDate(now),
-        ref: { customName: recipe.title },
-        amount: opts.servings,
-        unit: 'portion',
-        nutrientSnapshot: {},
-        operationId,
-      });
-    }
+    // Journal facultatif : une entrée par aliment réellement mangé, valeurs calculées par l'appelant.
+    for (const entry of opts.logEntries ?? []) await db.foodLogs.add({ ...entry, id: crypto.randomUUID(), operationId });
     return { status: 'done', operationId, shortages, unknownRefs };
   });
 }

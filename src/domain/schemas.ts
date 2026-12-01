@@ -238,6 +238,10 @@ export const mealPlan = z.object({
   recipeId: z.uuid().optional(),
   title: z.string().optional(),
   servings: z.number().positive(),
+  /** Repas marqué comme mangé (séparément de la planification). */
+  eatenAt: isoDateTime.optional(),
+  /** Opération du journal de nutrition créée en marquant le repas mangé (pour l'annuler). */
+  logOperationId: z.uuid().optional(),
 });
 export type MealPlan = z.infer<typeof mealPlan>;
 
@@ -276,6 +280,8 @@ export const settings = z.object({
   catalogueVersion: z.string().optional(),
   /** Version des recettes d'exemple déjà chargées (une recette supprimée ne revient pas). */
   seedRecipesVersion: z.string().optional(),
+  /** Valeurs nutritionnelles saisies ou importées par l'utilisateur, par aliment du catalogue. */
+  foodNutrients: z.record(z.string(), nutrientsPer100).optional(),
 });
 export type Settings = z.infer<typeof settings>;
 
