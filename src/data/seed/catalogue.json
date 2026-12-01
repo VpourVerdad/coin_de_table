@@ -2276,7 +2276,8 @@
     "in_season"
    ],
    "seasonNote": "Calendrier ADEME (Impact CO2) : mois de saison en France métropolitaine, sans distinction récolte / conservation.",
-   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts"
+   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts",
+   "imageKey": "chou-de-bruxelles"
   },
   {
    "id": "chou-kale",
@@ -2298,7 +2299,8 @@
     "unknown",
     "unknown"
    ],
-   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment."
+   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment.",
+   "imageKey": "chou-kale"
   },
   {
    "id": "mache",
@@ -2321,7 +2323,8 @@
     "in_season"
    ],
    "seasonNote": "Calendrier ADEME (Impact CO2) : mois de saison en France métropolitaine, sans distinction récolte / conservation.",
-   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts"
+   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts",
+   "imageKey": "mache"
   },
   {
    "id": "roquette",
@@ -2343,7 +2346,8 @@
     "unknown",
     "unknown"
    ],
-   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment."
+   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment.",
+   "imageKey": "roquette"
   },
   {
    "id": "celeri-rave",
@@ -2365,7 +2369,8 @@
     "unknown",
     "unknown"
    ],
-   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment."
+   "seasonNote": "Saison non renseignée : aucune source fiable intégrée pour cet aliment.",
+   "imageKey": "celeri-rave"
   },
   {
    "id": "topinambour",
@@ -2388,7 +2393,8 @@
     "in_season"
    ],
    "seasonNote": "Calendrier ADEME (Impact CO2) : mois de saison en France métropolitaine, sans distinction récolte / conservation.",
-   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts"
+   "seasonSource": "ADEME, Impact CO2 (incubateur-ademe/impactco2), src/data/categories/fruitsetlegumes.ts",
+   "imageKey": "topinambour"
   },
   {
    "id": "potimarron",
