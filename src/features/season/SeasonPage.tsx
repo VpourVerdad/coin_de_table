@@ -22,9 +22,11 @@ export function SeasonPage() {
 
   // Une catégorie choisie (graines, légumineuses, aromates…) montre aussi les aliments sans saison propre.
   const statuses = useMemo<SeasonStatus[]>(() => {
+    // Les favoris restent visibles hors saison : on les retrouve quel que soit le mois.
+    if (favoritesOnly) return ['in_season', 'harvest', 'storage', 'all_year', 'out', 'unknown'];
     if (categories.length > 0) return ['in_season', 'harvest', 'storage', 'all_year', 'unknown'];
     return allYear ? ['in_season', 'harvest', 'storage', 'all_year'] : ['in_season', 'harvest', 'storage'];
-  }, [categories, allYear]);
+  }, [categories, allYear, favoritesOnly]);
   const results = useMemo(
     () => queryFoods(foods ?? [], { month, text, categories, favoritesOnly, favoriteIds, statuses }),
     [foods, month, text, categories, favoritesOnly, favoriteIds, statuses],
@@ -112,7 +114,7 @@ export function SeasonPage() {
         <>
           <p className="muted" role="status">
             {results.length} aliment{results.length > 1 ? 's' : ''}
-            {text || categories.length > 0 ? '' : ` de saison en ${monthLabel}`}
+            {text || favoritesOnly || categories.length > 0 ? '' : ` de saison en ${monthLabel}`}
           </p>
           <ul className="food-grid">
             {results.map((f) => {

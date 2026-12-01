@@ -117,19 +117,19 @@ export function ShoppingPage() {
                 <h2 id={`rayon-${a.id}`}>{a.name}</h2>
                 <ul className="stack">
                   {(grouped.get(a.id) ?? []).map((it, i, arr) => (
-                    <li key={it.id} className="card shop-item">
-                      <label className="choice">
+                    <li key={it.id} className="shop-item">
+                      <label className="shop-item__check">
                         <input type="checkbox" checked={it.checked} onChange={(e) => void setItemChecked(db, it.id, e.target.checked)} />
                         <span className={it.checked ? 'shop-item__done' : undefined}>
                           <strong>{nameOf(it)}</strong>
                           {it.quantity !== undefined ? ` · ${formatQuantity(it.quantity, it.unit)}` : ''}
+                          <span className="muted small shop-item__meta">
+                            {it.origins.map((o) => ORIGIN_LABELS[o] ?? o).join(', ')}
+                            {it.note ? ` · ${it.note}` : ''}
+                          </span>
                         </span>
                       </label>
-                      <p className="muted small">
-                        {it.origins.map((o) => ORIGIN_LABELS[o] ?? o).join(', ')}
-                        {it.note ? ` · ${it.note}` : ''}
-                      </p>
-                      <div className="btn-row">
+                      <div className="shop-item__actions">
                         <button type="button" className="btn btn--icon" aria-label={`Monter ${nameOf(it)}`} disabled={i === 0} onClick={() => void moveItem(db, it.id, -1)}>
                           <ArrowUp aria-hidden="true" />
                         </button>
