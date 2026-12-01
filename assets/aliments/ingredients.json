@@ -965,9 +965,9 @@
   "category": "legumes",
   "image": "images/legumes/chou-de-bruxelles.png",
   "webp": "images/legumes/chou-de-bruxelles.webp",
-  "sourceWidth": 59,
-  "sourceHeight": 49,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "chou-kale",
@@ -975,9 +975,9 @@
   "category": "legumes",
   "image": "images/legumes/chou-kale.png",
   "webp": "images/legumes/chou-kale.webp",
-  "sourceWidth": 61,
-  "sourceHeight": 54,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "mache",
@@ -985,9 +985,9 @@
   "category": "legumes",
   "image": "images/legumes/mache.png",
   "webp": "images/legumes/mache.webp",
-  "sourceWidth": 58,
-  "sourceHeight": 49,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "roquette",
@@ -995,9 +995,9 @@
   "category": "legumes",
   "image": "images/legumes/roquette.png",
   "webp": "images/legumes/roquette.webp",
-  "sourceWidth": 57,
-  "sourceHeight": 51,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "celeri-rave",
@@ -1005,9 +1005,9 @@
   "category": "legumes",
   "image": "images/legumes/celeri-rave.png",
   "webp": "images/legumes/celeri-rave.webp",
-  "sourceWidth": 62,
-  "sourceHeight": 54,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "topinambour",
@@ -1015,9 +1015,9 @@
   "category": "legumes",
   "image": "images/legumes/topinambour.png",
   "webp": "images/legumes/topinambour.webp",
-  "sourceWidth": 63,
-  "sourceHeight": 45,
-  "qualityStatus": "a_remplacer"
+  "sourceWidth": 512,
+  "sourceHeight": 512,
+  "qualityStatus": "non_valide_visuellement"
  },
  {
   "id": "potimarron",
