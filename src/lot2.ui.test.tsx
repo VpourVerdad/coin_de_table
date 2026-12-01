@@ -53,6 +53,17 @@ describe('écran Saison', () => {
     expect(await screen.findByRole('button', { name: 'Retirer Pomme des favoris' })).toHaveAttribute('aria-pressed', 'true');
   });
 
+  it('retrouve un favori hors saison avec le filtre Favoris', async () => {
+    const db = await renderAt('/saison');
+    await userEvent.selectOptions(await screen.findByRole('combobox', { name: 'Mois' }), '12');
+    await userEvent.type(screen.getByRole('searchbox'), 'fraise');
+    await userEvent.click(await screen.findByRole('button', { name: 'Ajouter Fraise aux favoris' }));
+    await userEvent.clear(screen.getByRole('searchbox'));
+    await userEvent.click(screen.getByRole('button', { name: 'Favoris' }));
+    expect(await screen.findByRole('link', { name: /Fraise/ })).toBeInTheDocument();
+    expect((await db.settings.get('app'))?.favoriteFoodIds).toEqual(['fraise']);
+  });
+
   it('ajoute un aliment aux courses depuis sa fiche', async () => {
     const db = await renderAt('/saison/carotte');
     await userEvent.type(await screen.findByLabelText(/Quantité/), '500');

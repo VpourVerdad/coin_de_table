@@ -11,6 +11,7 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter } from 'react-router-dom';
 import { AppRoutes } from './App';
+import { OffProvider } from './services/off/context';
 import { DbProvider } from './db-context';
 
 const root = document.getElementById('root');
@@ -19,9 +20,11 @@ if (!root) throw new Error('Élément #root introuvable');
 createRoot(root).render(
   <StrictMode>
     <DbProvider>
-      <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, '')}>
-        <AppRoutes />
-      </BrowserRouter>
+      <OffProvider>
+        <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, '')}>
+          <AppRoutes />
+        </BrowserRouter>
+      </OffProvider>
     </DbProvider>
   </StrictMode>,
 );

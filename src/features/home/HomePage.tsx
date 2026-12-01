@@ -51,7 +51,7 @@ export function HomePage() {
               </li>
             ))}
           </ul>
-          <Link className="btn" to="/saison">Tout voir en saison</Link>
+          <Link className="btn" to="/saison">Tout voir</Link>
         </section>
       ) : (
         <StateView

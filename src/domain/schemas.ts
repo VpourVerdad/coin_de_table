@@ -98,6 +98,21 @@ export const product = z.object({
   fetchedAt: isoDateTime.optional(),
   rulesVersion: z.string().min(1),
   source: z.string().min(1),
+  /** Produit créé localement (inconnu d'Open Food Facts). */
+  local: z.boolean().optional(),
+  quantity: z.string().optional(),
+  /** Traces et allergènes : distincts des ingrédients et du statut. */
+  traces: z.array(z.string()).optional(),
+  allergens: z.array(z.string()).optional(),
+  labels: z.array(z.string()).optional(),
+  /** Indices et ingrédients structurés d'Open Food Facts, gardés pour ré-analyser hors ligne. */
+  offTags: z.array(z.string()).optional(),
+  offIngredients: z.array(z.any()).optional(),
+  unknownIngredientsCount: nonNegative.optional(),
+  /** Horodatage de dernière modification côté Open Food Facts (secondes). */
+  offLastModified: z.number().optional(),
+  /** Photo locale (table media). */
+  imageId: z.string().optional(),
 });
 export type Product = z.infer<typeof product>;
 
@@ -252,6 +267,8 @@ export const settings = z.object({
   locale: z.literal('fr'),
   /** Aliments favoris du catalogue de saison. */
   favoriteFoodIds: z.array(z.string()).optional(),
+  /** Produits (GTIN) favoris. */
+  favoriteGtins: z.array(z.string()).optional(),
   /** Version du catalogue d'aliments déjà chargée en base. */
   catalogueVersion: z.string().optional(),
 });

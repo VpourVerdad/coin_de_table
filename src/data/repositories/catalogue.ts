@@ -25,10 +25,13 @@ export async function ensureCatalogue(db: CoinDeTableDb): Promise<boolean> {
 }
 
 export async function toggleFavorite(db: CoinDeTableDb, foodId: string): Promise<boolean> {
-  const current = new Set((await getSettings(db)).favoriteFoodIds ?? []);
-  const isFavorite = !current.has(foodId);
-  if (isFavorite) current.add(foodId);
-  else current.delete(foodId);
-  await updateSettings(db, { favoriteFoodIds: [...current] });
-  return isFavorite;
+  // Transaction : lecture et écriture atomiques (pas de favori perdu si deux écritures se croisent).
+  return db.transaction('rw', db.settings, async () => {
+    const current = new Set((await getSettings(db)).favoriteFoodIds ?? []);
+    const isFavorite = !current.has(foodId);
+    if (isFavorite) current.add(foodId);
+    else current.delete(foodId);
+    await updateSettings(db, { favoriteFoodIds: [...current] });
+    return isFavorite;
+  });
 }
