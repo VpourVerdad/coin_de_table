@@ -1,0 +1,2099 @@
+[
+ {
+  "id": "carotte",
+  "image": "images/legumes/carotte.png",
+  "webp": "images/legumes/carotte.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "poireau",
+  "image": "images/legumes/poireau.png",
+  "webp": "images/legumes/poireau.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "courgette",
+  "image": "images/legumes/courgette.png",
+  "webp": "images/legumes/courgette.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "aubergine",
+  "image": "images/legumes/aubergine.png",
+  "webp": "images/legumes/aubergine.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "poivron",
+  "image": "images/legumes/poivron.png",
+  "webp": "images/legumes/poivron.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "tomate",
+  "image": "images/legumes/tomate.png",
+  "webp": "images/legumes/tomate.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "concombre",
+  "image": "images/legumes/concombre.png",
+  "webp": "images/legumes/concombre.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "radis",
+  "image": "images/legumes/radis.png",
+  "webp": "images/legumes/radis.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "betterave",
+  "image": "images/legumes/betterave.png",
+  "webp": "images/legumes/betterave.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "chou-fleur",
+  "image": "images/legumes/chou-fleur.png",
+  "webp": "images/legumes/chou-fleur.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "brocoli",
+  "image": "images/legumes/brocoli.png",
+  "webp": "images/legumes/brocoli.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "chou",
+  "image": "images/legumes/chou.png",
+  "webp": "images/legumes/chou.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "salade",
+  "image": "images/legumes/salade.png",
+  "webp": "images/legumes/salade.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "epinard",
+  "image": "images/legumes/epinard.png",
+  "webp": "images/legumes/epinard.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "blette",
+  "image": "images/legumes/blette.png",
+  "webp": "images/legumes/blette.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "celeri-branche",
+  "image": "images/legumes/celeri-branche.png",
+  "webp": "images/legumes/celeri-branche.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "fenouil",
+  "image": "images/legumes/fenouil.png",
+  "webp": "images/legumes/fenouil.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "oignon",
+  "image": "images/legumes/oignon.png",
+  "webp": "images/legumes/oignon.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "ail",
+  "image": "images/legumes/ail.png",
+  "webp": "images/legumes/ail.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "echalote",
+  "image": "images/legumes/echalote.png",
+  "webp": "images/legumes/echalote.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pomme-de-terre",
+  "image": "images/legumes/pomme-de-terre.png",
+  "webp": "images/legumes/pomme-de-terre.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "patate-douce",
+  "image": "images/legumes/patate-douce.png",
+  "webp": "images/legumes/patate-douce.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "courge",
+  "image": "images/legumes/courge.png",
+  "webp": "images/legumes/courge.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "butternut",
+  "image": "images/legumes/butternut.png",
+  "webp": "images/legumes/butternut.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "artichaut",
+  "image": "images/legumes/artichaut.png",
+  "webp": "images/legumes/artichaut.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "asperge",
+  "image": "images/legumes/asperge.png",
+  "webp": "images/legumes/asperge.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "haricot-vert",
+  "image": "images/legumes/haricot-vert.png",
+  "webp": "images/legumes/haricot-vert.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "petits-pois",
+  "image": "images/legumes/petits-pois.png",
+  "webp": "images/legumes/petits-pois.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "feve-fraiche",
+  "image": "images/legumes/feve-fraiche.png",
+  "webp": "images/legumes/feve-fraiche.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "mais",
+  "image": "images/legumes/mais.png",
+  "webp": "images/legumes/mais.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "navet",
+  "image": "images/legumes/navet.png",
+  "webp": "images/legumes/navet.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "panais",
+  "image": "images/legumes/panais.png",
+  "webp": "images/legumes/panais.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pomme",
+  "image": "images/fruits/pomme.png",
+  "webp": "images/fruits/pomme.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "poire",
+  "image": "images/fruits/poire.png",
+  "webp": "images/fruits/poire.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "orange",
+  "image": "images/fruits/orange.png",
+  "webp": "images/fruits/orange.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "clementine",
+  "image": "images/fruits/clementine.png",
+  "webp": "images/fruits/clementine.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "citron",
+  "image": "images/fruits/citron.png",
+  "webp": "images/fruits/citron.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pamplemousse",
+  "image": "images/fruits/pamplemousse.png",
+  "webp": "images/fruits/pamplemousse.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "banane",
+  "image": "images/fruits/banane.png",
+  "webp": "images/fruits/banane.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "kiwi",
+  "image": "images/fruits/kiwi.png",
+  "webp": "images/fruits/kiwi.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "fraise",
+  "image": "images/fruits/fraise.png",
+  "webp": "images/fruits/fraise.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "framboise",
+  "image": "images/fruits/framboise.png",
+  "webp": "images/fruits/framboise.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "myrtille",
+  "image": "images/fruits/myrtille.png",
+  "webp": "images/fruits/myrtille.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "cerise",
+  "image": "images/fruits/cerise.png",
+  "webp": "images/fruits/cerise.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "abricot",
+  "image": "images/fruits/abricot.png",
+  "webp": "images/fruits/abricot.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "peche",
+  "image": "images/fruits/peche.png",
+  "webp": "images/fruits/peche.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "prune",
+  "image": "images/fruits/prune.png",
+  "webp": "images/fruits/prune.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "raisin-vert",
+  "image": "images/fruits/raisin-vert.png",
+  "webp": "images/fruits/raisin-vert.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "raisin-rouge",
+  "image": "images/fruits/raisin-rouge.png",
+  "webp": "images/fruits/raisin-rouge.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "lentille",
+  "image": "images/legumineuses/lentille.png",
+  "webp": "images/legumineuses/lentille.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "lentille-corail",
+  "image": "images/legumineuses/lentille-corail.png",
+  "webp": "images/legumineuses/lentille-corail.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pois-chiche",
+  "image": "images/legumineuses/pois-chiche.png",
+  "webp": "images/legumineuses/pois-chiche.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "haricot-rouge",
+  "image": "images/legumineuses/haricot-rouge.png",
+  "webp": "images/legumineuses/haricot-rouge.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "haricot-blanc",
+  "image": "images/legumineuses/haricot-blanc.png",
+  "webp": "images/legumineuses/haricot-blanc.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "haricot-noir",
+  "image": "images/legumineuses/haricot-noir.png",
+  "webp": "images/legumineuses/haricot-noir.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pois-casse",
+  "image": "images/legumineuses/pois-casse.png",
+  "webp": "images/legumineuses/pois-casse.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "feve",
+  "image": "images/legumineuses/feve.png",
+  "webp": "images/legumineuses/feve.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "riz",
+  "image": "images/cereales/riz.png",
+  "webp": "images/cereales/riz.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "quinoa",
+  "image": "images/cereales/quinoa.png",
+  "webp": "images/cereales/quinoa.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "semoule",
+  "image": "images/cereales/semoule.png",
+  "webp": "images/cereales/semoule.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "avoine",
+  "image": "images/cereales/avoine.png",
+  "webp": "images/cereales/avoine.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "sarrasin",
+  "image": "images/cereales/sarrasin.png",
+  "webp": "images/cereales/sarrasin.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "millet",
+  "image": "images/cereales/millet.png",
+  "webp": "images/cereales/millet.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "graine-de-courge",
+  "image": "images/graines/graine-de-courge.png",
+  "webp": "images/graines/graine-de-courge.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "graine-de-tournesol",
+  "image": "images/graines/graine-de-tournesol.png",
+  "webp": "images/graines/graine-de-tournesol.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "graine-de-sesame",
+  "image": "images/graines/graine-de-sesame.png",
+  "webp": "images/graines/graine-de-sesame.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "graine-de-lin",
+  "image": "images/graines/graine-de-lin.png",
+  "webp": "images/graines/graine-de-lin.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "graine-de-chia",
+  "image": "images/graines/graine-de-chia.png",
+  "webp": "images/graines/graine-de-chia.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "amande",
+  "image": "images/graines/amande.png",
+  "webp": "images/graines/amande.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "noisette",
+  "image": "images/graines/noisette.png",
+  "webp": "images/graines/noisette.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "noix",
+  "image": "images/graines/noix.png",
+  "webp": "images/graines/noix.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "noix-de-cajou",
+  "image": "images/graines/noix-de-cajou.png",
+  "webp": "images/graines/noix-de-cajou.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "champignon-de-paris",
+  "image": "images/champignons/champignon-de-paris.png",
+  "webp": "images/champignons/champignon-de-paris.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pleurote",
+  "image": "images/champignons/pleurote.png",
+  "webp": "images/champignons/pleurote.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "shiitake",
+  "image": "images/champignons/shiitake.png",
+  "webp": "images/champignons/shiitake.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "cepe",
+  "image": "images/champignons/cepe.png",
+  "webp": "images/champignons/cepe.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "girolle",
+  "image": "images/champignons/girolle.png",
+  "webp": "images/champignons/girolle.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "morille",
+  "image": "images/champignons/morille.png",
+  "webp": "images/champignons/morille.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "basilic",
+  "image": "images/aromates/basilic.png",
+  "webp": "images/aromates/basilic.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "persil",
+  "image": "images/aromates/persil.png",
+  "webp": "images/aromates/persil.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "coriandre",
+  "image": "images/aromates/coriandre.png",
+  "webp": "images/aromates/coriandre.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "estragon",
+  "image": "images/aromates/estragon.png",
+  "webp": "images/aromates/estragon.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "ciboulette",
+  "image": "images/aromates/ciboulette.png",
+  "webp": "images/aromates/ciboulette.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "menthe",
+  "image": "images/aromates/menthe.png",
+  "webp": "images/aromates/menthe.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "thym",
+  "image": "images/aromates/thym.png",
+  "webp": "images/aromates/thym.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "romarin",
+  "image": "images/aromates/romarin.png",
+  "webp": "images/aromates/romarin.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "sauge",
+  "image": "images/aromates/sauge.png",
+  "webp": "images/aromates/sauge.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "origan",
+  "image": "images/aromates/origan.png",
+  "webp": "images/aromates/origan.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "laurier",
+  "image": "images/aromates/laurier.png",
+  "webp": "images/aromates/laurier.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "tofu",
+  "image": "images/autres/tofu.png",
+  "webp": "images/autres/tofu.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "tempeh",
+  "image": "images/autres/tempeh.png",
+  "webp": "images/autres/tempeh.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "seitan",
+  "image": "images/autres/seitan.png",
+  "webp": "images/autres/seitan.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "levure-maltee",
+  "image": "images/autres/levure-maltee.png",
+  "webp": "images/autres/levure-maltee.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "lait-vegetal",
+  "image": "images/autres/lait-vegetal.png",
+  "webp": "images/autres/lait-vegetal.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "creme-vegetale",
+  "image": "images/autres/creme-vegetale.png",
+  "webp": "images/autres/creme-vegetale.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "yaourt-vegetal",
+  "image": "images/autres/yaourt-vegetal.png",
+  "webp": "images/autres/yaourt-vegetal.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "chou-de-bruxelles",
+  "image": "images/legumes/chou-de-bruxelles.png",
+  "webp": "images/legumes/chou-de-bruxelles.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "chou-kale",
+  "image": "images/legumes/chou-kale.png",
+  "webp": "images/legumes/chou-kale.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "mache",
+  "image": "images/legumes/mache.png",
+  "webp": "images/legumes/mache.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "roquette",
+  "image": "images/legumes/roquette.png",
+  "webp": "images/legumes/roquette.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "celeri-rave",
+  "image": "images/legumes/celeri-rave.png",
+  "webp": "images/legumes/celeri-rave.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "topinambour",
+  "image": "images/legumes/topinambour.png",
+  "webp": "images/legumes/topinambour.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "potimarron",
+  "image": "images/legumes/potimarron.png",
+  "webp": "images/legumes/potimarron.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "patidou",
+  "image": "images/legumes/patidou.png",
+  "webp": "images/legumes/patidou.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "rutabaga",
+  "image": "images/legumes/rutabaga.png",
+  "webp": "images/legumes/rutabaga.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "salsifis",
+  "image": "images/legumes/salsifis.png",
+  "webp": "images/legumes/salsifis.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "endive",
+  "image": "images/legumes/endive.png",
+  "webp": "images/legumes/endive.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "fenouillette",
+  "image": "images/legumes/fenouillette.png",
+  "webp": "images/legumes/fenouillette.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "oseille",
+  "image": "images/legumes/oseille.png",
+  "webp": "images/legumes/oseille.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "cresson",
+  "image": "images/legumes/cresson.png",
+  "webp": "images/legumes/cresson.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "cote-de-blette",
+  "image": "images/legumes/cote-de-blette.png",
+  "webp": "images/legumes/cote-de-blette.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "raifort",
+  "image": "images/legumes/raifort.png",
+  "webp": "images/legumes/raifort.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "gingembre",
+  "image": "images/legumes/gingembre.png",
+  "webp": "images/legumes/gingembre.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "nectarine",
+  "image": "images/fruits/nectarine.png",
+  "webp": "images/fruits/nectarine.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "figue",
+  "image": "images/fruits/figue.png",
+  "webp": "images/fruits/figue.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "grenade",
+  "image": "images/fruits/grenade.png",
+  "webp": "images/fruits/grenade.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "melon",
+  "image": "images/fruits/melon.png",
+  "webp": "images/fruits/melon.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "pasteque",
+  "image": "images/fruits/pasteque.png",
+  "webp": "images/fruits/pasteque.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "mangue",
+  "image": "images/fruits/mangue.png",
+  "webp": "images/fruits/mangue.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "ananas",
+  "image": "images/fruits/ananas.png",
+  "webp": "images/fruits/ananas.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "litchi",
+  "image": "images/fruits/litchi.png",
+  "webp": "images/fruits/litchi.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "kaki",
+  "image": "images/fruits/kaki.png",
+  "webp": "images/fruits/kaki.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "coing",
+  "image": "images/fruits/coing.png",
+  "webp": "images/fruits/coing.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "groseille",
+  "image": "images/fruits/groseille.png",
+  "webp": "images/fruits/groseille.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "mure",
+  "image": "images/fruits/mure.png",
+  "webp": "images/fruits/mure.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "cassis",
+  "image": "images/fruits/cassis.png",
+  "webp": "images/fruits/cassis.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "rhubarbe",
+  "image": "images/fruits/rhubarbe.png",
+  "webp": "images/fruits/rhubarbe.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "haricot-mungo",
+  "image": "images/legumineuses/haricot-mungo.png",
+  "webp": "images/legumineuses/haricot-mungo.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "soja",
+  "image": "images/legumineuses/soja.png",
+  "webp": "images/legumineuses/soja.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "pois-sec",
+  "image": "images/legumineuses/pois-sec.png",
+  "webp": "images/legumineuses/pois-sec.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "lupin",
+  "image": "images/legumineuses/lupin.png",
+  "webp": "images/legumineuses/lupin.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "pois-d-angole",
+  "image": "images/legumineuses/pois-d-angole.png",
+  "webp": "images/legumineuses/pois-d-angole.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "azuki",
+  "image": "images/legumineuses/azuki.png",
+  "webp": "images/legumineuses/azuki.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "haricot-pinto",
+  "image": "images/legumineuses/haricot-pinto.png",
+  "webp": "images/legumineuses/haricot-pinto.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "haricot-coco",
+  "image": "images/legumineuses/haricot-coco.png",
+  "webp": "images/legumineuses/haricot-coco.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "boulgour",
+  "image": "images/cereales/boulgour.png",
+  "webp": "images/cereales/boulgour.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "orge",
+  "image": "images/cereales/orge.png",
+  "webp": "images/cereales/orge.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "epeautre",
+  "image": "images/cereales/epeautre.png",
+  "webp": "images/cereales/epeautre.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "ble",
+  "image": "images/cereales/ble.png",
+  "webp": "images/cereales/ble.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "petit-epeautre",
+  "image": "images/cereales/petit-epeautre.png",
+  "webp": "images/cereales/petit-epeautre.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "amarante",
+  "image": "images/cereales/amarante.png",
+  "webp": "images/cereales/amarante.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "mais-grain",
+  "image": "images/cereales/mais-grain.png",
+  "webp": "images/cereales/mais-grain.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "polenta",
+  "image": "images/cereales/polenta.png",
+  "webp": "images/cereales/polenta.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "teff",
+  "image": "images/cereales/teff.png",
+  "webp": "images/cereales/teff.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "graine-de-chanvre",
+  "image": "images/graines/graine-de-chanvre.png",
+  "webp": "images/graines/graine-de-chanvre.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "graine-de-nigelle",
+  "image": "images/graines/graine-de-nigelle.png",
+  "webp": "images/graines/graine-de-nigelle.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "graine-de-colza",
+  "image": "images/graines/graine-de-colza.png",
+  "webp": "images/graines/graine-de-colza.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "pistache",
+  "image": "images/graines/pistache.png",
+  "webp": "images/graines/pistache.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "noix-de-pecan",
+  "image": "images/graines/noix-de-pecan.png",
+  "webp": "images/graines/noix-de-pecan.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "noix-du-bresil",
+  "image": "images/graines/noix-du-bresil.png",
+  "webp": "images/graines/noix-du-bresil.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "macadamia",
+  "image": "images/graines/macadamia.png",
+  "webp": "images/graines/macadamia.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "pignon-de-pin",
+  "image": "images/graines/pignon-de-pin.png",
+  "webp": "images/graines/pignon-de-pin.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "cacahuete",
+  "image": "images/graines/cacahuete.png",
+  "webp": "images/graines/cacahuete.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "trompette-de-la-mort",
+  "image": "images/champignons/trompette-de-la-mort.png",
+  "webp": "images/champignons/trompette-de-la-mort.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "pied-de-mouton",
+  "image": "images/champignons/pied-de-mouton.png",
+  "webp": "images/champignons/pied-de-mouton.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "lactaire",
+  "image": "images/champignons/lactaire.png",
+  "webp": "images/champignons/lactaire.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "coprin",
+  "image": "images/champignons/coprin.png",
+  "webp": "images/champignons/coprin.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "enoki",
+  "image": "images/champignons/enoki.png",
+  "webp": "images/champignons/enoki.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "nameko",
+  "image": "images/champignons/nameko.png",
+  "webp": "images/champignons/nameko.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "maitake",
+  "image": "images/champignons/maitake.png",
+  "webp": "images/champignons/maitake.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "aneth",
+  "image": "images/aromates/aneth.png",
+  "webp": "images/aromates/aneth.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "cerfeuil",
+  "image": "images/aromates/cerfeuil.png",
+  "webp": "images/aromates/cerfeuil.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V3, illustration refaite (haute résolution)",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "ciboule",
+  "image": "images/aromates/ciboule.png",
+  "webp": "images/aromates/ciboule.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V3, illustration refaite (haute résolution)",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "marjolaine",
+  "image": "images/aromates/marjolaine.png",
+  "webp": "images/aromates/marjolaine.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V3, illustration refaite (haute résolution)",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "melisse",
+  "image": "images/aromates/melisse.png",
+  "webp": "images/aromates/melisse.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "verveine",
+  "image": "images/aromates/verveine.png",
+  "webp": "images/aromates/verveine.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "curcuma",
+  "image": "images/epices/curcuma.png",
+  "webp": "images/epices/curcuma.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "curry",
+  "image": "images/epices/curry.png",
+  "webp": "images/epices/curry.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "paprika",
+  "image": "images/epices/paprika.png",
+  "webp": "images/epices/paprika.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "piment",
+  "image": "images/epices/piment.png",
+  "webp": "images/epices/piment.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "cumin",
+  "image": "images/epices/cumin.png",
+  "webp": "images/epices/cumin.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "coriandre-graine",
+  "image": "images/epices/coriandre-graine.png",
+  "webp": "images/epices/coriandre-graine.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V3, illustration refaite (haute résolution)",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "fenugrec",
+  "image": "images/epices/fenugrec.png",
+  "webp": "images/epices/fenugrec.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "gingembre-poudre",
+  "image": "images/epices/gingembre-poudre.png",
+  "webp": "images/epices/gingembre-poudre.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V3, illustration refaite (haute résolution)",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "cannelle",
+  "image": "images/epices/cannelle.png",
+  "webp": "images/epices/cannelle.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "cardamome",
+  "image": "images/epices/cardamome.png",
+  "webp": "images/epices/cardamome.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "clou-de-girofle",
+  "image": "images/epices/clou-de-girofle.png",
+  "webp": "images/epices/clou-de-girofle.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "muscade",
+  "image": "images/epices/muscade.png",
+  "webp": "images/epices/muscade.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "poivre",
+  "image": "images/epices/poivre.png",
+  "webp": "images/epices/poivre.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "baie-rose",
+  "image": "images/epices/baie-rose.png",
+  "webp": "images/epices/baie-rose.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "anis-etoile",
+  "image": "images/epices/anis-etoile.png",
+  "webp": "images/epices/anis-etoile.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "fenouil-graine",
+  "image": "images/epices/fenouil-graine.png",
+  "webp": "images/epices/fenouil-graine.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "sesame-grille",
+  "image": "images/epices/sesame-grille.png",
+  "webp": "images/epices/sesame-grille.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "ras-el-hanout",
+  "image": "images/epices/ras-el-hanout.png",
+  "webp": "images/epices/ras-el-hanout.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "lait",
+  "image": "images/produits-laitiers-oeufs/lait.png",
+  "webp": "images/produits-laitiers-oeufs/lait.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "yaourt",
+  "image": "images/produits-laitiers-oeufs/yaourt.png",
+  "webp": "images/produits-laitiers-oeufs/yaourt.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "fromage-frais",
+  "image": "images/produits-laitiers-oeufs/fromage-frais.png",
+  "webp": "images/produits-laitiers-oeufs/fromage-frais.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "fromage-a-pate-molle",
+  "image": "images/produits-laitiers-oeufs/fromage-a-pate-molle.png",
+  "webp": "images/produits-laitiers-oeufs/fromage-a-pate-molle.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "fromage-a-pate-pressee",
+  "image": "images/produits-laitiers-oeufs/fromage-a-pate-pressee.png",
+  "webp": "images/produits-laitiers-oeufs/fromage-a-pate-pressee.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "fromage-a-pate-persillee",
+  "image": "images/produits-laitiers-oeufs/fromage-a-pate-persillee.png",
+  "webp": "images/produits-laitiers-oeufs/fromage-a-pate-persillee.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "fromage-vegetal",
+  "image": "images/produits-laitiers-oeufs/fromage-vegetal.png",
+  "webp": "images/produits-laitiers-oeufs/fromage-vegetal.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "creme-fraiche",
+  "image": "images/produits-laitiers-oeufs/creme-fraiche.png",
+  "webp": "images/produits-laitiers-oeufs/creme-fraiche.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "oeuf",
+  "image": "images/produits-laitiers-oeufs/oeuf.png",
+  "webp": "images/produits-laitiers-oeufs/oeuf.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "huile-d-olive",
+  "image": "images/condiments/huile-d-olive.png",
+  "webp": "images/condiments/huile-d-olive.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "huile-de-tournesol",
+  "image": "images/condiments/huile-de-tournesol.png",
+  "webp": "images/condiments/huile-de-tournesol.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "huile-de-colza",
+  "image": "images/condiments/huile-de-colza.png",
+  "webp": "images/condiments/huile-de-colza.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "huile-de-sesame",
+  "image": "images/condiments/huile-de-sesame.png",
+  "webp": "images/condiments/huile-de-sesame.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "huile-de-noix",
+  "image": "images/condiments/huile-de-noix.png",
+  "webp": "images/condiments/huile-de-noix.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "vinaigre-balsamique",
+  "image": "images/condiments/vinaigre-balsamique.png",
+  "webp": "images/condiments/vinaigre-balsamique.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "vinaigre-de-cidre",
+  "image": "images/condiments/vinaigre-de-cidre.png",
+  "webp": "images/condiments/vinaigre-de-cidre.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "vinaigre-de-vin",
+  "image": "images/condiments/vinaigre-de-vin.png",
+  "webp": "images/condiments/vinaigre-de-vin.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "sauce-soja",
+  "image": "images/condiments/sauce-soja.png",
+  "webp": "images/condiments/sauce-soja.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "sauce-tamari",
+  "image": "images/condiments/sauce-tamari.png",
+  "webp": "images/condiments/sauce-tamari.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "sauce-teriyaki",
+  "image": "images/condiments/sauce-teriyaki.png",
+  "webp": "images/condiments/sauce-teriyaki.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "moutarde",
+  "image": "images/condiments/moutarde.png",
+  "webp": "images/condiments/moutarde.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "ketchup",
+  "image": "images/condiments/ketchup.png",
+  "webp": "images/condiments/ketchup.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "mayonnaise-vegetale",
+  "image": "images/condiments/mayonnaise-vegetale.png",
+  "webp": "images/condiments/mayonnaise-vegetale.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "sauce-tomate",
+  "image": "images/condiments/sauce-tomate.png",
+  "webp": "images/condiments/sauce-tomate.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "pesto",
+  "image": "images/condiments/pesto.png",
+  "webp": "images/condiments/pesto.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "bouillon-vegetal",
+  "image": "images/autres/bouillon-vegetal.png",
+  "webp": "images/autres/bouillon-vegetal.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "levure-chimique",
+  "image": "images/autres/levure-chimique.png",
+  "webp": "images/autres/levure-chimique.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "bicarbonate",
+  "image": "images/autres/bicarbonate.png",
+  "webp": "images/autres/bicarbonate.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "fecule-de-mais",
+  "image": "images/autres/fecule-de-mais.png",
+  "webp": "images/autres/fecule-de-mais.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "agar-agar",
+  "image": "images/autres/agar-agar.png",
+  "webp": "images/autres/agar-agar.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "gelifiant-vegetal",
+  "image": "images/autres/gelifiant-vegetal.png",
+  "webp": "images/autres/gelifiant-vegetal.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "sucre",
+  "image": "images/autres/sucre.png",
+  "webp": "images/autres/sucre.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "sucre-complet",
+  "image": "images/autres/sucre-complet.png",
+  "webp": "images/autres/sucre-complet.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "miel",
+  "image": "images/autres/miel.png",
+  "webp": "images/autres/miel.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "confiture",
+  "image": "images/autres/confiture.png",
+  "webp": "images/autres/confiture.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V3, illustration refaite (haute résolution)",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "puree-d-oleagineux",
+  "image": "images/autres/puree-d-oleagineux.png",
+  "webp": "images/autres/puree-d-oleagineux.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "edamame",
+  "image": "images/autres/edamame.png",
+  "webp": "images/autres/edamame.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V3, illustration refaite (haute résolution)",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "haricot-soja",
+  "image": "images/autres/haricot-soja.png",
+  "webp": "images/autres/haricot-soja.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V3, illustration refaite (haute résolution)",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "spiruline",
+  "image": "images/autres/spiruline.png",
+  "webp": "images/autres/spiruline.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V3, illustration refaite (haute résolution)",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pst_medaillons",
+  "image": "images/proteines-vegetales/pst_medaillons.png",
+  "webp": "images/proteines-vegetales/pst_medaillons.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pst_eminces",
+  "image": "images/proteines-vegetales/pst_eminces.png",
+  "webp": "images/proteines-vegetales/pst_eminces.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pst_lanieres",
+  "image": "images/proteines-vegetales/pst_lanieres.png",
+  "webp": "images/proteines-vegetales/pst_lanieres.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pst_petits_morceaux",
+  "image": "images/proteines-vegetales/pst_petits_morceaux.png",
+  "webp": "images/proteines-vegetales/pst_petits_morceaux.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pst_gros_morceaux",
+  "image": "images/proteines-vegetales/pst_gros_morceaux.png",
+  "webp": "images/proteines-vegetales/pst_gros_morceaux.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pst_hache",
+  "image": "images/proteines-vegetales/pst_hache.png",
+  "webp": "images/proteines-vegetales/pst_hache.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pst_granules",
+  "image": "images/proteines-vegetales/pst_granules.png",
+  "webp": "images/proteines-vegetales/pst_granules.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pst_cubes",
+  "image": "images/proteines-vegetales/pst_cubes.png",
+  "webp": "images/proteines-vegetales/pst_cubes.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pst_steak",
+  "image": "images/proteines-vegetales/pst_steak.png",
+  "webp": "images/proteines-vegetales/pst_steak.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pst_nuggets",
+  "image": "images/proteines-vegetales/pst_nuggets.png",
+  "webp": "images/proteines-vegetales/pst_nuggets.webp",
+  "author": "OpenAI / ChatGPT (génération ou traitement assisté par IA, selon historique du projet)",
+  "source": "Bibliothèque Coin de Table V2",
+  "license": "Non spécifiée ; aucune licence tierce ou Creative Commons revendiquée",
+  "qualityStatus": "non_valide_visuellement"
+ }
+]

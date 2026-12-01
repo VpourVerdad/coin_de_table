@@ -1,2099 +1,2332 @@
 [
-  {
-    "id": "carotte",
-    "name": "Carotte",
-    "category": "legumes",
-    "image": "images/legumes/carotte.png",
-    "webp": "images/legumes/carotte.webp",
-    "sourceWidth": 171,
-    "sourceHeight": 128
-  },
-  {
-    "id": "poireau",
-    "name": "Poireau",
-    "category": "legumes",
-    "image": "images/legumes/poireau.png",
-    "webp": "images/legumes/poireau.webp",
-    "sourceWidth": 121,
-    "sourceHeight": 130
-  },
-  {
-    "id": "courgette",
-    "name": "Courgette",
-    "category": "legumes",
-    "image": "images/legumes/courgette.png",
-    "webp": "images/legumes/courgette.webp",
-    "sourceWidth": 150,
-    "sourceHeight": 119
-  },
-  {
-    "id": "aubergine",
-    "name": "Aubergine",
-    "category": "legumes",
-    "image": "images/legumes/aubergine.png",
-    "webp": "images/legumes/aubergine.webp",
-    "sourceWidth": 148,
-    "sourceHeight": 128
-  },
-  {
-    "id": "poivron",
-    "name": "Poivron",
-    "category": "legumes",
-    "image": "images/legumes/poivron.png",
-    "webp": "images/legumes/poivron.webp",
-    "sourceWidth": 119,
-    "sourceHeight": 130
-  },
-  {
-    "id": "tomate",
-    "name": "Tomate",
-    "category": "legumes",
-    "image": "images/legumes/tomate.png",
-    "webp": "images/legumes/tomate.webp",
-    "sourceWidth": 151,
-    "sourceHeight": 126
-  },
-  {
-    "id": "concombre",
-    "name": "Concombre",
-    "category": "legumes",
-    "image": "images/legumes/concombre.png",
-    "webp": "images/legumes/concombre.webp",
-    "sourceWidth": 147,
-    "sourceHeight": 115
-  },
-  {
-    "id": "radis",
-    "name": "Radis",
-    "category": "legumes",
-    "image": "images/legumes/radis.png",
-    "webp": "images/legumes/radis.webp",
-    "sourceWidth": 132,
-    "sourceHeight": 129
-  },
-  {
-    "id": "betterave",
-    "name": "Betterave",
-    "category": "legumes",
-    "image": "images/legumes/betterave.png",
-    "webp": "images/legumes/betterave.webp",
-    "sourceWidth": 141,
-    "sourceHeight": 131
-  },
-  {
-    "id": "chou-fleur",
-    "name": "Chou-fleur",
-    "category": "legumes",
-    "image": "images/legumes/chou-fleur.png",
-    "webp": "images/legumes/chou-fleur.webp",
-    "sourceWidth": 159,
-    "sourceHeight": 125
-  },
-  {
-    "id": "brocoli",
-    "name": "Brocoli",
-    "category": "legumes",
-    "image": "images/legumes/brocoli.png",
-    "webp": "images/legumes/brocoli.webp",
-    "sourceWidth": 141,
-    "sourceHeight": 125
-  },
-  {
-    "id": "chou",
-    "name": "Chou",
-    "category": "legumes",
-    "image": "images/legumes/chou.png",
-    "webp": "images/legumes/chou.webp",
-    "sourceWidth": 151,
-    "sourceHeight": 122
-  },
-  {
-    "id": "salade",
-    "name": "Salade",
-    "category": "legumes",
-    "image": "images/legumes/salade.png",
-    "webp": "images/legumes/salade.webp",
-    "sourceWidth": 147,
-    "sourceHeight": 123
-  },
-  {
-    "id": "epinard",
-    "name": "Épinard",
-    "category": "legumes",
-    "image": "images/legumes/epinard.png",
-    "webp": "images/legumes/epinard.webp",
-    "sourceWidth": 145,
-    "sourceHeight": 116
-  },
-  {
-    "id": "blette",
-    "name": "Blette",
-    "category": "legumes",
-    "image": "images/legumes/blette.png",
-    "webp": "images/legumes/blette.webp",
-    "sourceWidth": 129,
-    "sourceHeight": 124
-  },
-  {
-    "id": "celeri-branche",
-    "name": "Céleri branche",
-    "category": "legumes",
-    "image": "images/legumes/celeri-branche.png",
-    "webp": "images/legumes/celeri-branche.webp",
-    "sourceWidth": 155,
-    "sourceHeight": 117
-  },
-  {
-    "id": "fenouil",
-    "name": "Fenouil",
-    "category": "legumes",
-    "image": "images/legumes/fenouil.png",
-    "webp": "images/legumes/fenouil.webp",
-    "sourceWidth": 139,
-    "sourceHeight": 125
-  },
-  {
-    "id": "oignon",
-    "name": "Oignon",
-    "category": "legumes",
-    "image": "images/legumes/oignon.png",
-    "webp": "images/legumes/oignon.webp",
-    "sourceWidth": 151,
-    "sourceHeight": 119
-  },
-  {
-    "id": "ail",
-    "name": "Ail",
-    "category": "legumes",
-    "image": "images/legumes/ail.png",
-    "webp": "images/legumes/ail.webp",
-    "sourceWidth": 143,
-    "sourceHeight": 110
-  },
-  {
-    "id": "echalote",
-    "name": "Échalote",
-    "category": "legumes",
-    "image": "images/legumes/echalote.png",
-    "webp": "images/legumes/echalote.webp",
-    "sourceWidth": 138,
-    "sourceHeight": 115
-  },
-  {
-    "id": "pomme-de-terre",
-    "name": "Pomme de terre",
-    "category": "legumes",
-    "image": "images/legumes/pomme-de-terre.png",
-    "webp": "images/legumes/pomme-de-terre.webp",
-    "sourceWidth": 147,
-    "sourceHeight": 106
-  },
-  {
-    "id": "patate-douce",
-    "name": "Patate douce",
-    "category": "legumes",
-    "image": "images/legumes/patate-douce.png",
-    "webp": "images/legumes/patate-douce.webp",
-    "sourceWidth": 158,
-    "sourceHeight": 104
-  },
-  {
-    "id": "courge",
-    "name": "Courge",
-    "category": "legumes",
-    "image": "images/legumes/courge.png",
-    "webp": "images/legumes/courge.webp",
-    "sourceWidth": 151,
-    "sourceHeight": 121
-  },
-  {
-    "id": "butternut",
-    "name": "Butternut",
-    "category": "legumes",
-    "image": "images/legumes/butternut.png",
-    "webp": "images/legumes/butternut.webp",
-    "sourceWidth": 115,
-    "sourceHeight": 127
-  },
-  {
-    "id": "artichaut",
-    "name": "Artichaut",
-    "category": "legumes",
-    "image": "images/legumes/artichaut.png",
-    "webp": "images/legumes/artichaut.webp",
-    "sourceWidth": 135,
-    "sourceHeight": 125
-  },
-  {
-    "id": "asperge",
-    "name": "Asperge",
-    "category": "legumes",
-    "image": "images/legumes/asperge.png",
-    "webp": "images/legumes/asperge.webp",
-    "sourceWidth": 129,
-    "sourceHeight": 119
-  },
-  {
-    "id": "haricot-vert",
-    "name": "Haricot vert",
-    "category": "legumes",
-    "image": "images/legumes/haricot-vert.png",
-    "webp": "images/legumes/haricot-vert.webp",
-    "sourceWidth": 161,
-    "sourceHeight": 111
-  },
-  {
-    "id": "petits-pois",
-    "name": "Petits pois",
-    "category": "legumes",
-    "image": "images/legumes/petits-pois.png",
-    "webp": "images/legumes/petits-pois.webp",
-    "sourceWidth": 146,
-    "sourceHeight": 97
-  },
-  {
-    "id": "feve-fraiche",
-    "name": "Fève fraîche",
-    "category": "legumes",
-    "image": "images/legumes/feve-fraiche.png",
-    "webp": "images/legumes/feve-fraiche.webp",
-    "sourceWidth": 129,
-    "sourceHeight": 93
-  },
-  {
-    "id": "mais",
-    "name": "Maïs",
-    "category": "legumes",
-    "image": "images/legumes/mais.png",
-    "webp": "images/legumes/mais.webp",
-    "sourceWidth": 152,
-    "sourceHeight": 121
-  },
-  {
-    "id": "navet",
-    "name": "Navet",
-    "category": "legumes",
-    "image": "images/legumes/navet.png",
-    "webp": "images/legumes/navet.webp",
-    "sourceWidth": 137,
-    "sourceHeight": 121
-  },
-  {
-    "id": "panais",
-    "name": "Panais",
-    "category": "legumes",
-    "image": "images/legumes/panais.png",
-    "webp": "images/legumes/panais.webp",
-    "sourceWidth": 121,
-    "sourceHeight": 112
-  },
-  {
-    "id": "pomme",
-    "name": "Pomme",
-    "category": "fruits",
-    "image": "images/fruits/pomme.png",
-    "webp": "images/fruits/pomme.webp",
-    "sourceWidth": 150,
-    "sourceHeight": 110
-  },
-  {
-    "id": "poire",
-    "name": "Poire",
-    "category": "fruits",
-    "image": "images/fruits/poire.png",
-    "webp": "images/fruits/poire.webp",
-    "sourceWidth": 92,
-    "sourceHeight": 113
-  },
-  {
-    "id": "orange",
-    "name": "Orange",
-    "category": "fruits",
-    "image": "images/fruits/orange.png",
-    "webp": "images/fruits/orange.webp",
-    "sourceWidth": 144,
-    "sourceHeight": 106
-  },
-  {
-    "id": "clementine",
-    "name": "Clémentine",
-    "category": "fruits",
-    "image": "images/fruits/clementine.png",
-    "webp": "images/fruits/clementine.webp",
-    "sourceWidth": 152,
-    "sourceHeight": 93
-  },
-  {
-    "id": "citron",
-    "name": "Citron",
-    "category": "fruits",
-    "image": "images/fruits/citron.png",
-    "webp": "images/fruits/citron.webp",
-    "sourceWidth": 156,
-    "sourceHeight": 94
-  },
-  {
-    "id": "pamplemousse",
-    "name": "Pamplemousse",
-    "category": "fruits",
-    "image": "images/fruits/pamplemousse.png",
-    "webp": "images/fruits/pamplemousse.webp",
-    "sourceWidth": 121,
-    "sourceHeight": 101
-  },
-  {
-    "id": "banane",
-    "name": "Banane",
-    "category": "fruits",
-    "image": "images/fruits/banane.png",
-    "webp": "images/fruits/banane.webp",
-    "sourceWidth": 145,
-    "sourceHeight": 105
-  },
-  {
-    "id": "kiwi",
-    "name": "Kiwi",
-    "category": "fruits",
-    "image": "images/fruits/kiwi.png",
-    "webp": "images/fruits/kiwi.webp",
-    "sourceWidth": 139,
-    "sourceHeight": 99
-  },
-  {
-    "id": "fraise",
-    "name": "Fraise",
-    "category": "fruits",
-    "image": "images/fruits/fraise.png",
-    "webp": "images/fruits/fraise.webp",
-    "sourceWidth": 109,
-    "sourceHeight": 101
-  },
-  {
-    "id": "framboise",
-    "name": "Framboise",
-    "category": "fruits",
-    "image": "images/fruits/framboise.png",
-    "webp": "images/fruits/framboise.webp",
-    "sourceWidth": 134,
-    "sourceHeight": 96
-  },
-  {
-    "id": "myrtille",
-    "name": "Myrtille",
-    "category": "fruits",
-    "image": "images/fruits/myrtille.png",
-    "webp": "images/fruits/myrtille.webp",
-    "sourceWidth": 137,
-    "sourceHeight": 96
-  },
-  {
-    "id": "cerise",
-    "name": "Cerise",
-    "category": "fruits",
-    "image": "images/fruits/cerise.png",
-    "webp": "images/fruits/cerise.webp",
-    "sourceWidth": 123,
-    "sourceHeight": 103
-  },
-  {
-    "id": "abricot",
-    "name": "Abricot",
-    "category": "fruits",
-    "image": "images/fruits/abricot.png",
-    "webp": "images/fruits/abricot.webp",
-    "sourceWidth": 145,
-    "sourceHeight": 100
-  },
-  {
-    "id": "peche",
-    "name": "Pêche",
-    "category": "fruits",
-    "image": "images/fruits/peche.png",
-    "webp": "images/fruits/peche.webp",
-    "sourceWidth": 131,
-    "sourceHeight": 92
-  },
-  {
-    "id": "prune",
-    "name": "Prune",
-    "category": "fruits",
-    "image": "images/fruits/prune.png",
-    "webp": "images/fruits/prune.webp",
-    "sourceWidth": 147,
-    "sourceHeight": 94
-  },
-  {
-    "id": "raisin-vert",
-    "name": "Raisin vert",
-    "category": "fruits",
-    "image": "images/fruits/raisin-vert.png",
-    "webp": "images/fruits/raisin-vert.webp",
-    "sourceWidth": 142,
-    "sourceHeight": 95
-  },
-  {
-    "id": "raisin-rouge",
-    "name": "Raisin rouge",
-    "category": "fruits",
-    "image": "images/fruits/raisin-rouge.png",
-    "webp": "images/fruits/raisin-rouge.webp",
-    "sourceWidth": 138,
-    "sourceHeight": 99
-  },
-  {
-    "id": "lentille",
-    "name": "Lentille",
-    "category": "legumineuses",
-    "image": "images/legumineuses/lentille.png",
-    "webp": "images/legumineuses/lentille.webp",
-    "sourceWidth": 140,
-    "sourceHeight": 80
-  },
-  {
-    "id": "lentille-corail",
-    "name": "Lentille corail",
-    "category": "legumineuses",
-    "image": "images/legumineuses/lentille-corail.png",
-    "webp": "images/legumineuses/lentille-corail.webp",
-    "sourceWidth": 140,
-    "sourceHeight": 82
-  },
-  {
-    "id": "pois-chiche",
-    "name": "Pois chiche",
-    "category": "legumineuses",
-    "image": "images/legumineuses/pois-chiche.png",
-    "webp": "images/legumineuses/pois-chiche.webp",
-    "sourceWidth": 141,
-    "sourceHeight": 91
-  },
-  {
-    "id": "haricot-rouge",
-    "name": "Haricot rouge",
-    "category": "legumineuses",
-    "image": "images/legumineuses/haricot-rouge.png",
-    "webp": "images/legumineuses/haricot-rouge.webp",
-    "sourceWidth": 144,
-    "sourceHeight": 86
-  },
-  {
-    "id": "haricot-blanc",
-    "name": "Haricot blanc",
-    "category": "legumineuses",
-    "image": "images/legumineuses/haricot-blanc.png",
-    "webp": "images/legumineuses/haricot-blanc.webp",
-    "sourceWidth": 141,
-    "sourceHeight": 83
-  },
-  {
-    "id": "haricot-noir",
-    "name": "Haricot noir",
-    "category": "legumineuses",
-    "image": "images/legumineuses/haricot-noir.png",
-    "webp": "images/legumineuses/haricot-noir.webp",
-    "sourceWidth": 138,
-    "sourceHeight": 66
-  },
-  {
-    "id": "pois-casse",
-    "name": "Pois cassé",
-    "category": "legumineuses",
-    "image": "images/legumineuses/pois-casse.png",
-    "webp": "images/legumineuses/pois-casse.webp",
-    "sourceWidth": 128,
-    "sourceHeight": 69
-  },
-  {
-    "id": "feve",
-    "name": "Fève",
-    "category": "legumineuses",
-    "image": "images/legumineuses/feve.png",
-    "webp": "images/legumineuses/feve.webp",
-    "sourceWidth": 140,
-    "sourceHeight": 68
-  },
-  {
-    "id": "riz",
-    "name": "Riz",
-    "category": "cereales",
-    "image": "images/cereales/riz.png",
-    "webp": "images/cereales/riz.webp",
-    "sourceWidth": 137,
-    "sourceHeight": 64
-  },
-  {
-    "id": "quinoa",
-    "name": "Quinoa",
-    "category": "cereales",
-    "image": "images/cereales/quinoa.png",
-    "webp": "images/cereales/quinoa.webp",
-    "sourceWidth": 134,
-    "sourceHeight": 70
-  },
-  {
-    "id": "semoule",
-    "name": "Semoule",
-    "category": "cereales",
-    "image": "images/cereales/semoule.png",
-    "webp": "images/cereales/semoule.webp",
-    "sourceWidth": 144,
-    "sourceHeight": 68
-  },
-  {
-    "id": "avoine",
-    "name": "Avoine",
-    "category": "cereales",
-    "image": "images/cereales/avoine.png",
-    "webp": "images/cereales/avoine.webp",
-    "sourceWidth": 138,
-    "sourceHeight": 67
-  },
-  {
-    "id": "sarrasin",
-    "name": "Sarrasin",
-    "category": "cereales",
-    "image": "images/cereales/sarrasin.png",
-    "webp": "images/cereales/sarrasin.webp",
-    "sourceWidth": 136,
-    "sourceHeight": 66
-  },
-  {
-    "id": "millet",
-    "name": "Millet",
-    "category": "cereales",
-    "image": "images/cereales/millet.png",
-    "webp": "images/cereales/millet.webp",
-    "sourceWidth": 140,
-    "sourceHeight": 69
-  },
-  {
-    "id": "graine-de-courge",
-    "name": "Graine de courge",
-    "category": "graines",
-    "image": "images/graines/graine-de-courge.png",
-    "webp": "images/graines/graine-de-courge.webp",
-    "sourceWidth": 132,
-    "sourceHeight": 62
-  },
-  {
-    "id": "graine-de-tournesol",
-    "name": "Graine de tournesol",
-    "category": "graines",
-    "image": "images/graines/graine-de-tournesol.png",
-    "webp": "images/graines/graine-de-tournesol.webp",
-    "sourceWidth": 129,
-    "sourceHeight": 66
-  },
-  {
-    "id": "graine-de-sesame",
-    "name": "Graine de sésame",
-    "category": "graines",
-    "image": "images/graines/graine-de-sesame.png",
-    "webp": "images/graines/graine-de-sesame.webp",
-    "sourceWidth": 134,
-    "sourceHeight": 64
-  },
-  {
-    "id": "graine-de-lin",
-    "name": "Graine de lin",
-    "category": "graines",
-    "image": "images/graines/graine-de-lin.png",
-    "webp": "images/graines/graine-de-lin.webp",
-    "sourceWidth": 143,
-    "sourceHeight": 63
-  },
-  {
-    "id": "graine-de-chia",
-    "name": "Graine de chia",
-    "category": "graines",
-    "image": "images/graines/graine-de-chia.png",
-    "webp": "images/graines/graine-de-chia.webp",
-    "sourceWidth": 145,
-    "sourceHeight": 62
-  },
-  {
-    "id": "amande",
-    "name": "Amande",
-    "category": "graines",
-    "image": "images/graines/amande.png",
-    "webp": "images/graines/amande.webp",
-    "sourceWidth": 129,
-    "sourceHeight": 65
-  },
-  {
-    "id": "noisette",
-    "name": "Noisette",
-    "category": "graines",
-    "image": "images/graines/noisette.png",
-    "webp": "images/graines/noisette.webp",
-    "sourceWidth": 121,
-    "sourceHeight": 64
-  },
-  {
-    "id": "noix",
-    "name": "Noix",
-    "category": "graines",
-    "image": "images/graines/noix.png",
-    "webp": "images/graines/noix.webp",
-    "sourceWidth": 143,
-    "sourceHeight": 73
-  },
-  {
-    "id": "noix-de-cajou",
-    "name": "Noix de cajou",
-    "category": "graines",
-    "image": "images/graines/noix-de-cajou.png",
-    "webp": "images/graines/noix-de-cajou.webp",
-    "sourceWidth": 122,
-    "sourceHeight": 67
-  },
-  {
-    "id": "champignon-de-paris",
-    "name": "Champignon de Paris",
-    "category": "champignons",
-    "image": "images/champignons/champignon-de-paris.png",
-    "webp": "images/champignons/champignon-de-paris.webp",
-    "sourceWidth": 109,
-    "sourceHeight": 84
-  },
-  {
-    "id": "pleurote",
-    "name": "Pleurote",
-    "category": "champignons",
-    "image": "images/champignons/pleurote.png",
-    "webp": "images/champignons/pleurote.webp",
-    "sourceWidth": 135,
-    "sourceHeight": 84
-  },
-  {
-    "id": "shiitake",
-    "name": "Shiitaké",
-    "category": "champignons",
-    "image": "images/champignons/shiitake.png",
-    "webp": "images/champignons/shiitake.webp",
-    "sourceWidth": 112,
-    "sourceHeight": 92
-  },
-  {
-    "id": "cepe",
-    "name": "Cèpe",
-    "category": "champignons",
-    "image": "images/champignons/cepe.png",
-    "webp": "images/champignons/cepe.webp",
-    "sourceWidth": 98,
-    "sourceHeight": 95
-  },
-  {
-    "id": "girolle",
-    "name": "Girolle",
-    "category": "champignons",
-    "image": "images/champignons/girolle.png",
-    "webp": "images/champignons/girolle.webp",
-    "sourceWidth": 120,
-    "sourceHeight": 89
-  },
-  {
-    "id": "morille",
-    "name": "Morille",
-    "category": "champignons",
-    "image": "images/champignons/morille.png",
-    "webp": "images/champignons/morille.webp",
-    "sourceWidth": 75,
-    "sourceHeight": 95
-  },
-  {
-    "id": "basilic",
-    "name": "Basilic",
-    "category": "aromates",
-    "image": "images/aromates/basilic.png",
-    "webp": "images/aromates/basilic.webp",
-    "sourceWidth": 153,
-    "sourceHeight": 91
-  },
-  {
-    "id": "persil",
-    "name": "Persil",
-    "category": "aromates",
-    "image": "images/aromates/persil.png",
-    "webp": "images/aromates/persil.webp",
-    "sourceWidth": 123,
-    "sourceHeight": 88
-  },
-  {
-    "id": "coriandre",
-    "name": "Coriandre",
-    "category": "aromates",
-    "image": "images/aromates/coriandre.png",
-    "webp": "images/aromates/coriandre.webp",
-    "sourceWidth": 154,
-    "sourceHeight": 80
-  },
-  {
-    "id": "estragon",
-    "name": "Estragon",
-    "category": "aromates",
-    "image": "images/aromates/estragon.png",
-    "webp": "images/aromates/estragon.webp",
-    "sourceWidth": 138,
-    "sourceHeight": 92
-  },
-  {
-    "id": "ciboulette",
-    "name": "Ciboulette",
-    "category": "aromates",
-    "image": "images/aromates/ciboulette.png",
-    "webp": "images/aromates/ciboulette.webp",
-    "sourceWidth": 104,
-    "sourceHeight": 86
-  },
-  {
-    "id": "menthe",
-    "name": "Menthe",
-    "category": "aromates",
-    "image": "images/aromates/menthe.png",
-    "webp": "images/aromates/menthe.webp",
-    "sourceWidth": 112,
-    "sourceHeight": 87
-  },
-  {
-    "id": "thym",
-    "name": "Thym",
-    "category": "aromates",
-    "image": "images/aromates/thym.png",
-    "webp": "images/aromates/thym.webp",
-    "sourceWidth": 80,
-    "sourceHeight": 87
-  },
-  {
-    "id": "romarin",
-    "name": "Romarin",
-    "category": "aromates",
-    "image": "images/aromates/romarin.png",
-    "webp": "images/aromates/romarin.webp",
-    "sourceWidth": 90,
-    "sourceHeight": 88
-  },
-  {
-    "id": "sauge",
-    "name": "Sauge",
-    "category": "aromates",
-    "image": "images/aromates/sauge.png",
-    "webp": "images/aromates/sauge.webp",
-    "sourceWidth": 102,
-    "sourceHeight": 81
-  },
-  {
-    "id": "origan",
-    "name": "Origan",
-    "category": "aromates",
-    "image": "images/aromates/origan.png",
-    "webp": "images/aromates/origan.webp",
-    "sourceWidth": 94,
-    "sourceHeight": 74
-  },
-  {
-    "id": "laurier",
-    "name": "Laurier",
-    "category": "aromates",
-    "image": "images/aromates/laurier.png",
-    "webp": "images/aromates/laurier.webp",
-    "sourceWidth": 102,
-    "sourceHeight": 93
-  },
-  {
-    "id": "tofu",
-    "name": "Tofu",
-    "category": "autres",
-    "image": "images/autres/tofu.png",
-    "webp": "images/autres/tofu.webp",
-    "sourceWidth": 104,
-    "sourceHeight": 84
-  },
-  {
-    "id": "tempeh",
-    "name": "Tempeh",
-    "category": "autres",
-    "image": "images/autres/tempeh.png",
-    "webp": "images/autres/tempeh.webp",
-    "sourceWidth": 100,
-    "sourceHeight": 78
-  },
-  {
-    "id": "seitan",
-    "name": "Seitan",
-    "category": "autres",
-    "image": "images/autres/seitan.png",
-    "webp": "images/autres/seitan.webp",
-    "sourceWidth": 98,
-    "sourceHeight": 73
-  },
-  {
-    "id": "levure-maltee",
-    "name": "Levure maltée",
-    "category": "autres",
-    "image": "images/autres/levure-maltee.png",
-    "webp": "images/autres/levure-maltee.webp",
-    "sourceWidth": 88,
-    "sourceHeight": 74
-  },
-  {
-    "id": "lait-vegetal",
-    "name": "Lait végétal",
-    "category": "autres",
-    "image": "images/autres/lait-vegetal.png",
-    "webp": "images/autres/lait-vegetal.webp",
-    "sourceWidth": 102,
-    "sourceHeight": 92
-  },
-  {
-    "id": "creme-vegetale",
-    "name": "Crème végétale",
-    "category": "autres",
-    "image": "images/autres/creme-vegetale.png",
-    "webp": "images/autres/creme-vegetale.webp",
-    "sourceWidth": 97,
-    "sourceHeight": 80
-  },
-  {
-    "id": "yaourt-vegetal",
-    "name": "Yaourt végétal",
-    "category": "autres",
-    "image": "images/autres/yaourt-vegetal.png",
-    "webp": "images/autres/yaourt-vegetal.webp",
-    "sourceWidth": 108,
-    "sourceHeight": 92
-  },
-  {
-    "id": "chou-de-bruxelles",
-    "name": "Chou de Bruxelles",
-    "category": "legumes",
-    "image": "images/legumes/chou-de-bruxelles.png",
-    "webp": "images/legumes/chou-de-bruxelles.webp",
-    "sourceWidth": 59,
-    "sourceHeight": 49
-  },
-  {
-    "id": "chou-kale",
-    "name": "Chou kale",
-    "category": "legumes",
-    "image": "images/legumes/chou-kale.png",
-    "webp": "images/legumes/chou-kale.webp",
-    "sourceWidth": 61,
-    "sourceHeight": 54
-  },
-  {
-    "id": "mache",
-    "name": "Mâche",
-    "category": "legumes",
-    "image": "images/legumes/mache.png",
-    "webp": "images/legumes/mache.webp",
-    "sourceWidth": 58,
-    "sourceHeight": 49
-  },
-  {
-    "id": "roquette",
-    "name": "Roquette",
-    "category": "legumes",
-    "image": "images/legumes/roquette.png",
-    "webp": "images/legumes/roquette.webp",
-    "sourceWidth": 57,
-    "sourceHeight": 51
-  },
-  {
-    "id": "celeri-rave",
-    "name": "Céleri rave",
-    "category": "legumes",
-    "image": "images/legumes/celeri-rave.png",
-    "webp": "images/legumes/celeri-rave.webp",
-    "sourceWidth": 62,
-    "sourceHeight": 54
-  },
-  {
-    "id": "topinambour",
-    "name": "Topinambour",
-    "category": "legumes",
-    "image": "images/legumes/topinambour.png",
-    "webp": "images/legumes/topinambour.webp",
-    "sourceWidth": 63,
-    "sourceHeight": 45
-  },
-  {
-    "id": "potimarron",
-    "name": "Potimarron",
-    "category": "legumes",
-    "image": "images/legumes/potimarron.png",
-    "webp": "images/legumes/potimarron.webp",
-    "sourceWidth": 63,
-    "sourceHeight": 56
-  },
-  {
-    "id": "patidou",
-    "name": "Patidou",
-    "category": "legumes",
-    "image": "images/legumes/patidou.png",
-    "webp": "images/legumes/patidou.webp",
-    "sourceWidth": 60,
-    "sourceHeight": 56
-  },
-  {
-    "id": "rutabaga",
-    "name": "Rutabaga",
-    "category": "legumes",
-    "image": "images/legumes/rutabaga.png",
-    "webp": "images/legumes/rutabaga.webp",
-    "sourceWidth": 53,
-    "sourceHeight": 50
-  },
-  {
-    "id": "salsifis",
-    "name": "Salsifis",
-    "category": "legumes",
-    "image": "images/legumes/salsifis.png",
-    "webp": "images/legumes/salsifis.webp",
-    "sourceWidth": 64,
-    "sourceHeight": 51
-  },
-  {
-    "id": "endive",
-    "name": "Endive",
-    "category": "legumes",
-    "image": "images/legumes/endive.png",
-    "webp": "images/legumes/endive.webp",
-    "sourceWidth": 52,
-    "sourceHeight": 51
-  },
-  {
-    "id": "fenouillette",
-    "name": "Fenouillette",
-    "category": "legumes",
-    "image": "images/legumes/fenouillette.png",
-    "webp": "images/legumes/fenouillette.webp",
-    "sourceWidth": 56,
-    "sourceHeight": 51
-  },
-  {
-    "id": "oseille",
-    "name": "Oseille",
-    "category": "legumes",
-    "image": "images/legumes/oseille.png",
-    "webp": "images/legumes/oseille.webp",
-    "sourceWidth": 62,
-    "sourceHeight": 50
-  },
-  {
-    "id": "cresson",
-    "name": "Cresson",
-    "category": "legumes",
-    "image": "images/legumes/cresson.png",
-    "webp": "images/legumes/cresson.webp",
-    "sourceWidth": 49,
-    "sourceHeight": 51
-  },
-  {
-    "id": "cote-de-blette",
-    "name": "Côte de blette",
-    "category": "legumes",
-    "image": "images/legumes/cote-de-blette.png",
-    "webp": "images/legumes/cote-de-blette.webp",
-    "sourceWidth": 66,
-    "sourceHeight": 51
-  },
-  {
-    "id": "raifort",
-    "name": "Raifort",
-    "category": "legumes",
-    "image": "images/legumes/raifort.png",
-    "webp": "images/legumes/raifort.webp",
-    "sourceWidth": 56,
-    "sourceHeight": 51
-  },
-  {
-    "id": "gingembre",
-    "name": "Gingembre",
-    "category": "legumes",
-    "image": "images/legumes/gingembre.png",
-    "webp": "images/legumes/gingembre.webp",
-    "sourceWidth": 62,
-    "sourceHeight": 47
-  },
-  {
-    "id": "nectarine",
-    "name": "Nectarine",
-    "category": "fruits",
-    "image": "images/fruits/nectarine.png",
-    "webp": "images/fruits/nectarine.webp",
-    "sourceWidth": 51,
-    "sourceHeight": 47
-  },
-  {
-    "id": "figue",
-    "name": "Figue",
-    "category": "fruits",
-    "image": "images/fruits/figue.png",
-    "webp": "images/fruits/figue.webp",
-    "sourceWidth": 54,
-    "sourceHeight": 51
-  },
-  {
-    "id": "grenade",
-    "name": "Grenade",
-    "category": "fruits",
-    "image": "images/fruits/grenade.png",
-    "webp": "images/fruits/grenade.webp",
-    "sourceWidth": 50,
-    "sourceHeight": 49
-  },
-  {
-    "id": "melon",
-    "name": "Melon",
-    "category": "fruits",
-    "image": "images/fruits/melon.png",
-    "webp": "images/fruits/melon.webp",
-    "sourceWidth": 56,
-    "sourceHeight": 48
-  },
-  {
-    "id": "pasteque",
-    "name": "Pastèque",
-    "category": "fruits",
-    "image": "images/fruits/pasteque.png",
-    "webp": "images/fruits/pasteque.webp",
-    "sourceWidth": 60,
-    "sourceHeight": 44
-  },
-  {
-    "id": "mangue",
-    "name": "Mangue",
-    "category": "fruits",
-    "image": "images/fruits/mangue.png",
-    "webp": "images/fruits/mangue.webp",
-    "sourceWidth": 62,
-    "sourceHeight": 49
-  },
-  {
-    "id": "ananas",
-    "name": "Ananas",
-    "category": "fruits",
-    "image": "images/fruits/ananas.png",
-    "webp": "images/fruits/ananas.webp",
-    "sourceWidth": 46,
-    "sourceHeight": 53
-  },
-  {
-    "id": "litchi",
-    "name": "Litchi",
-    "category": "fruits",
-    "image": "images/fruits/litchi.png",
-    "webp": "images/fruits/litchi.webp",
-    "sourceWidth": 54,
-    "sourceHeight": 45
-  },
-  {
-    "id": "kaki",
-    "name": "Kaki",
-    "category": "fruits",
-    "image": "images/fruits/kaki.png",
-    "webp": "images/fruits/kaki.webp",
-    "sourceWidth": 53,
-    "sourceHeight": 41
-  },
-  {
-    "id": "coing",
-    "name": "Coing",
-    "category": "fruits",
-    "image": "images/fruits/coing.png",
-    "webp": "images/fruits/coing.webp",
-    "sourceWidth": 49,
-    "sourceHeight": 42
-  },
-  {
-    "id": "groseille",
-    "name": "Groseille",
-    "category": "fruits",
-    "image": "images/fruits/groseille.png",
-    "webp": "images/fruits/groseille.webp",
-    "sourceWidth": 48,
-    "sourceHeight": 43
-  },
-  {
-    "id": "mure",
-    "name": "Mûre",
-    "category": "fruits",
-    "image": "images/fruits/mure.png",
-    "webp": "images/fruits/mure.webp",
-    "sourceWidth": 45,
-    "sourceHeight": 43
-  },
-  {
-    "id": "cassis",
-    "name": "Cassis",
-    "category": "fruits",
-    "image": "images/fruits/cassis.png",
-    "webp": "images/fruits/cassis.webp",
-    "sourceWidth": 52,
-    "sourceHeight": 34
-  },
-  {
-    "id": "rhubarbe",
-    "name": "Rhubarbe",
-    "category": "fruits",
-    "image": "images/fruits/rhubarbe.png",
-    "webp": "images/fruits/rhubarbe.webp",
-    "sourceWidth": 61,
-    "sourceHeight": 50
-  },
-  {
-    "id": "haricot-mungo",
-    "name": "Haricot mungo",
-    "category": "legumineuses",
-    "image": "images/legumineuses/haricot-mungo.png",
-    "webp": "images/legumineuses/haricot-mungo.webp",
-    "sourceWidth": 52,
-    "sourceHeight": 36
-  },
-  {
-    "id": "soja",
-    "name": "Soja",
-    "category": "legumineuses",
-    "image": "images/legumineuses/soja.png",
-    "webp": "images/legumineuses/soja.webp",
-    "sourceWidth": 56,
-    "sourceHeight": 35
-  },
-  {
-    "id": "pois-sec",
-    "name": "Pois sec",
-    "category": "legumineuses",
-    "image": "images/legumineuses/pois-sec.png",
-    "webp": "images/legumineuses/pois-sec.webp",
-    "sourceWidth": 57,
-    "sourceHeight": 35
-  },
-  {
-    "id": "lupin",
-    "name": "Lupin",
-    "category": "legumineuses",
-    "image": "images/legumineuses/lupin.png",
-    "webp": "images/legumineuses/lupin.webp",
-    "sourceWidth": 56,
-    "sourceHeight": 35
-  },
-  {
-    "id": "pois-dangole",
-    "name": "Pois d’angole",
-    "category": "legumineuses",
-    "image": "images/legumineuses/pois-dangole.png",
-    "webp": "images/legumineuses/pois-dangole.webp",
-    "sourceWidth": 52,
-    "sourceHeight": 36
-  },
-  {
-    "id": "azuki",
-    "name": "Azuki",
-    "category": "legumineuses",
-    "image": "images/legumineuses/azuki.png",
-    "webp": "images/legumineuses/azuki.webp",
-    "sourceWidth": 53,
-    "sourceHeight": 36
-  },
-  {
-    "id": "haricot-pinto",
-    "name": "Haricot pinto",
-    "category": "legumineuses",
-    "image": "images/legumineuses/haricot-pinto.png",
-    "webp": "images/legumineuses/haricot-pinto.webp",
-    "sourceWidth": 57,
-    "sourceHeight": 37
-  },
-  {
-    "id": "haricot-coco",
-    "name": "Haricot coco",
-    "category": "legumineuses",
-    "image": "images/legumineuses/haricot-coco.png",
-    "webp": "images/legumineuses/haricot-coco.webp",
-    "sourceWidth": 59,
-    "sourceHeight": 36
-  },
-  {
-    "id": "boulgour",
-    "name": "Boulgour",
-    "category": "cereales",
-    "image": "images/cereales/boulgour.png",
-    "webp": "images/cereales/boulgour.webp",
-    "sourceWidth": 69,
-    "sourceHeight": 46
-  },
-  {
-    "id": "orge",
-    "name": "Orge",
-    "category": "cereales",
-    "image": "images/cereales/orge.png",
-    "webp": "images/cereales/orge.webp",
-    "sourceWidth": 66,
-    "sourceHeight": 41
-  },
-  {
-    "id": "epeautre",
-    "name": "Épeautre",
-    "category": "cereales",
-    "image": "images/cereales/epeautre.png",
-    "webp": "images/cereales/epeautre.webp",
-    "sourceWidth": 68,
-    "sourceHeight": 43
-  },
-  {
-    "id": "ble",
-    "name": "Blé",
-    "category": "cereales",
-    "image": "images/cereales/ble.png",
-    "webp": "images/cereales/ble.webp",
-    "sourceWidth": 67,
-    "sourceHeight": 42
-  },
-  {
-    "id": "petit-epeautre",
-    "name": "Petit épeautre",
-    "category": "cereales",
-    "image": "images/cereales/petit-epeautre.png",
-    "webp": "images/cereales/petit-epeautre.webp",
-    "sourceWidth": 67,
-    "sourceHeight": 41
-  },
-  {
-    "id": "amarante",
-    "name": "Amarante",
-    "category": "cereales",
-    "image": "images/cereales/amarante.png",
-    "webp": "images/cereales/amarante.webp",
-    "sourceWidth": 68,
-    "sourceHeight": 40
-  },
-  {
-    "id": "mais-grain",
-    "name": "Maïs grain",
-    "category": "cereales",
-    "image": "images/cereales/mais-grain.png",
-    "webp": "images/cereales/mais-grain.webp",
-    "sourceWidth": 67,
-    "sourceHeight": 43
-  },
-  {
-    "id": "polenta",
-    "name": "Polenta",
-    "category": "cereales",
-    "image": "images/cereales/polenta.png",
-    "webp": "images/cereales/polenta.webp",
-    "sourceWidth": 66,
-    "sourceHeight": 43
-  },
-  {
-    "id": "teff",
-    "name": "Teff",
-    "category": "cereales",
-    "image": "images/cereales/teff.png",
-    "webp": "images/cereales/teff.webp",
-    "sourceWidth": 66,
-    "sourceHeight": 43
-  },
-  {
-    "id": "graine-de-chanvre",
-    "name": "Graine de chanvre",
-    "category": "graines",
-    "image": "images/graines/graine-de-chanvre.png",
-    "webp": "images/graines/graine-de-chanvre.webp",
-    "sourceWidth": 54,
-    "sourceHeight": 30
-  },
-  {
-    "id": "graine-de-nigelle",
-    "name": "Graine de nigelle",
-    "category": "graines",
-    "image": "images/graines/graine-de-nigelle.png",
-    "webp": "images/graines/graine-de-nigelle.webp",
-    "sourceWidth": 49,
-    "sourceHeight": 30
-  },
-  {
-    "id": "graine-de-colza",
-    "name": "Graine de colza",
-    "category": "graines",
-    "image": "images/graines/graine-de-colza.png",
-    "webp": "images/graines/graine-de-colza.webp",
-    "sourceWidth": 48,
-    "sourceHeight": 31
-  },
-  {
-    "id": "pistache",
-    "name": "Pistache",
-    "category": "graines",
-    "image": "images/graines/pistache.png",
-    "webp": "images/graines/pistache.webp",
-    "sourceWidth": 45,
-    "sourceHeight": 38
-  },
-  {
-    "id": "noix-de-pecan",
-    "name": "Noix de pécan",
-    "category": "graines",
-    "image": "images/graines/noix-de-pecan.png",
-    "webp": "images/graines/noix-de-pecan.webp",
-    "sourceWidth": 52,
-    "sourceHeight": 31
-  },
-  {
-    "id": "noix-du-bresil",
-    "name": "Noix du Brésil",
-    "category": "graines",
-    "image": "images/graines/noix-du-bresil.png",
-    "webp": "images/graines/noix-du-bresil.webp",
-    "sourceWidth": 49,
-    "sourceHeight": 28
-  },
-  {
-    "id": "macadamia",
-    "name": "Macadamia",
-    "category": "graines",
-    "image": "images/graines/macadamia.png",
-    "webp": "images/graines/macadamia.webp",
-    "sourceWidth": 47,
-    "sourceHeight": 28
-  },
-  {
-    "id": "pignon-de-pin",
-    "name": "Pignon de pin",
-    "category": "graines",
-    "image": "images/graines/pignon-de-pin.png",
-    "webp": "images/graines/pignon-de-pin.webp",
-    "sourceWidth": 43,
-    "sourceHeight": 27
-  },
-  {
-    "id": "cacahuete",
-    "name": "Cacahuète",
-    "category": "graines",
-    "image": "images/graines/cacahuete.png",
-    "webp": "images/graines/cacahuete.webp",
-    "sourceWidth": 48,
-    "sourceHeight": 32
-  },
-  {
-    "id": "trompette-de-la-mort",
-    "name": "Trompette de la mort",
-    "category": "champignons",
-    "image": "images/champignons/trompette-de-la-mort.png",
-    "webp": "images/champignons/trompette-de-la-mort.webp",
-    "sourceWidth": 55,
-    "sourceHeight": 40
-  },
-  {
-    "id": "pied-de-mouton",
-    "name": "Pied-de-mouton",
-    "category": "champignons",
-    "image": "images/champignons/pied-de-mouton.png",
-    "webp": "images/champignons/pied-de-mouton.webp",
-    "sourceWidth": 55,
-    "sourceHeight": 42
-  },
-  {
-    "id": "lactaire",
-    "name": "Lactaire",
-    "category": "champignons",
-    "image": "images/champignons/lactaire.png",
-    "webp": "images/champignons/lactaire.webp",
-    "sourceWidth": 53,
-    "sourceHeight": 40
-  },
-  {
-    "id": "coprin",
-    "name": "Coprin",
-    "category": "champignons",
-    "image": "images/champignons/coprin.png",
-    "webp": "images/champignons/coprin.webp",
-    "sourceWidth": 38,
-    "sourceHeight": 45
-  },
-  {
-    "id": "enoki",
-    "name": "Enoki",
-    "category": "champignons",
-    "image": "images/champignons/enoki.png",
-    "webp": "images/champignons/enoki.webp",
-    "sourceWidth": 54,
-    "sourceHeight": 35
-  },
-  {
-    "id": "nameko",
-    "name": "Nameko",
-    "category": "champignons",
-    "image": "images/champignons/nameko.png",
-    "webp": "images/champignons/nameko.webp",
-    "sourceWidth": 55,
-    "sourceHeight": 37
-  },
-  {
-    "id": "maitake",
-    "name": "Maitaké",
-    "category": "champignons",
-    "image": "images/champignons/maitake.png",
-    "webp": "images/champignons/maitake.webp",
-    "sourceWidth": 69,
-    "sourceHeight": 37
-  },
-  {
-    "id": "aneth",
-    "name": "Aneth",
-    "category": "aromates",
-    "image": "images/aromates/aneth.png",
-    "webp": "images/aromates/aneth.webp",
-    "sourceWidth": 42,
-    "sourceHeight": 43
-  },
-  {
-    "id": "cerfeuil",
-    "name": "Cerfeuil",
-    "category": "aromates",
-    "image": "images/aromates/cerfeuil.png",
-    "webp": "images/aromates/cerfeuil.webp",
-    "sourceWidth": 62,
-    "sourceHeight": 45
-  },
-  {
-    "id": "ciboule",
-    "name": "Ciboule",
-    "category": "aromates",
-    "image": "images/aromates/ciboule.png",
-    "webp": "images/aromates/ciboule.webp",
-    "sourceWidth": 62,
-    "sourceHeight": 46
-  },
-  {
-    "id": "marjolaine",
-    "name": "Marjolaine",
-    "category": "aromates",
-    "image": "images/aromates/marjolaine.png",
-    "webp": "images/aromates/marjolaine.webp",
-    "sourceWidth": 63,
-    "sourceHeight": 43
-  },
-  {
-    "id": "melisse",
-    "name": "Mélisse",
-    "category": "aromates",
-    "image": "images/aromates/melisse.png",
-    "webp": "images/aromates/melisse.webp",
-    "sourceWidth": 43,
-    "sourceHeight": 45
-  },
-  {
-    "id": "verveine",
-    "name": "Verveine",
-    "category": "aromates",
-    "image": "images/aromates/verveine.png",
-    "webp": "images/aromates/verveine.webp",
-    "sourceWidth": 44,
-    "sourceHeight": 46
-  },
-  {
-    "id": "curcuma",
-    "name": "Curcuma",
-    "category": "epices",
-    "image": "images/epices/curcuma.png",
-    "webp": "images/epices/curcuma.webp",
-    "sourceWidth": 53,
-    "sourceHeight": 26
-  },
-  {
-    "id": "curry",
-    "name": "Curry",
-    "category": "epices",
-    "image": "images/epices/curry.png",
-    "webp": "images/epices/curry.webp",
-    "sourceWidth": 53,
-    "sourceHeight": 26
-  },
-  {
-    "id": "paprika",
-    "name": "Paprika",
-    "category": "epices",
-    "image": "images/epices/paprika.png",
-    "webp": "images/epices/paprika.webp",
-    "sourceWidth": 53,
-    "sourceHeight": 26
-  },
-  {
-    "id": "piment",
-    "name": "Piment",
-    "category": "epices",
-    "image": "images/epices/piment.png",
-    "webp": "images/epices/piment.webp",
-    "sourceWidth": 52,
-    "sourceHeight": 25
-  },
-  {
-    "id": "cumin",
-    "name": "Cumin",
-    "category": "epices",
-    "image": "images/epices/cumin.png",
-    "webp": "images/epices/cumin.webp",
-    "sourceWidth": 51,
-    "sourceHeight": 25
-  },
-  {
-    "id": "coriandre-graine",
-    "name": "Coriandre graine",
-    "category": "epices",
-    "image": "images/epices/coriandre-graine.png",
-    "webp": "images/epices/coriandre-graine.webp",
-    "sourceWidth": 49,
-    "sourceHeight": 34
-  },
-  {
-    "id": "fenugrec",
-    "name": "Fenugrec",
-    "category": "epices",
-    "image": "images/epices/fenugrec.png",
-    "webp": "images/epices/fenugrec.webp",
-    "sourceWidth": 51,
-    "sourceHeight": 26
-  },
-  {
-    "id": "gingembre-poudre",
-    "name": "Gingembre poudre",
-    "category": "epices",
-    "image": "images/epices/gingembre-poudre.png",
-    "webp": "images/epices/gingembre-poudre.webp",
-    "sourceWidth": 53,
-    "sourceHeight": 34
-  },
-  {
-    "id": "cannelle",
-    "name": "Cannelle",
-    "category": "epices",
-    "image": "images/epices/cannelle.png",
-    "webp": "images/epices/cannelle.webp",
-    "sourceWidth": 56,
-    "sourceHeight": 25
-  },
-  {
-    "id": "cardamome",
-    "name": "Cardamome",
-    "category": "epices",
-    "image": "images/epices/cardamome.png",
-    "webp": "images/epices/cardamome.webp",
-    "sourceWidth": 48,
-    "sourceHeight": 29
-  },
-  {
-    "id": "clou-de-girofle",
-    "name": "Clou de girofle",
-    "category": "epices",
-    "image": "images/epices/clou-de-girofle.png",
-    "webp": "images/epices/clou-de-girofle.webp",
-    "sourceWidth": 50,
-    "sourceHeight": 28
-  },
-  {
-    "id": "muscade",
-    "name": "Muscade",
-    "category": "epices",
-    "image": "images/epices/muscade.png",
-    "webp": "images/epices/muscade.webp",
-    "sourceWidth": 43,
-    "sourceHeight": 27
-  },
-  {
-    "id": "poivre",
-    "name": "Poivre",
-    "category": "epices",
-    "image": "images/epices/poivre.png",
-    "webp": "images/epices/poivre.webp",
-    "sourceWidth": 51,
-    "sourceHeight": 28
-  },
-  {
-    "id": "baie-rose",
-    "name": "Baie rose",
-    "category": "epices",
-    "image": "images/epices/baie-rose.png",
-    "webp": "images/epices/baie-rose.webp",
-    "sourceWidth": 51,
-    "sourceHeight": 29
-  },
-  {
-    "id": "anis-etoile",
-    "name": "Anis étoilé",
-    "category": "epices",
-    "image": "images/epices/anis-etoile.png",
-    "webp": "images/epices/anis-etoile.webp",
-    "sourceWidth": 49,
-    "sourceHeight": 33
-  },
-  {
-    "id": "fenouil-graine",
-    "name": "Fenouil graine",
-    "category": "epices",
-    "image": "images/epices/fenouil-graine.png",
-    "webp": "images/epices/fenouil-graine.webp",
-    "sourceWidth": 48,
-    "sourceHeight": 26
-  },
-  {
-    "id": "sesame-grille",
-    "name": "Sésame grillé",
-    "category": "epices",
-    "image": "images/epices/sesame-grille.png",
-    "webp": "images/epices/sesame-grille.webp",
-    "sourceWidth": 52,
-    "sourceHeight": 26
-  },
-  {
-    "id": "ras-el-hanout",
-    "name": "Ras el-hanout",
-    "category": "epices",
-    "image": "images/epices/ras-el-hanout.png",
-    "webp": "images/epices/ras-el-hanout.webp",
-    "sourceWidth": 56,
-    "sourceHeight": 29
-  },
-  {
-    "id": "lait",
-    "name": "Lait",
-    "category": "produits-laitiers-oeufs",
-    "image": "images/produits-laitiers-oeufs/lait.png",
-    "webp": "images/produits-laitiers-oeufs/lait.webp",
-    "sourceWidth": 31,
-    "sourceHeight": 40
-  },
-  {
-    "id": "yaourt",
-    "name": "Yaourt",
-    "category": "produits-laitiers-oeufs",
-    "image": "images/produits-laitiers-oeufs/yaourt.png",
-    "webp": "images/produits-laitiers-oeufs/yaourt.webp",
-    "sourceWidth": 50,
-    "sourceHeight": 38
-  },
-  {
-    "id": "fromage-frais",
-    "name": "Fromage frais",
-    "category": "produits-laitiers-oeufs",
-    "image": "images/produits-laitiers-oeufs/fromage-frais.png",
-    "webp": "images/produits-laitiers-oeufs/fromage-frais.webp",
-    "sourceWidth": 61,
-    "sourceHeight": 37
-  },
-  {
-    "id": "fromage-a-pate-molle",
-    "name": "Fromage à pâte molle",
-    "category": "produits-laitiers-oeufs",
-    "image": "images/produits-laitiers-oeufs/fromage-a-pate-molle.png",
-    "webp": "images/produits-laitiers-oeufs/fromage-a-pate-molle.webp",
-    "sourceWidth": 61,
-    "sourceHeight": 32
-  },
-  {
-    "id": "fromage-a-pate-pressee",
-    "name": "Fromage à pâte pressée",
-    "category": "produits-laitiers-oeufs",
-    "image": "images/produits-laitiers-oeufs/fromage-a-pate-pressee.png",
-    "webp": "images/produits-laitiers-oeufs/fromage-a-pate-pressee.webp",
-    "sourceWidth": 65,
-    "sourceHeight": 36
-  },
-  {
-    "id": "fromage-a-pate-persillee",
-    "name": "Fromage à pâte persillée",
-    "category": "produits-laitiers-oeufs",
-    "image": "images/produits-laitiers-oeufs/fromage-a-pate-persillee.png",
-    "webp": "images/produits-laitiers-oeufs/fromage-a-pate-persillee.webp",
-    "sourceWidth": 49,
-    "sourceHeight": 29
-  },
-  {
-    "id": "fromage-vegetal",
-    "name": "Fromage végétal",
-    "category": "produits-laitiers-oeufs",
-    "image": "images/produits-laitiers-oeufs/fromage-vegetal.png",
-    "webp": "images/produits-laitiers-oeufs/fromage-vegetal.webp",
-    "sourceWidth": 54,
-    "sourceHeight": 28
-  },
-  {
-    "id": "creme-fraiche",
-    "name": "Crème fraîche",
-    "category": "produits-laitiers-oeufs",
-    "image": "images/produits-laitiers-oeufs/creme-fraiche.png",
-    "webp": "images/produits-laitiers-oeufs/creme-fraiche.webp",
-    "sourceWidth": 51,
-    "sourceHeight": 29
-  },
-  {
-    "id": "uf",
-    "name": "Œuf",
-    "category": "produits-laitiers-oeufs",
-    "image": "images/produits-laitiers-oeufs/uf.png",
-    "webp": "images/produits-laitiers-oeufs/uf.webp",
-    "sourceWidth": 33,
-    "sourceHeight": 32
-  },
-  {
-    "id": "huile-dolive",
-    "name": "Huile d’olive",
-    "category": "condiments",
-    "image": "images/condiments/huile-dolive.png",
-    "webp": "images/condiments/huile-dolive.webp",
-    "sourceWidth": 27,
-    "sourceHeight": 39
-  },
-  {
-    "id": "huile-de-tournesol",
-    "name": "Huile de tournesol",
-    "category": "condiments",
-    "image": "images/condiments/huile-de-tournesol.png",
-    "webp": "images/condiments/huile-de-tournesol.webp",
-    "sourceWidth": 29,
-    "sourceHeight": 39
-  },
-  {
-    "id": "huile-de-colza",
-    "name": "Huile de colza",
-    "category": "condiments",
-    "image": "images/condiments/huile-de-colza.png",
-    "webp": "images/condiments/huile-de-colza.webp",
-    "sourceWidth": 28,
-    "sourceHeight": 39
-  },
-  {
-    "id": "huile-de-sesame",
-    "name": "Huile de sésame",
-    "category": "condiments",
-    "image": "images/condiments/huile-de-sesame.png",
-    "webp": "images/condiments/huile-de-sesame.webp",
-    "sourceWidth": 28,
-    "sourceHeight": 40
-  },
-  {
-    "id": "huile-de-noix",
-    "name": "Huile de noix",
-    "category": "condiments",
-    "image": "images/condiments/huile-de-noix.png",
-    "webp": "images/condiments/huile-de-noix.webp",
-    "sourceWidth": 28,
-    "sourceHeight": 39
-  },
-  {
-    "id": "vinaigre-balsamique",
-    "name": "Vinaigre balsamique",
-    "category": "condiments",
-    "image": "images/condiments/vinaigre-balsamique.png",
-    "webp": "images/condiments/vinaigre-balsamique.webp",
-    "sourceWidth": 27,
-    "sourceHeight": 40
-  },
-  {
-    "id": "vinaigre-de-cidre",
-    "name": "Vinaigre de cidre",
-    "category": "condiments",
-    "image": "images/condiments/vinaigre-de-cidre.png",
-    "webp": "images/condiments/vinaigre-de-cidre.webp",
-    "sourceWidth": 28,
-    "sourceHeight": 40
-  },
-  {
-    "id": "vinaigre-de-vin",
-    "name": "Vinaigre de vin",
-    "category": "condiments",
-    "image": "images/condiments/vinaigre-de-vin.png",
-    "webp": "images/condiments/vinaigre-de-vin.webp",
-    "sourceWidth": 28,
-    "sourceHeight": 40
-  },
-  {
-    "id": "sauce-soja",
-    "name": "Sauce soja",
-    "category": "condiments",
-    "image": "images/condiments/sauce-soja.png",
-    "webp": "images/condiments/sauce-soja.webp",
-    "sourceWidth": 28,
-    "sourceHeight": 33
-  },
-  {
-    "id": "sauce-tamari",
-    "name": "Sauce tamari",
-    "category": "condiments",
-    "image": "images/condiments/sauce-tamari.png",
-    "webp": "images/condiments/sauce-tamari.webp",
-    "sourceWidth": 32,
-    "sourceHeight": 32
-  },
-  {
-    "id": "sauce-teriyaki",
-    "name": "Sauce teriyaki",
-    "category": "condiments",
-    "image": "images/condiments/sauce-teriyaki.png",
-    "webp": "images/condiments/sauce-teriyaki.webp",
-    "sourceWidth": 33,
-    "sourceHeight": 33
-  },
-  {
-    "id": "moutarde",
-    "name": "Moutarde",
-    "category": "condiments",
-    "image": "images/condiments/moutarde.png",
-    "webp": "images/condiments/moutarde.webp",
-    "sourceWidth": 42,
-    "sourceHeight": 29
-  },
-  {
-    "id": "ketchup",
-    "name": "Ketchup",
-    "category": "condiments",
-    "image": "images/condiments/ketchup.png",
-    "webp": "images/condiments/ketchup.webp",
-    "sourceWidth": 33,
-    "sourceHeight": 35
-  },
-  {
-    "id": "mayonnaise-vegetale",
-    "name": "Mayonnaise végétale",
-    "category": "condiments",
-    "image": "images/condiments/mayonnaise-vegetale.png",
-    "webp": "images/condiments/mayonnaise-vegetale.webp",
-    "sourceWidth": 47,
-    "sourceHeight": 30
-  },
-  {
-    "id": "sauce-tomate",
-    "name": "Sauce tomate",
-    "category": "condiments",
-    "image": "images/condiments/sauce-tomate.png",
-    "webp": "images/condiments/sauce-tomate.webp",
-    "sourceWidth": 38,
-    "sourceHeight": 29
-  },
-  {
-    "id": "pesto",
-    "name": "Pesto",
-    "category": "condiments",
-    "image": "images/condiments/pesto.png",
-    "webp": "images/condiments/pesto.webp",
-    "sourceWidth": 43,
-    "sourceHeight": 31
-  },
-  {
-    "id": "bouillon-vegetal",
-    "name": "Bouillon végétal",
-    "category": "autres",
-    "image": "images/autres/bouillon-vegetal.png",
-    "webp": "images/autres/bouillon-vegetal.webp",
-    "sourceWidth": 49,
-    "sourceHeight": 30
-  },
-  {
-    "id": "levure-chimique",
-    "name": "Levure chimique",
-    "category": "autres",
-    "image": "images/autres/levure-chimique.png",
-    "webp": "images/autres/levure-chimique.webp",
-    "sourceWidth": 50,
-    "sourceHeight": 31
-  },
-  {
-    "id": "bicarbonate",
-    "name": "Bicarbonate",
-    "category": "autres",
-    "image": "images/autres/bicarbonate.png",
-    "webp": "images/autres/bicarbonate.webp",
-    "sourceWidth": 54,
-    "sourceHeight": 33
-  },
-  {
-    "id": "fecule-de-mais",
-    "name": "Fécule de maïs",
-    "category": "autres",
-    "image": "images/autres/fecule-de-mais.png",
-    "webp": "images/autres/fecule-de-mais.webp",
-    "sourceWidth": 52,
-    "sourceHeight": 35
-  },
-  {
-    "id": "agar-agar",
-    "name": "Agar-agar",
-    "category": "autres",
-    "image": "images/autres/agar-agar.png",
-    "webp": "images/autres/agar-agar.webp",
-    "sourceWidth": 59,
-    "sourceHeight": 32
-  },
-  {
-    "id": "gelifiant-vegetal",
-    "name": "Gélifiant végétal",
-    "category": "autres",
-    "image": "images/autres/gelifiant-vegetal.png",
-    "webp": "images/autres/gelifiant-vegetal.webp",
-    "sourceWidth": 55,
-    "sourceHeight": 33
-  },
-  {
-    "id": "sucre",
-    "name": "Sucre",
-    "category": "autres",
-    "image": "images/autres/sucre.png",
-    "webp": "images/autres/sucre.webp",
-    "sourceWidth": 46,
-    "sourceHeight": 31
-  },
-  {
-    "id": "sucre-complet",
-    "name": "Sucre complet",
-    "category": "autres",
-    "image": "images/autres/sucre-complet.png",
-    "webp": "images/autres/sucre-complet.webp",
-    "sourceWidth": 52,
-    "sourceHeight": 31
-  },
-  {
-    "id": "miel",
-    "name": "Miel",
-    "category": "autres",
-    "image": "images/autres/miel.png",
-    "webp": "images/autres/miel.webp",
-    "sourceWidth": 40,
-    "sourceHeight": 34
-  },
-  {
-    "id": "confiture",
-    "name": "Confiture",
-    "category": "autres",
-    "image": "images/autres/confiture.png",
-    "webp": "images/autres/confiture.webp",
-    "sourceWidth": 72,
-    "sourceHeight": 33
-  },
-  {
-    "id": "puree-doleagineux",
-    "name": "Purée d’oléagineux",
-    "category": "autres",
-    "image": "images/autres/puree-doleagineux.png",
-    "webp": "images/autres/puree-doleagineux.webp",
-    "sourceWidth": 41,
-    "sourceHeight": 28
-  },
-  {
-    "id": "edamame",
-    "name": "Edamame",
-    "category": "autres",
-    "image": "images/autres/edamame.png",
-    "webp": "images/autres/edamame.webp",
-    "sourceWidth": 51,
-    "sourceHeight": 29
-  },
-  {
-    "id": "haricot-soja",
-    "name": "Haricot soja",
-    "category": "autres",
-    "image": "images/autres/haricot-soja.png",
-    "webp": "images/autres/haricot-soja.webp",
-    "sourceWidth": 42,
-    "sourceHeight": 29
-  },
-  {
-    "id": "spiruline",
-    "name": "Spiruline",
-    "category": "autres",
-    "image": "images/autres/spiruline.png",
-    "webp": "images/autres/spiruline.webp",
-    "sourceWidth": 47,
-    "sourceHeight": 29
-  },
-  {
-    "id": "pst_medaillons",
-    "name": "PST — Médaillons",
-    "category": "proteines-vegetales",
-    "image": "images/proteines-vegetales/pst_medaillons.png",
-    "webp": "images/proteines-vegetales/pst_medaillons.webp",
-    "sourceWidth": 435,
-    "sourceHeight": 256
-  },
-  {
-    "id": "pst_eminces",
-    "name": "PST — Émincés",
-    "category": "proteines-vegetales",
-    "image": "images/proteines-vegetales/pst_eminces.png",
-    "webp": "images/proteines-vegetales/pst_eminces.webp",
-    "sourceWidth": 317,
-    "sourceHeight": 359
-  },
-  {
-    "id": "pst_lanieres",
-    "name": "PST — Lanières",
-    "category": "proteines-vegetales",
-    "image": "images/proteines-vegetales/pst_lanieres.png",
-    "webp": "images/proteines-vegetales/pst_lanieres.webp",
-    "sourceWidth": 308,
-    "sourceHeight": 360
-  },
-  {
-    "id": "pst_petits_morceaux",
-    "name": "PST — Petits morceaux",
-    "category": "proteines-vegetales",
-    "image": "images/proteines-vegetales/pst_petits_morceaux.png",
-    "webp": "images/proteines-vegetales/pst_petits_morceaux.webp",
-    "sourceWidth": 380,
-    "sourceHeight": 315
-  },
-  {
-    "id": "pst_gros_morceaux",
-    "name": "PST — Gros morceaux",
-    "category": "proteines-vegetales",
-    "image": "images/proteines-vegetales/pst_gros_morceaux.png",
-    "webp": "images/proteines-vegetales/pst_gros_morceaux.webp",
-    "sourceWidth": 380,
-    "sourceHeight": 309
-  },
-  {
-    "id": "pst_hache",
-    "name": "PST — Haché",
-    "category": "proteines-vegetales",
-    "image": "images/proteines-vegetales/pst_hache.png",
-    "webp": "images/proteines-vegetales/pst_hache.webp",
-    "sourceWidth": 379,
-    "sourceHeight": 312
-  },
-  {
-    "id": "pst_granules",
-    "name": "PST — Granulés",
-    "category": "proteines-vegetales",
-    "image": "images/proteines-vegetales/pst_granules.png",
-    "webp": "images/proteines-vegetales/pst_granules.webp",
-    "sourceWidth": 373,
-    "sourceHeight": 316
-  },
-  {
-    "id": "pst_cubes",
-    "name": "PST — Cubes",
-    "category": "proteines-vegetales",
-    "image": "images/proteines-vegetales/pst_cubes.png",
-    "webp": "images/proteines-vegetales/pst_cubes.webp",
-    "sourceWidth": 350,
-    "sourceHeight": 272
-  },
-  {
-    "id": "pst_steak",
-    "name": "PST — Steak",
-    "category": "proteines-vegetales",
-    "image": "images/proteines-vegetales/pst_steak.png",
-    "webp": "images/proteines-vegetales/pst_steak.webp",
-    "sourceWidth": 417,
-    "sourceHeight": 211
-  },
-  {
-    "id": "pst_nuggets",
-    "name": "PST — Nuggets",
-    "category": "proteines-vegetales",
-    "image": "images/proteines-vegetales/pst_nuggets.png",
-    "webp": "images/proteines-vegetales/pst_nuggets.webp",
-    "sourceWidth": 392,
-    "sourceHeight": 303
-  }
+ {
+  "id": "carotte",
+  "name": "Carotte",
+  "category": "legumes",
+  "image": "images/legumes/carotte.png",
+  "webp": "images/legumes/carotte.webp",
+  "sourceWidth": 171,
+  "sourceHeight": 128,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "poireau",
+  "name": "Poireau",
+  "category": "legumes",
+  "image": "images/legumes/poireau.png",
+  "webp": "images/legumes/poireau.webp",
+  "sourceWidth": 121,
+  "sourceHeight": 130,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "courgette",
+  "name": "Courgette",
+  "category": "legumes",
+  "image": "images/legumes/courgette.png",
+  "webp": "images/legumes/courgette.webp",
+  "sourceWidth": 150,
+  "sourceHeight": 119,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "aubergine",
+  "name": "Aubergine",
+  "category": "legumes",
+  "image": "images/legumes/aubergine.png",
+  "webp": "images/legumes/aubergine.webp",
+  "sourceWidth": 148,
+  "sourceHeight": 128,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "poivron",
+  "name": "Poivron",
+  "category": "legumes",
+  "image": "images/legumes/poivron.png",
+  "webp": "images/legumes/poivron.webp",
+  "sourceWidth": 119,
+  "sourceHeight": 130,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "tomate",
+  "name": "Tomate",
+  "category": "legumes",
+  "image": "images/legumes/tomate.png",
+  "webp": "images/legumes/tomate.webp",
+  "sourceWidth": 151,
+  "sourceHeight": 126,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "concombre",
+  "name": "Concombre",
+  "category": "legumes",
+  "image": "images/legumes/concombre.png",
+  "webp": "images/legumes/concombre.webp",
+  "sourceWidth": 147,
+  "sourceHeight": 115,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "radis",
+  "name": "Radis",
+  "category": "legumes",
+  "image": "images/legumes/radis.png",
+  "webp": "images/legumes/radis.webp",
+  "sourceWidth": 132,
+  "sourceHeight": 129,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "betterave",
+  "name": "Betterave",
+  "category": "legumes",
+  "image": "images/legumes/betterave.png",
+  "webp": "images/legumes/betterave.webp",
+  "sourceWidth": 141,
+  "sourceHeight": 131,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "chou-fleur",
+  "name": "Chou-fleur",
+  "category": "legumes",
+  "image": "images/legumes/chou-fleur.png",
+  "webp": "images/legumes/chou-fleur.webp",
+  "sourceWidth": 159,
+  "sourceHeight": 125,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "brocoli",
+  "name": "Brocoli",
+  "category": "legumes",
+  "image": "images/legumes/brocoli.png",
+  "webp": "images/legumes/brocoli.webp",
+  "sourceWidth": 141,
+  "sourceHeight": 125,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "chou",
+  "name": "Chou",
+  "category": "legumes",
+  "image": "images/legumes/chou.png",
+  "webp": "images/legumes/chou.webp",
+  "sourceWidth": 151,
+  "sourceHeight": 122,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "salade",
+  "name": "Salade",
+  "category": "legumes",
+  "image": "images/legumes/salade.png",
+  "webp": "images/legumes/salade.webp",
+  "sourceWidth": 147,
+  "sourceHeight": 123,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "epinard",
+  "name": "Épinard",
+  "category": "legumes",
+  "image": "images/legumes/epinard.png",
+  "webp": "images/legumes/epinard.webp",
+  "sourceWidth": 145,
+  "sourceHeight": 116,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "blette",
+  "name": "Blette",
+  "category": "legumes",
+  "image": "images/legumes/blette.png",
+  "webp": "images/legumes/blette.webp",
+  "sourceWidth": 129,
+  "sourceHeight": 124,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "celeri-branche",
+  "name": "Céleri branche",
+  "category": "legumes",
+  "image": "images/legumes/celeri-branche.png",
+  "webp": "images/legumes/celeri-branche.webp",
+  "sourceWidth": 155,
+  "sourceHeight": 117,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "fenouil",
+  "name": "Fenouil",
+  "category": "legumes",
+  "image": "images/legumes/fenouil.png",
+  "webp": "images/legumes/fenouil.webp",
+  "sourceWidth": 139,
+  "sourceHeight": 125,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "oignon",
+  "name": "Oignon",
+  "category": "legumes",
+  "image": "images/legumes/oignon.png",
+  "webp": "images/legumes/oignon.webp",
+  "sourceWidth": 151,
+  "sourceHeight": 119,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "ail",
+  "name": "Ail",
+  "category": "legumes",
+  "image": "images/legumes/ail.png",
+  "webp": "images/legumes/ail.webp",
+  "sourceWidth": 143,
+  "sourceHeight": 110,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "echalote",
+  "name": "Échalote",
+  "category": "legumes",
+  "image": "images/legumes/echalote.png",
+  "webp": "images/legumes/echalote.webp",
+  "sourceWidth": 138,
+  "sourceHeight": 115,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pomme-de-terre",
+  "name": "Pomme de terre",
+  "category": "legumes",
+  "image": "images/legumes/pomme-de-terre.png",
+  "webp": "images/legumes/pomme-de-terre.webp",
+  "sourceWidth": 147,
+  "sourceHeight": 106,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "patate-douce",
+  "name": "Patate douce",
+  "category": "legumes",
+  "image": "images/legumes/patate-douce.png",
+  "webp": "images/legumes/patate-douce.webp",
+  "sourceWidth": 158,
+  "sourceHeight": 104,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "courge",
+  "name": "Courge",
+  "category": "legumes",
+  "image": "images/legumes/courge.png",
+  "webp": "images/legumes/courge.webp",
+  "sourceWidth": 151,
+  "sourceHeight": 121,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "butternut",
+  "name": "Butternut",
+  "category": "legumes",
+  "image": "images/legumes/butternut.png",
+  "webp": "images/legumes/butternut.webp",
+  "sourceWidth": 115,
+  "sourceHeight": 127,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "artichaut",
+  "name": "Artichaut",
+  "category": "legumes",
+  "image": "images/legumes/artichaut.png",
+  "webp": "images/legumes/artichaut.webp",
+  "sourceWidth": 135,
+  "sourceHeight": 125,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "asperge",
+  "name": "Asperge",
+  "category": "legumes",
+  "image": "images/legumes/asperge.png",
+  "webp": "images/legumes/asperge.webp",
+  "sourceWidth": 129,
+  "sourceHeight": 119,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "haricot-vert",
+  "name": "Haricot vert",
+  "category": "legumes",
+  "image": "images/legumes/haricot-vert.png",
+  "webp": "images/legumes/haricot-vert.webp",
+  "sourceWidth": 161,
+  "sourceHeight": 111,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "petits-pois",
+  "name": "Petits pois",
+  "category": "legumes",
+  "image": "images/legumes/petits-pois.png",
+  "webp": "images/legumes/petits-pois.webp",
+  "sourceWidth": 146,
+  "sourceHeight": 97,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "feve-fraiche",
+  "name": "Fève fraîche",
+  "category": "legumes",
+  "image": "images/legumes/feve-fraiche.png",
+  "webp": "images/legumes/feve-fraiche.webp",
+  "sourceWidth": 129,
+  "sourceHeight": 93,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "mais",
+  "name": "Maïs",
+  "category": "legumes",
+  "image": "images/legumes/mais.png",
+  "webp": "images/legumes/mais.webp",
+  "sourceWidth": 152,
+  "sourceHeight": 121,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "navet",
+  "name": "Navet",
+  "category": "legumes",
+  "image": "images/legumes/navet.png",
+  "webp": "images/legumes/navet.webp",
+  "sourceWidth": 137,
+  "sourceHeight": 121,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "panais",
+  "name": "Panais",
+  "category": "legumes",
+  "image": "images/legumes/panais.png",
+  "webp": "images/legumes/panais.webp",
+  "sourceWidth": 121,
+  "sourceHeight": 112,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pomme",
+  "name": "Pomme",
+  "category": "fruits",
+  "image": "images/fruits/pomme.png",
+  "webp": "images/fruits/pomme.webp",
+  "sourceWidth": 150,
+  "sourceHeight": 110,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "poire",
+  "name": "Poire",
+  "category": "fruits",
+  "image": "images/fruits/poire.png",
+  "webp": "images/fruits/poire.webp",
+  "sourceWidth": 92,
+  "sourceHeight": 113,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "orange",
+  "name": "Orange",
+  "category": "fruits",
+  "image": "images/fruits/orange.png",
+  "webp": "images/fruits/orange.webp",
+  "sourceWidth": 144,
+  "sourceHeight": 106,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "clementine",
+  "name": "Clémentine",
+  "category": "fruits",
+  "image": "images/fruits/clementine.png",
+  "webp": "images/fruits/clementine.webp",
+  "sourceWidth": 152,
+  "sourceHeight": 93,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "citron",
+  "name": "Citron",
+  "category": "fruits",
+  "image": "images/fruits/citron.png",
+  "webp": "images/fruits/citron.webp",
+  "sourceWidth": 156,
+  "sourceHeight": 94,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pamplemousse",
+  "name": "Pamplemousse",
+  "category": "fruits",
+  "image": "images/fruits/pamplemousse.png",
+  "webp": "images/fruits/pamplemousse.webp",
+  "sourceWidth": 121,
+  "sourceHeight": 101,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "banane",
+  "name": "Banane",
+  "category": "fruits",
+  "image": "images/fruits/banane.png",
+  "webp": "images/fruits/banane.webp",
+  "sourceWidth": 145,
+  "sourceHeight": 105,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "kiwi",
+  "name": "Kiwi",
+  "category": "fruits",
+  "image": "images/fruits/kiwi.png",
+  "webp": "images/fruits/kiwi.webp",
+  "sourceWidth": 139,
+  "sourceHeight": 99,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "fraise",
+  "name": "Fraise",
+  "category": "fruits",
+  "image": "images/fruits/fraise.png",
+  "webp": "images/fruits/fraise.webp",
+  "sourceWidth": 109,
+  "sourceHeight": 101,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "framboise",
+  "name": "Framboise",
+  "category": "fruits",
+  "image": "images/fruits/framboise.png",
+  "webp": "images/fruits/framboise.webp",
+  "sourceWidth": 134,
+  "sourceHeight": 96,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "myrtille",
+  "name": "Myrtille",
+  "category": "fruits",
+  "image": "images/fruits/myrtille.png",
+  "webp": "images/fruits/myrtille.webp",
+  "sourceWidth": 137,
+  "sourceHeight": 96,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "cerise",
+  "name": "Cerise",
+  "category": "fruits",
+  "image": "images/fruits/cerise.png",
+  "webp": "images/fruits/cerise.webp",
+  "sourceWidth": 123,
+  "sourceHeight": 103,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "abricot",
+  "name": "Abricot",
+  "category": "fruits",
+  "image": "images/fruits/abricot.png",
+  "webp": "images/fruits/abricot.webp",
+  "sourceWidth": 145,
+  "sourceHeight": 100,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "peche",
+  "name": "Pêche",
+  "category": "fruits",
+  "image": "images/fruits/peche.png",
+  "webp": "images/fruits/peche.webp",
+  "sourceWidth": 131,
+  "sourceHeight": 92,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "prune",
+  "name": "Prune",
+  "category": "fruits",
+  "image": "images/fruits/prune.png",
+  "webp": "images/fruits/prune.webp",
+  "sourceWidth": 147,
+  "sourceHeight": 94,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "raisin-vert",
+  "name": "Raisin vert",
+  "category": "fruits",
+  "image": "images/fruits/raisin-vert.png",
+  "webp": "images/fruits/raisin-vert.webp",
+  "sourceWidth": 142,
+  "sourceHeight": 95,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "raisin-rouge",
+  "name": "Raisin rouge",
+  "category": "fruits",
+  "image": "images/fruits/raisin-rouge.png",
+  "webp": "images/fruits/raisin-rouge.webp",
+  "sourceWidth": 138,
+  "sourceHeight": 99,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "lentille",
+  "name": "Lentille",
+  "category": "legumineuses",
+  "image": "images/legumineuses/lentille.png",
+  "webp": "images/legumineuses/lentille.webp",
+  "sourceWidth": 140,
+  "sourceHeight": 80,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "lentille-corail",
+  "name": "Lentille corail",
+  "category": "legumineuses",
+  "image": "images/legumineuses/lentille-corail.png",
+  "webp": "images/legumineuses/lentille-corail.webp",
+  "sourceWidth": 140,
+  "sourceHeight": 82,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pois-chiche",
+  "name": "Pois chiche",
+  "category": "legumineuses",
+  "image": "images/legumineuses/pois-chiche.png",
+  "webp": "images/legumineuses/pois-chiche.webp",
+  "sourceWidth": 141,
+  "sourceHeight": 91,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "haricot-rouge",
+  "name": "Haricot rouge",
+  "category": "legumineuses",
+  "image": "images/legumineuses/haricot-rouge.png",
+  "webp": "images/legumineuses/haricot-rouge.webp",
+  "sourceWidth": 144,
+  "sourceHeight": 86,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "haricot-blanc",
+  "name": "Haricot blanc",
+  "category": "legumineuses",
+  "image": "images/legumineuses/haricot-blanc.png",
+  "webp": "images/legumineuses/haricot-blanc.webp",
+  "sourceWidth": 141,
+  "sourceHeight": 83,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "haricot-noir",
+  "name": "Haricot noir",
+  "category": "legumineuses",
+  "image": "images/legumineuses/haricot-noir.png",
+  "webp": "images/legumineuses/haricot-noir.webp",
+  "sourceWidth": 138,
+  "sourceHeight": 66,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pois-casse",
+  "name": "Pois cassé",
+  "category": "legumineuses",
+  "image": "images/legumineuses/pois-casse.png",
+  "webp": "images/legumineuses/pois-casse.webp",
+  "sourceWidth": 128,
+  "sourceHeight": 69,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "feve",
+  "name": "Fève",
+  "category": "legumineuses",
+  "image": "images/legumineuses/feve.png",
+  "webp": "images/legumineuses/feve.webp",
+  "sourceWidth": 140,
+  "sourceHeight": 68,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "riz",
+  "name": "Riz",
+  "category": "cereales",
+  "image": "images/cereales/riz.png",
+  "webp": "images/cereales/riz.webp",
+  "sourceWidth": 137,
+  "sourceHeight": 64,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "quinoa",
+  "name": "Quinoa",
+  "category": "cereales",
+  "image": "images/cereales/quinoa.png",
+  "webp": "images/cereales/quinoa.webp",
+  "sourceWidth": 134,
+  "sourceHeight": 70,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "semoule",
+  "name": "Semoule",
+  "category": "cereales",
+  "image": "images/cereales/semoule.png",
+  "webp": "images/cereales/semoule.webp",
+  "sourceWidth": 144,
+  "sourceHeight": 68,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "avoine",
+  "name": "Avoine",
+  "category": "cereales",
+  "image": "images/cereales/avoine.png",
+  "webp": "images/cereales/avoine.webp",
+  "sourceWidth": 138,
+  "sourceHeight": 67,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "sarrasin",
+  "name": "Sarrasin",
+  "category": "cereales",
+  "image": "images/cereales/sarrasin.png",
+  "webp": "images/cereales/sarrasin.webp",
+  "sourceWidth": 136,
+  "sourceHeight": 66,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "millet",
+  "name": "Millet",
+  "category": "cereales",
+  "image": "images/cereales/millet.png",
+  "webp": "images/cereales/millet.webp",
+  "sourceWidth": 140,
+  "sourceHeight": 69,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "graine-de-courge",
+  "name": "Graine de courge",
+  "category": "graines",
+  "image": "images/graines/graine-de-courge.png",
+  "webp": "images/graines/graine-de-courge.webp",
+  "sourceWidth": 132,
+  "sourceHeight": 62,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "graine-de-tournesol",
+  "name": "Graine de tournesol",
+  "category": "graines",
+  "image": "images/graines/graine-de-tournesol.png",
+  "webp": "images/graines/graine-de-tournesol.webp",
+  "sourceWidth": 129,
+  "sourceHeight": 66,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "graine-de-sesame",
+  "name": "Graine de sésame",
+  "category": "graines",
+  "image": "images/graines/graine-de-sesame.png",
+  "webp": "images/graines/graine-de-sesame.webp",
+  "sourceWidth": 134,
+  "sourceHeight": 64,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "graine-de-lin",
+  "name": "Graine de lin",
+  "category": "graines",
+  "image": "images/graines/graine-de-lin.png",
+  "webp": "images/graines/graine-de-lin.webp",
+  "sourceWidth": 143,
+  "sourceHeight": 63,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "graine-de-chia",
+  "name": "Graine de chia",
+  "category": "graines",
+  "image": "images/graines/graine-de-chia.png",
+  "webp": "images/graines/graine-de-chia.webp",
+  "sourceWidth": 145,
+  "sourceHeight": 62,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "amande",
+  "name": "Amande",
+  "category": "graines",
+  "image": "images/graines/amande.png",
+  "webp": "images/graines/amande.webp",
+  "sourceWidth": 129,
+  "sourceHeight": 65,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "noisette",
+  "name": "Noisette",
+  "category": "graines",
+  "image": "images/graines/noisette.png",
+  "webp": "images/graines/noisette.webp",
+  "sourceWidth": 121,
+  "sourceHeight": 64,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "noix",
+  "name": "Noix",
+  "category": "graines",
+  "image": "images/graines/noix.png",
+  "webp": "images/graines/noix.webp",
+  "sourceWidth": 143,
+  "sourceHeight": 73,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "noix-de-cajou",
+  "name": "Noix de cajou",
+  "category": "graines",
+  "image": "images/graines/noix-de-cajou.png",
+  "webp": "images/graines/noix-de-cajou.webp",
+  "sourceWidth": 122,
+  "sourceHeight": 67,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "champignon-de-paris",
+  "name": "Champignon de Paris",
+  "category": "champignons",
+  "image": "images/champignons/champignon-de-paris.png",
+  "webp": "images/champignons/champignon-de-paris.webp",
+  "sourceWidth": 109,
+  "sourceHeight": 84,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pleurote",
+  "name": "Pleurote",
+  "category": "champignons",
+  "image": "images/champignons/pleurote.png",
+  "webp": "images/champignons/pleurote.webp",
+  "sourceWidth": 135,
+  "sourceHeight": 84,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "shiitake",
+  "name": "Shiitaké",
+  "category": "champignons",
+  "image": "images/champignons/shiitake.png",
+  "webp": "images/champignons/shiitake.webp",
+  "sourceWidth": 112,
+  "sourceHeight": 92,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "cepe",
+  "name": "Cèpe",
+  "category": "champignons",
+  "image": "images/champignons/cepe.png",
+  "webp": "images/champignons/cepe.webp",
+  "sourceWidth": 98,
+  "sourceHeight": 95,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "girolle",
+  "name": "Girolle",
+  "category": "champignons",
+  "image": "images/champignons/girolle.png",
+  "webp": "images/champignons/girolle.webp",
+  "sourceWidth": 120,
+  "sourceHeight": 89,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "morille",
+  "name": "Morille",
+  "category": "champignons",
+  "image": "images/champignons/morille.png",
+  "webp": "images/champignons/morille.webp",
+  "sourceWidth": 75,
+  "sourceHeight": 95,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "basilic",
+  "name": "Basilic",
+  "category": "aromates",
+  "image": "images/aromates/basilic.png",
+  "webp": "images/aromates/basilic.webp",
+  "sourceWidth": 153,
+  "sourceHeight": 91,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "persil",
+  "name": "Persil",
+  "category": "aromates",
+  "image": "images/aromates/persil.png",
+  "webp": "images/aromates/persil.webp",
+  "sourceWidth": 123,
+  "sourceHeight": 88,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "coriandre",
+  "name": "Coriandre",
+  "category": "aromates",
+  "image": "images/aromates/coriandre.png",
+  "webp": "images/aromates/coriandre.webp",
+  "sourceWidth": 154,
+  "sourceHeight": 80,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "estragon",
+  "name": "Estragon",
+  "category": "aromates",
+  "image": "images/aromates/estragon.png",
+  "webp": "images/aromates/estragon.webp",
+  "sourceWidth": 138,
+  "sourceHeight": 92,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "ciboulette",
+  "name": "Ciboulette",
+  "category": "aromates",
+  "image": "images/aromates/ciboulette.png",
+  "webp": "images/aromates/ciboulette.webp",
+  "sourceWidth": 104,
+  "sourceHeight": 86,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "menthe",
+  "name": "Menthe",
+  "category": "aromates",
+  "image": "images/aromates/menthe.png",
+  "webp": "images/aromates/menthe.webp",
+  "sourceWidth": 112,
+  "sourceHeight": 87,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "thym",
+  "name": "Thym",
+  "category": "aromates",
+  "image": "images/aromates/thym.png",
+  "webp": "images/aromates/thym.webp",
+  "sourceWidth": 80,
+  "sourceHeight": 87,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "romarin",
+  "name": "Romarin",
+  "category": "aromates",
+  "image": "images/aromates/romarin.png",
+  "webp": "images/aromates/romarin.webp",
+  "sourceWidth": 90,
+  "sourceHeight": 88,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "sauge",
+  "name": "Sauge",
+  "category": "aromates",
+  "image": "images/aromates/sauge.png",
+  "webp": "images/aromates/sauge.webp",
+  "sourceWidth": 102,
+  "sourceHeight": 81,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "origan",
+  "name": "Origan",
+  "category": "aromates",
+  "image": "images/aromates/origan.png",
+  "webp": "images/aromates/origan.webp",
+  "sourceWidth": 94,
+  "sourceHeight": 74,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "laurier",
+  "name": "Laurier",
+  "category": "aromates",
+  "image": "images/aromates/laurier.png",
+  "webp": "images/aromates/laurier.webp",
+  "sourceWidth": 102,
+  "sourceHeight": 93,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "tofu",
+  "name": "Tofu",
+  "category": "autres",
+  "image": "images/autres/tofu.png",
+  "webp": "images/autres/tofu.webp",
+  "sourceWidth": 104,
+  "sourceHeight": 84,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "tempeh",
+  "name": "Tempeh",
+  "category": "autres",
+  "image": "images/autres/tempeh.png",
+  "webp": "images/autres/tempeh.webp",
+  "sourceWidth": 100,
+  "sourceHeight": 78,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "seitan",
+  "name": "Seitan",
+  "category": "autres",
+  "image": "images/autres/seitan.png",
+  "webp": "images/autres/seitan.webp",
+  "sourceWidth": 98,
+  "sourceHeight": 73,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "levure-maltee",
+  "name": "Levure maltée",
+  "category": "autres",
+  "image": "images/autres/levure-maltee.png",
+  "webp": "images/autres/levure-maltee.webp",
+  "sourceWidth": 88,
+  "sourceHeight": 74,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "lait-vegetal",
+  "name": "Lait végétal",
+  "category": "autres",
+  "image": "images/autres/lait-vegetal.png",
+  "webp": "images/autres/lait-vegetal.webp",
+  "sourceWidth": 102,
+  "sourceHeight": 92,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "creme-vegetale",
+  "name": "Crème végétale",
+  "category": "autres",
+  "image": "images/autres/creme-vegetale.png",
+  "webp": "images/autres/creme-vegetale.webp",
+  "sourceWidth": 97,
+  "sourceHeight": 80,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "yaourt-vegetal",
+  "name": "Yaourt végétal",
+  "category": "autres",
+  "image": "images/autres/yaourt-vegetal.png",
+  "webp": "images/autres/yaourt-vegetal.webp",
+  "sourceWidth": 108,
+  "sourceHeight": 92,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "chou-de-bruxelles",
+  "name": "Chou de Bruxelles",
+  "category": "legumes",
+  "image": "images/legumes/chou-de-bruxelles.png",
+  "webp": "images/legumes/chou-de-bruxelles.webp",
+  "sourceWidth": 59,
+  "sourceHeight": 49,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "chou-kale",
+  "name": "Chou kale",
+  "category": "legumes",
+  "image": "images/legumes/chou-kale.png",
+  "webp": "images/legumes/chou-kale.webp",
+  "sourceWidth": 61,
+  "sourceHeight": 54,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "mache",
+  "name": "Mâche",
+  "category": "legumes",
+  "image": "images/legumes/mache.png",
+  "webp": "images/legumes/mache.webp",
+  "sourceWidth": 58,
+  "sourceHeight": 49,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "roquette",
+  "name": "Roquette",
+  "category": "legumes",
+  "image": "images/legumes/roquette.png",
+  "webp": "images/legumes/roquette.webp",
+  "sourceWidth": 57,
+  "sourceHeight": 51,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "celeri-rave",
+  "name": "Céleri rave",
+  "category": "legumes",
+  "image": "images/legumes/celeri-rave.png",
+  "webp": "images/legumes/celeri-rave.webp",
+  "sourceWidth": 62,
+  "sourceHeight": 54,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "topinambour",
+  "name": "Topinambour",
+  "category": "legumes",
+  "image": "images/legumes/topinambour.png",
+  "webp": "images/legumes/topinambour.webp",
+  "sourceWidth": 63,
+  "sourceHeight": 45,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "potimarron",
+  "name": "Potimarron",
+  "category": "legumes",
+  "image": "images/legumes/potimarron.png",
+  "webp": "images/legumes/potimarron.webp",
+  "sourceWidth": 63,
+  "sourceHeight": 56,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "patidou",
+  "name": "Patidou",
+  "category": "legumes",
+  "image": "images/legumes/patidou.png",
+  "webp": "images/legumes/patidou.webp",
+  "sourceWidth": 60,
+  "sourceHeight": 56,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "rutabaga",
+  "name": "Rutabaga",
+  "category": "legumes",
+  "image": "images/legumes/rutabaga.png",
+  "webp": "images/legumes/rutabaga.webp",
+  "sourceWidth": 53,
+  "sourceHeight": 50,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "salsifis",
+  "name": "Salsifis",
+  "category": "legumes",
+  "image": "images/legumes/salsifis.png",
+  "webp": "images/legumes/salsifis.webp",
+  "sourceWidth": 64,
+  "sourceHeight": 51,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "endive",
+  "name": "Endive",
+  "category": "legumes",
+  "image": "images/legumes/endive.png",
+  "webp": "images/legumes/endive.webp",
+  "sourceWidth": 52,
+  "sourceHeight": 51,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "fenouillette",
+  "name": "Fenouillette",
+  "category": "legumes",
+  "image": "images/legumes/fenouillette.png",
+  "webp": "images/legumes/fenouillette.webp",
+  "sourceWidth": 56,
+  "sourceHeight": 51,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "oseille",
+  "name": "Oseille",
+  "category": "legumes",
+  "image": "images/legumes/oseille.png",
+  "webp": "images/legumes/oseille.webp",
+  "sourceWidth": 62,
+  "sourceHeight": 50,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "cresson",
+  "name": "Cresson",
+  "category": "legumes",
+  "image": "images/legumes/cresson.png",
+  "webp": "images/legumes/cresson.webp",
+  "sourceWidth": 49,
+  "sourceHeight": 51,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "cote-de-blette",
+  "name": "Côte de blette",
+  "category": "legumes",
+  "image": "images/legumes/cote-de-blette.png",
+  "webp": "images/legumes/cote-de-blette.webp",
+  "sourceWidth": 66,
+  "sourceHeight": 51,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "raifort",
+  "name": "Raifort",
+  "category": "legumes",
+  "image": "images/legumes/raifort.png",
+  "webp": "images/legumes/raifort.webp",
+  "sourceWidth": 56,
+  "sourceHeight": 51,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "gingembre",
+  "name": "Gingembre",
+  "category": "legumes",
+  "image": "images/legumes/gingembre.png",
+  "webp": "images/legumes/gingembre.webp",
+  "sourceWidth": 62,
+  "sourceHeight": 47,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "nectarine",
+  "name": "Nectarine",
+  "category": "fruits",
+  "image": "images/fruits/nectarine.png",
+  "webp": "images/fruits/nectarine.webp",
+  "sourceWidth": 51,
+  "sourceHeight": 47,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "figue",
+  "name": "Figue",
+  "category": "fruits",
+  "image": "images/fruits/figue.png",
+  "webp": "images/fruits/figue.webp",
+  "sourceWidth": 54,
+  "sourceHeight": 51,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "grenade",
+  "name": "Grenade",
+  "category": "fruits",
+  "image": "images/fruits/grenade.png",
+  "webp": "images/fruits/grenade.webp",
+  "sourceWidth": 50,
+  "sourceHeight": 49,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "melon",
+  "name": "Melon",
+  "category": "fruits",
+  "image": "images/fruits/melon.png",
+  "webp": "images/fruits/melon.webp",
+  "sourceWidth": 56,
+  "sourceHeight": 48,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "pasteque",
+  "name": "Pastèque",
+  "category": "fruits",
+  "image": "images/fruits/pasteque.png",
+  "webp": "images/fruits/pasteque.webp",
+  "sourceWidth": 60,
+  "sourceHeight": 44,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "mangue",
+  "name": "Mangue",
+  "category": "fruits",
+  "image": "images/fruits/mangue.png",
+  "webp": "images/fruits/mangue.webp",
+  "sourceWidth": 62,
+  "sourceHeight": 49,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "ananas",
+  "name": "Ananas",
+  "category": "fruits",
+  "image": "images/fruits/ananas.png",
+  "webp": "images/fruits/ananas.webp",
+  "sourceWidth": 46,
+  "sourceHeight": 53,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "litchi",
+  "name": "Litchi",
+  "category": "fruits",
+  "image": "images/fruits/litchi.png",
+  "webp": "images/fruits/litchi.webp",
+  "sourceWidth": 54,
+  "sourceHeight": 45,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "kaki",
+  "name": "Kaki",
+  "category": "fruits",
+  "image": "images/fruits/kaki.png",
+  "webp": "images/fruits/kaki.webp",
+  "sourceWidth": 53,
+  "sourceHeight": 41,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "coing",
+  "name": "Coing",
+  "category": "fruits",
+  "image": "images/fruits/coing.png",
+  "webp": "images/fruits/coing.webp",
+  "sourceWidth": 49,
+  "sourceHeight": 42,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "groseille",
+  "name": "Groseille",
+  "category": "fruits",
+  "image": "images/fruits/groseille.png",
+  "webp": "images/fruits/groseille.webp",
+  "sourceWidth": 48,
+  "sourceHeight": 43,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "mure",
+  "name": "Mûre",
+  "category": "fruits",
+  "image": "images/fruits/mure.png",
+  "webp": "images/fruits/mure.webp",
+  "sourceWidth": 45,
+  "sourceHeight": 43,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "cassis",
+  "name": "Cassis",
+  "category": "fruits",
+  "image": "images/fruits/cassis.png",
+  "webp": "images/fruits/cassis.webp",
+  "sourceWidth": 52,
+  "sourceHeight": 34,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "rhubarbe",
+  "name": "Rhubarbe",
+  "category": "fruits",
+  "image": "images/fruits/rhubarbe.png",
+  "webp": "images/fruits/rhubarbe.webp",
+  "sourceWidth": 61,
+  "sourceHeight": 50,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "haricot-mungo",
+  "name": "Haricot mungo",
+  "category": "legumineuses",
+  "image": "images/legumineuses/haricot-mungo.png",
+  "webp": "images/legumineuses/haricot-mungo.webp",
+  "sourceWidth": 52,
+  "sourceHeight": 36,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "soja",
+  "name": "Soja",
+  "category": "legumineuses",
+  "image": "images/legumineuses/soja.png",
+  "webp": "images/legumineuses/soja.webp",
+  "sourceWidth": 56,
+  "sourceHeight": 35,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "pois-sec",
+  "name": "Pois sec",
+  "category": "legumineuses",
+  "image": "images/legumineuses/pois-sec.png",
+  "webp": "images/legumineuses/pois-sec.webp",
+  "sourceWidth": 57,
+  "sourceHeight": 35,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "lupin",
+  "name": "Lupin",
+  "category": "legumineuses",
+  "image": "images/legumineuses/lupin.png",
+  "webp": "images/legumineuses/lupin.webp",
+  "sourceWidth": 56,
+  "sourceHeight": 35,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "pois-d-angole",
+  "name": "Pois d’angole",
+  "category": "legumineuses",
+  "image": "images/legumineuses/pois-d-angole.png",
+  "webp": "images/legumineuses/pois-d-angole.webp",
+  "sourceWidth": 52,
+  "sourceHeight": 36,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "azuki",
+  "name": "Azuki",
+  "category": "legumineuses",
+  "image": "images/legumineuses/azuki.png",
+  "webp": "images/legumineuses/azuki.webp",
+  "sourceWidth": 53,
+  "sourceHeight": 36,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "haricot-pinto",
+  "name": "Haricot pinto",
+  "category": "legumineuses",
+  "image": "images/legumineuses/haricot-pinto.png",
+  "webp": "images/legumineuses/haricot-pinto.webp",
+  "sourceWidth": 57,
+  "sourceHeight": 37,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "haricot-coco",
+  "name": "Haricot coco",
+  "category": "legumineuses",
+  "image": "images/legumineuses/haricot-coco.png",
+  "webp": "images/legumineuses/haricot-coco.webp",
+  "sourceWidth": 59,
+  "sourceHeight": 36,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "boulgour",
+  "name": "Boulgour",
+  "category": "cereales",
+  "image": "images/cereales/boulgour.png",
+  "webp": "images/cereales/boulgour.webp",
+  "sourceWidth": 69,
+  "sourceHeight": 46,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "orge",
+  "name": "Orge",
+  "category": "cereales",
+  "image": "images/cereales/orge.png",
+  "webp": "images/cereales/orge.webp",
+  "sourceWidth": 66,
+  "sourceHeight": 41,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "epeautre",
+  "name": "Épeautre",
+  "category": "cereales",
+  "image": "images/cereales/epeautre.png",
+  "webp": "images/cereales/epeautre.webp",
+  "sourceWidth": 68,
+  "sourceHeight": 43,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "ble",
+  "name": "Blé",
+  "category": "cereales",
+  "image": "images/cereales/ble.png",
+  "webp": "images/cereales/ble.webp",
+  "sourceWidth": 67,
+  "sourceHeight": 42,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "petit-epeautre",
+  "name": "Petit épeautre",
+  "category": "cereales",
+  "image": "images/cereales/petit-epeautre.png",
+  "webp": "images/cereales/petit-epeautre.webp",
+  "sourceWidth": 67,
+  "sourceHeight": 41,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "amarante",
+  "name": "Amarante",
+  "category": "cereales",
+  "image": "images/cereales/amarante.png",
+  "webp": "images/cereales/amarante.webp",
+  "sourceWidth": 68,
+  "sourceHeight": 40,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "mais-grain",
+  "name": "Maïs grain",
+  "category": "cereales",
+  "image": "images/cereales/mais-grain.png",
+  "webp": "images/cereales/mais-grain.webp",
+  "sourceWidth": 67,
+  "sourceHeight": 43,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "polenta",
+  "name": "Polenta",
+  "category": "cereales",
+  "image": "images/cereales/polenta.png",
+  "webp": "images/cereales/polenta.webp",
+  "sourceWidth": 66,
+  "sourceHeight": 43,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "teff",
+  "name": "Teff",
+  "category": "cereales",
+  "image": "images/cereales/teff.png",
+  "webp": "images/cereales/teff.webp",
+  "sourceWidth": 66,
+  "sourceHeight": 43,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "graine-de-chanvre",
+  "name": "Graine de chanvre",
+  "category": "graines",
+  "image": "images/graines/graine-de-chanvre.png",
+  "webp": "images/graines/graine-de-chanvre.webp",
+  "sourceWidth": 54,
+  "sourceHeight": 30,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "graine-de-nigelle",
+  "name": "Graine de nigelle",
+  "category": "graines",
+  "image": "images/graines/graine-de-nigelle.png",
+  "webp": "images/graines/graine-de-nigelle.webp",
+  "sourceWidth": 49,
+  "sourceHeight": 30,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "graine-de-colza",
+  "name": "Graine de colza",
+  "category": "graines",
+  "image": "images/graines/graine-de-colza.png",
+  "webp": "images/graines/graine-de-colza.webp",
+  "sourceWidth": 48,
+  "sourceHeight": 31,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "pistache",
+  "name": "Pistache",
+  "category": "graines",
+  "image": "images/graines/pistache.png",
+  "webp": "images/graines/pistache.webp",
+  "sourceWidth": 45,
+  "sourceHeight": 38,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "noix-de-pecan",
+  "name": "Noix de pécan",
+  "category": "graines",
+  "image": "images/graines/noix-de-pecan.png",
+  "webp": "images/graines/noix-de-pecan.webp",
+  "sourceWidth": 52,
+  "sourceHeight": 31,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "noix-du-bresil",
+  "name": "Noix du Brésil",
+  "category": "graines",
+  "image": "images/graines/noix-du-bresil.png",
+  "webp": "images/graines/noix-du-bresil.webp",
+  "sourceWidth": 49,
+  "sourceHeight": 28,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "macadamia",
+  "name": "Macadamia",
+  "category": "graines",
+  "image": "images/graines/macadamia.png",
+  "webp": "images/graines/macadamia.webp",
+  "sourceWidth": 47,
+  "sourceHeight": 28,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "pignon-de-pin",
+  "name": "Pignon de pin",
+  "category": "graines",
+  "image": "images/graines/pignon-de-pin.png",
+  "webp": "images/graines/pignon-de-pin.webp",
+  "sourceWidth": 43,
+  "sourceHeight": 27,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "cacahuete",
+  "name": "Cacahuète",
+  "category": "graines",
+  "image": "images/graines/cacahuete.png",
+  "webp": "images/graines/cacahuete.webp",
+  "sourceWidth": 48,
+  "sourceHeight": 32,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "trompette-de-la-mort",
+  "name": "Trompette de la mort",
+  "category": "champignons",
+  "image": "images/champignons/trompette-de-la-mort.png",
+  "webp": "images/champignons/trompette-de-la-mort.webp",
+  "sourceWidth": 55,
+  "sourceHeight": 40,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "pied-de-mouton",
+  "name": "Pied-de-mouton",
+  "category": "champignons",
+  "image": "images/champignons/pied-de-mouton.png",
+  "webp": "images/champignons/pied-de-mouton.webp",
+  "sourceWidth": 55,
+  "sourceHeight": 42,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "lactaire",
+  "name": "Lactaire",
+  "category": "champignons",
+  "image": "images/champignons/lactaire.png",
+  "webp": "images/champignons/lactaire.webp",
+  "sourceWidth": 53,
+  "sourceHeight": 40,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "coprin",
+  "name": "Coprin",
+  "category": "champignons",
+  "image": "images/champignons/coprin.png",
+  "webp": "images/champignons/coprin.webp",
+  "sourceWidth": 38,
+  "sourceHeight": 45,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "enoki",
+  "name": "Enoki",
+  "category": "champignons",
+  "image": "images/champignons/enoki.png",
+  "webp": "images/champignons/enoki.webp",
+  "sourceWidth": 54,
+  "sourceHeight": 35,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "nameko",
+  "name": "Nameko",
+  "category": "champignons",
+  "image": "images/champignons/nameko.png",
+  "webp": "images/champignons/nameko.webp",
+  "sourceWidth": 55,
+  "sourceHeight": 37,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "maitake",
+  "name": "Maitaké",
+  "category": "champignons",
+  "image": "images/champignons/maitake.png",
+  "webp": "images/champignons/maitake.webp",
+  "sourceWidth": 69,
+  "sourceHeight": 37,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "aneth",
+  "name": "Aneth",
+  "category": "aromates",
+  "image": "images/aromates/aneth.png",
+  "webp": "images/aromates/aneth.webp",
+  "sourceWidth": 42,
+  "sourceHeight": 43,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "cerfeuil",
+  "name": "Cerfeuil",
+  "category": "aromates",
+  "image": "images/aromates/cerfeuil.png",
+  "webp": "images/aromates/cerfeuil.webp",
+  "sourceWidth": 1254,
+  "sourceHeight": 1254,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "ciboule",
+  "name": "Ciboule",
+  "category": "aromates",
+  "image": "images/aromates/ciboule.png",
+  "webp": "images/aromates/ciboule.webp",
+  "sourceWidth": 1254,
+  "sourceHeight": 1254,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "marjolaine",
+  "name": "Marjolaine",
+  "category": "aromates",
+  "image": "images/aromates/marjolaine.png",
+  "webp": "images/aromates/marjolaine.webp",
+  "sourceWidth": 1254,
+  "sourceHeight": 1254,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "melisse",
+  "name": "Mélisse",
+  "category": "aromates",
+  "image": "images/aromates/melisse.png",
+  "webp": "images/aromates/melisse.webp",
+  "sourceWidth": 43,
+  "sourceHeight": 45,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "verveine",
+  "name": "Verveine",
+  "category": "aromates",
+  "image": "images/aromates/verveine.png",
+  "webp": "images/aromates/verveine.webp",
+  "sourceWidth": 44,
+  "sourceHeight": 46,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "curcuma",
+  "name": "Curcuma",
+  "category": "epices",
+  "image": "images/epices/curcuma.png",
+  "webp": "images/epices/curcuma.webp",
+  "sourceWidth": 53,
+  "sourceHeight": 26,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "curry",
+  "name": "Curry",
+  "category": "epices",
+  "image": "images/epices/curry.png",
+  "webp": "images/epices/curry.webp",
+  "sourceWidth": 53,
+  "sourceHeight": 26,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "paprika",
+  "name": "Paprika",
+  "category": "epices",
+  "image": "images/epices/paprika.png",
+  "webp": "images/epices/paprika.webp",
+  "sourceWidth": 53,
+  "sourceHeight": 26,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "piment",
+  "name": "Piment",
+  "category": "epices",
+  "image": "images/epices/piment.png",
+  "webp": "images/epices/piment.webp",
+  "sourceWidth": 52,
+  "sourceHeight": 25,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "cumin",
+  "name": "Cumin",
+  "category": "epices",
+  "image": "images/epices/cumin.png",
+  "webp": "images/epices/cumin.webp",
+  "sourceWidth": 51,
+  "sourceHeight": 25,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "coriandre-graine",
+  "name": "Coriandre graine",
+  "category": "epices",
+  "image": "images/epices/coriandre-graine.png",
+  "webp": "images/epices/coriandre-graine.webp",
+  "sourceWidth": 1312,
+  "sourceHeight": 1199,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "fenugrec",
+  "name": "Fenugrec",
+  "category": "epices",
+  "image": "images/epices/fenugrec.png",
+  "webp": "images/epices/fenugrec.webp",
+  "sourceWidth": 51,
+  "sourceHeight": 26,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "gingembre-poudre",
+  "name": "Gingembre poudre",
+  "category": "epices",
+  "image": "images/epices/gingembre-poudre.png",
+  "webp": "images/epices/gingembre-poudre.webp",
+  "sourceWidth": 1312,
+  "sourceHeight": 1199,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "cannelle",
+  "name": "Cannelle",
+  "category": "epices",
+  "image": "images/epices/cannelle.png",
+  "webp": "images/epices/cannelle.webp",
+  "sourceWidth": 56,
+  "sourceHeight": 25,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "cardamome",
+  "name": "Cardamome",
+  "category": "epices",
+  "image": "images/epices/cardamome.png",
+  "webp": "images/epices/cardamome.webp",
+  "sourceWidth": 48,
+  "sourceHeight": 29,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "clou-de-girofle",
+  "name": "Clou de girofle",
+  "category": "epices",
+  "image": "images/epices/clou-de-girofle.png",
+  "webp": "images/epices/clou-de-girofle.webp",
+  "sourceWidth": 50,
+  "sourceHeight": 28,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "muscade",
+  "name": "Muscade",
+  "category": "epices",
+  "image": "images/epices/muscade.png",
+  "webp": "images/epices/muscade.webp",
+  "sourceWidth": 43,
+  "sourceHeight": 27,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "poivre",
+  "name": "Poivre",
+  "category": "epices",
+  "image": "images/epices/poivre.png",
+  "webp": "images/epices/poivre.webp",
+  "sourceWidth": 51,
+  "sourceHeight": 28,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "baie-rose",
+  "name": "Baie rose",
+  "category": "epices",
+  "image": "images/epices/baie-rose.png",
+  "webp": "images/epices/baie-rose.webp",
+  "sourceWidth": 51,
+  "sourceHeight": 29,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "anis-etoile",
+  "name": "Anis étoilé",
+  "category": "epices",
+  "image": "images/epices/anis-etoile.png",
+  "webp": "images/epices/anis-etoile.webp",
+  "sourceWidth": 49,
+  "sourceHeight": 33,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "fenouil-graine",
+  "name": "Fenouil graine",
+  "category": "epices",
+  "image": "images/epices/fenouil-graine.png",
+  "webp": "images/epices/fenouil-graine.webp",
+  "sourceWidth": 48,
+  "sourceHeight": 26,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "sesame-grille",
+  "name": "Sésame grillé",
+  "category": "epices",
+  "image": "images/epices/sesame-grille.png",
+  "webp": "images/epices/sesame-grille.webp",
+  "sourceWidth": 52,
+  "sourceHeight": 26,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "ras-el-hanout",
+  "name": "Ras el-hanout",
+  "category": "epices",
+  "image": "images/epices/ras-el-hanout.png",
+  "webp": "images/epices/ras-el-hanout.webp",
+  "sourceWidth": 56,
+  "sourceHeight": 29,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "lait",
+  "name": "Lait",
+  "category": "produits-laitiers-oeufs",
+  "image": "images/produits-laitiers-oeufs/lait.png",
+  "webp": "images/produits-laitiers-oeufs/lait.webp",
+  "sourceWidth": 31,
+  "sourceHeight": 40,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "yaourt",
+  "name": "Yaourt",
+  "category": "produits-laitiers-oeufs",
+  "image": "images/produits-laitiers-oeufs/yaourt.png",
+  "webp": "images/produits-laitiers-oeufs/yaourt.webp",
+  "sourceWidth": 50,
+  "sourceHeight": 38,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "fromage-frais",
+  "name": "Fromage frais",
+  "category": "produits-laitiers-oeufs",
+  "image": "images/produits-laitiers-oeufs/fromage-frais.png",
+  "webp": "images/produits-laitiers-oeufs/fromage-frais.webp",
+  "sourceWidth": 61,
+  "sourceHeight": 37,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "fromage-a-pate-molle",
+  "name": "Fromage à pâte molle",
+  "category": "produits-laitiers-oeufs",
+  "image": "images/produits-laitiers-oeufs/fromage-a-pate-molle.png",
+  "webp": "images/produits-laitiers-oeufs/fromage-a-pate-molle.webp",
+  "sourceWidth": 61,
+  "sourceHeight": 32,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "fromage-a-pate-pressee",
+  "name": "Fromage à pâte pressée",
+  "category": "produits-laitiers-oeufs",
+  "image": "images/produits-laitiers-oeufs/fromage-a-pate-pressee.png",
+  "webp": "images/produits-laitiers-oeufs/fromage-a-pate-pressee.webp",
+  "sourceWidth": 65,
+  "sourceHeight": 36,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "fromage-a-pate-persillee",
+  "name": "Fromage à pâte persillée",
+  "category": "produits-laitiers-oeufs",
+  "image": "images/produits-laitiers-oeufs/fromage-a-pate-persillee.png",
+  "webp": "images/produits-laitiers-oeufs/fromage-a-pate-persillee.webp",
+  "sourceWidth": 49,
+  "sourceHeight": 29,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "fromage-vegetal",
+  "name": "Fromage végétal",
+  "category": "produits-laitiers-oeufs",
+  "image": "images/produits-laitiers-oeufs/fromage-vegetal.png",
+  "webp": "images/produits-laitiers-oeufs/fromage-vegetal.webp",
+  "sourceWidth": 54,
+  "sourceHeight": 28,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "creme-fraiche",
+  "name": "Crème fraîche",
+  "category": "produits-laitiers-oeufs",
+  "image": "images/produits-laitiers-oeufs/creme-fraiche.png",
+  "webp": "images/produits-laitiers-oeufs/creme-fraiche.webp",
+  "sourceWidth": 51,
+  "sourceHeight": 29,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "oeuf",
+  "name": "Œuf",
+  "category": "produits-laitiers-oeufs",
+  "image": "images/produits-laitiers-oeufs/oeuf.png",
+  "webp": "images/produits-laitiers-oeufs/oeuf.webp",
+  "sourceWidth": 33,
+  "sourceHeight": 32,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "huile-d-olive",
+  "name": "Huile d’olive",
+  "category": "condiments",
+  "image": "images/condiments/huile-d-olive.png",
+  "webp": "images/condiments/huile-d-olive.webp",
+  "sourceWidth": 27,
+  "sourceHeight": 39,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "huile-de-tournesol",
+  "name": "Huile de tournesol",
+  "category": "condiments",
+  "image": "images/condiments/huile-de-tournesol.png",
+  "webp": "images/condiments/huile-de-tournesol.webp",
+  "sourceWidth": 29,
+  "sourceHeight": 39,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "huile-de-colza",
+  "name": "Huile de colza",
+  "category": "condiments",
+  "image": "images/condiments/huile-de-colza.png",
+  "webp": "images/condiments/huile-de-colza.webp",
+  "sourceWidth": 28,
+  "sourceHeight": 39,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "huile-de-sesame",
+  "name": "Huile de sésame",
+  "category": "condiments",
+  "image": "images/condiments/huile-de-sesame.png",
+  "webp": "images/condiments/huile-de-sesame.webp",
+  "sourceWidth": 28,
+  "sourceHeight": 40,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "huile-de-noix",
+  "name": "Huile de noix",
+  "category": "condiments",
+  "image": "images/condiments/huile-de-noix.png",
+  "webp": "images/condiments/huile-de-noix.webp",
+  "sourceWidth": 28,
+  "sourceHeight": 39,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "vinaigre-balsamique",
+  "name": "Vinaigre balsamique",
+  "category": "condiments",
+  "image": "images/condiments/vinaigre-balsamique.png",
+  "webp": "images/condiments/vinaigre-balsamique.webp",
+  "sourceWidth": 27,
+  "sourceHeight": 40,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "vinaigre-de-cidre",
+  "name": "Vinaigre de cidre",
+  "category": "condiments",
+  "image": "images/condiments/vinaigre-de-cidre.png",
+  "webp": "images/condiments/vinaigre-de-cidre.webp",
+  "sourceWidth": 28,
+  "sourceHeight": 40,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "vinaigre-de-vin",
+  "name": "Vinaigre de vin",
+  "category": "condiments",
+  "image": "images/condiments/vinaigre-de-vin.png",
+  "webp": "images/condiments/vinaigre-de-vin.webp",
+  "sourceWidth": 28,
+  "sourceHeight": 40,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "sauce-soja",
+  "name": "Sauce soja",
+  "category": "condiments",
+  "image": "images/condiments/sauce-soja.png",
+  "webp": "images/condiments/sauce-soja.webp",
+  "sourceWidth": 28,
+  "sourceHeight": 33,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "sauce-tamari",
+  "name": "Sauce tamari",
+  "category": "condiments",
+  "image": "images/condiments/sauce-tamari.png",
+  "webp": "images/condiments/sauce-tamari.webp",
+  "sourceWidth": 32,
+  "sourceHeight": 32,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "sauce-teriyaki",
+  "name": "Sauce teriyaki",
+  "category": "condiments",
+  "image": "images/condiments/sauce-teriyaki.png",
+  "webp": "images/condiments/sauce-teriyaki.webp",
+  "sourceWidth": 33,
+  "sourceHeight": 33,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "moutarde",
+  "name": "Moutarde",
+  "category": "condiments",
+  "image": "images/condiments/moutarde.png",
+  "webp": "images/condiments/moutarde.webp",
+  "sourceWidth": 42,
+  "sourceHeight": 29,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "ketchup",
+  "name": "Ketchup",
+  "category": "condiments",
+  "image": "images/condiments/ketchup.png",
+  "webp": "images/condiments/ketchup.webp",
+  "sourceWidth": 33,
+  "sourceHeight": 35,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "mayonnaise-vegetale",
+  "name": "Mayonnaise végétale",
+  "category": "condiments",
+  "image": "images/condiments/mayonnaise-vegetale.png",
+  "webp": "images/condiments/mayonnaise-vegetale.webp",
+  "sourceWidth": 47,
+  "sourceHeight": 30,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "sauce-tomate",
+  "name": "Sauce tomate",
+  "category": "condiments",
+  "image": "images/condiments/sauce-tomate.png",
+  "webp": "images/condiments/sauce-tomate.webp",
+  "sourceWidth": 38,
+  "sourceHeight": 29,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "pesto",
+  "name": "Pesto",
+  "category": "condiments",
+  "image": "images/condiments/pesto.png",
+  "webp": "images/condiments/pesto.webp",
+  "sourceWidth": 43,
+  "sourceHeight": 31,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "bouillon-vegetal",
+  "name": "Bouillon végétal",
+  "category": "autres",
+  "image": "images/autres/bouillon-vegetal.png",
+  "webp": "images/autres/bouillon-vegetal.webp",
+  "sourceWidth": 49,
+  "sourceHeight": 30,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "levure-chimique",
+  "name": "Levure chimique",
+  "category": "autres",
+  "image": "images/autres/levure-chimique.png",
+  "webp": "images/autres/levure-chimique.webp",
+  "sourceWidth": 50,
+  "sourceHeight": 31,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "bicarbonate",
+  "name": "Bicarbonate",
+  "category": "autres",
+  "image": "images/autres/bicarbonate.png",
+  "webp": "images/autres/bicarbonate.webp",
+  "sourceWidth": 54,
+  "sourceHeight": 33,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "fecule-de-mais",
+  "name": "Fécule de maïs",
+  "category": "autres",
+  "image": "images/autres/fecule-de-mais.png",
+  "webp": "images/autres/fecule-de-mais.webp",
+  "sourceWidth": 52,
+  "sourceHeight": 35,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "agar-agar",
+  "name": "Agar-agar",
+  "category": "autres",
+  "image": "images/autres/agar-agar.png",
+  "webp": "images/autres/agar-agar.webp",
+  "sourceWidth": 59,
+  "sourceHeight": 32,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "gelifiant-vegetal",
+  "name": "Gélifiant végétal",
+  "category": "autres",
+  "image": "images/autres/gelifiant-vegetal.png",
+  "webp": "images/autres/gelifiant-vegetal.webp",
+  "sourceWidth": 55,
+  "sourceHeight": 33,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "sucre",
+  "name": "Sucre",
+  "category": "autres",
+  "image": "images/autres/sucre.png",
+  "webp": "images/autres/sucre.webp",
+  "sourceWidth": 46,
+  "sourceHeight": 31,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "sucre-complet",
+  "name": "Sucre complet",
+  "category": "autres",
+  "image": "images/autres/sucre-complet.png",
+  "webp": "images/autres/sucre-complet.webp",
+  "sourceWidth": 52,
+  "sourceHeight": 31,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "miel",
+  "name": "Miel",
+  "category": "autres",
+  "image": "images/autres/miel.png",
+  "webp": "images/autres/miel.webp",
+  "sourceWidth": 40,
+  "sourceHeight": 34,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "confiture",
+  "name": "Confiture",
+  "category": "autres",
+  "image": "images/autres/confiture.png",
+  "webp": "images/autres/confiture.webp",
+  "sourceWidth": 1254,
+  "sourceHeight": 1254,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "puree-d-oleagineux",
+  "name": "Purée d’oléagineux",
+  "category": "autres",
+  "image": "images/autres/puree-d-oleagineux.png",
+  "webp": "images/autres/puree-d-oleagineux.webp",
+  "sourceWidth": 41,
+  "sourceHeight": 28,
+  "qualityStatus": "a_remplacer"
+ },
+ {
+  "id": "edamame",
+  "name": "Edamame",
+  "category": "autres",
+  "image": "images/autres/edamame.png",
+  "webp": "images/autres/edamame.webp",
+  "sourceWidth": 1254,
+  "sourceHeight": 1254,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "haricot-soja",
+  "name": "Haricot soja",
+  "category": "autres",
+  "image": "images/autres/haricot-soja.png",
+  "webp": "images/autres/haricot-soja.webp",
+  "sourceWidth": 1254,
+  "sourceHeight": 1254,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "spiruline",
+  "name": "Spiruline",
+  "category": "autres",
+  "image": "images/autres/spiruline.png",
+  "webp": "images/autres/spiruline.webp",
+  "sourceWidth": 1312,
+  "sourceHeight": 1199,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pst_medaillons",
+  "name": "PST — Médaillons",
+  "category": "proteines-vegetales",
+  "image": "images/proteines-vegetales/pst_medaillons.png",
+  "webp": "images/proteines-vegetales/pst_medaillons.webp",
+  "sourceWidth": 435,
+  "sourceHeight": 256,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pst_eminces",
+  "name": "PST — Émincés",
+  "category": "proteines-vegetales",
+  "image": "images/proteines-vegetales/pst_eminces.png",
+  "webp": "images/proteines-vegetales/pst_eminces.webp",
+  "sourceWidth": 317,
+  "sourceHeight": 359,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pst_lanieres",
+  "name": "PST — Lanières",
+  "category": "proteines-vegetales",
+  "image": "images/proteines-vegetales/pst_lanieres.png",
+  "webp": "images/proteines-vegetales/pst_lanieres.webp",
+  "sourceWidth": 308,
+  "sourceHeight": 360,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pst_petits_morceaux",
+  "name": "PST — Petits morceaux",
+  "category": "proteines-vegetales",
+  "image": "images/proteines-vegetales/pst_petits_morceaux.png",
+  "webp": "images/proteines-vegetales/pst_petits_morceaux.webp",
+  "sourceWidth": 380,
+  "sourceHeight": 315,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pst_gros_morceaux",
+  "name": "PST — Gros morceaux",
+  "category": "proteines-vegetales",
+  "image": "images/proteines-vegetales/pst_gros_morceaux.png",
+  "webp": "images/proteines-vegetales/pst_gros_morceaux.webp",
+  "sourceWidth": 380,
+  "sourceHeight": 309,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pst_hache",
+  "name": "PST — Haché",
+  "category": "proteines-vegetales",
+  "image": "images/proteines-vegetales/pst_hache.png",
+  "webp": "images/proteines-vegetales/pst_hache.webp",
+  "sourceWidth": 379,
+  "sourceHeight": 312,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pst_granules",
+  "name": "PST — Granulés",
+  "category": "proteines-vegetales",
+  "image": "images/proteines-vegetales/pst_granules.png",
+  "webp": "images/proteines-vegetales/pst_granules.webp",
+  "sourceWidth": 373,
+  "sourceHeight": 316,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pst_cubes",
+  "name": "PST — Cubes",
+  "category": "proteines-vegetales",
+  "image": "images/proteines-vegetales/pst_cubes.png",
+  "webp": "images/proteines-vegetales/pst_cubes.webp",
+  "sourceWidth": 350,
+  "sourceHeight": 272,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pst_steak",
+  "name": "PST — Steak",
+  "category": "proteines-vegetales",
+  "image": "images/proteines-vegetales/pst_steak.png",
+  "webp": "images/proteines-vegetales/pst_steak.webp",
+  "sourceWidth": 417,
+  "sourceHeight": 211,
+  "qualityStatus": "non_valide_visuellement"
+ },
+ {
+  "id": "pst_nuggets",
+  "name": "PST — Nuggets",
+  "category": "proteines-vegetales",
+  "image": "images/proteines-vegetales/pst_nuggets.png",
+  "webp": "images/proteines-vegetales/pst_nuggets.webp",
+  "sourceWidth": 392,
+  "sourceHeight": 303,
+  "qualityStatus": "non_valide_visuellement"
+ }
 ]
